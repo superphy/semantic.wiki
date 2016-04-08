@@ -21,9 +21,11 @@ Links to resources that are helpful in developing and understanding the project.
 - [Official Mithril website](http://mithril.js.org/)
 - [Mithril presentation by Leo Horie](http://lhorie.github.io/mithril-presentation-duolingo/)
 - [Mithril tutorial (EntryList and Form)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
+- [D3 and Mithril example (coffeescript)](http://jsfiddle.net/ramnathv/fzLazo6y/6/)
 
 ## Coffeescript
-- [Coffeescript reference](https://arcturo.github.io/library/coffeescript/index.html)
+- [Official Coffeescript website](http://coffeescript.org/)
+- [The Little Book on Coffeescript](https://arcturo.github.io/library/coffeescript/index.html)
 
 ## Analytical/Bioinformatic Tools
 - [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)

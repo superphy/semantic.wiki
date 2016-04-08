@@ -4,6 +4,12 @@ This wiki provides some useful notes and links about the semantic version of Sup
 
 # Background
 
+# Project
+## General 
+## Back-end
+## Server-side
+## Front-end
+
 # Resources
 ## Ontologies
 

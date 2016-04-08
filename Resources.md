@@ -17,7 +17,7 @@ Links to resources that are helpful in developing and understanding the project.
 ## Mithril
 - [Official Mithril website](http://mithril.js.org/)
 - [Mithril presentation by Leo Horie](http://lhorie.github.io/mithril-presentation-duolingo/)
-- [Mithril tutorial (Event app)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
+- [Mithril tutorial (EntryList and Form)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
 
 ## Coffeescript
 - [Coffeescript reference](https://arcturo.github.io/library/coffeescript/index.html)

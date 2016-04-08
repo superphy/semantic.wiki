@@ -9,6 +9,6 @@ Includes general information about the project, including tips for co-ops.
 ## Server-side
 ## Front-end
 
-## [Resources]
+## [Resources](https://github.com/superphy/semantic/wiki/Resources)
 
 

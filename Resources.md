@@ -10,6 +10,7 @@ Links to resources that are helpful in developing and understanding the project.
 ## Ontologies
 - [Biological ontologies (OBO)](http://www.obofoundry.org/)
 - [GFVO](https://peerj.com/articles/933/)
+- [CARD Ontology](https://card.mcmaster.ca/)
 
 ## Blazegraph
 - [Blazegraph wiki](https://wiki.blazegraph.com/wiki/index.php/Main_Page)

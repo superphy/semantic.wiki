@@ -9,6 +9,21 @@
 - start `slurmctld` with `sudo /etc/init.d/slurmctld start`
 - start `slurmd` with `sudo /etc/init.d/slurmd start`
 - now `sinfo` should give you a non-error, and display the column headers for SLURM jobs
-
+- new jobs can be added to the queue with `srun ...`, `squeue` will show the job queue, `scontrol suspend id` will pause the job with the id specified, `scancel id` will cancel the job with the given id.
 
 ## CentOS
+- SLURM is not in the package manager, so download the [latest stable version](http://www.schedmd.com/#repos)
+- you must install `munge` and `munge-devel` before installing SLURM
+- follow the `configure` `make` `sudo make install` installation guide
+- same as for Debian, create a `slurm.conf` file, but place it: `/usr/local/etc/slurm.conf`
+- create user `slurm`, and change ownership of `/usr/local/sbin/slurmctld`
+- make sure the logfile can be created by user `slurm`
+- problems were encountered with munge and the default location of SLURM, so the logfile location of munge was changed to syslog with the following:
+- `sudo systemctl edit --system --full munge`
+- the line was changed to: `ExecStart=/usr/sbin/munged --syslog` 
+- start munge with `sudo systemctl enable munge` then `sudo systemctl start munge`
+- now `sinfo`, `srun` etc. should work
+
+
+
+

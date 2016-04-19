@@ -22,6 +22,7 @@
 - `sudo systemctl edit --system --full munge`
 - the line was changed to: `ExecStart=/usr/sbin/munged --syslog` 
 - start munge with `sudo systemctl enable munge` then `sudo systemctl start munge`
+- start `sudo /usr/local/sbin/slurmctld start` and `sudo /usr/local/sbin/slurmd start`
 - now `sinfo`, `srun` etc. should work
 
 

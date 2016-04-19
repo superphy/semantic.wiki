@@ -5,4 +5,4 @@ _Note that not all the relationships between classes are shown since the UML of 
 
 ## SLURM (Simple Linux Utility for Resource Management)
 * [SLURM website](http://slurm.schedmd.com/)
-* [SLURM install guide]()
+* [SLURM install guide](https://github.com/superphy/semantic/wiki/SLURM-install-guide)

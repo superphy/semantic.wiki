@@ -1,6 +1,9 @@
 # Resources
 Links to resources that are helpful in developing and understanding the project. Please add to it if you find something useful!
 
+## SuperPhy
+- [SuperPhy paper](http://bmcmicrobiol.biomedcentral.com/articles/10.1186/s12866-016-0680-0)
+
 ## Biology
 - [Digital pathogen surveillance](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4531805/)
 - [Public Health Genomics, E. coli example](http://journals.cambridge.org/abstract_S0950268814002696)
@@ -8,6 +11,7 @@ Links to resources that are helpful in developing and understanding the project.
 - [Pan-genome review](http://www.sciencedirect.com/science/article/pii/S1369527414001830)
 
 ## Ontologies
+- [Protégé OWL Tutorial](http://mowl-power.cs.man.ac.uk/protegeowltutorial/resources/ProtegeOWLTutorialP4_v1_3.pdf)
 - [Biological ontologies (OBO)](http://www.obofoundry.org/)
 - [GFVO](https://peerj.com/articles/933/)
 - [CARD Ontology](https://card.mcmaster.ca/)

@@ -27,7 +27,7 @@ Currently the workflow is divided into separate files.
 - `contig_upload.py`: Uploads contigs for all the genomes without contigs that are uploaded into the database. Also performs sequence validation using methods from `sequence_validation.py`
 
 ####/tests
-Unit tests for uploader
+Unit tests for uploader. Some of the tests are run on the assumption that Blazegraph has no data in it.
 
 ####/uml
 UML diagrams for the classes in the uploader

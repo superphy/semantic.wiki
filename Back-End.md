@@ -1,3 +1,21 @@
+## Back-end structure
+Most of the back-end is in the folder `superphy/src/upload`
+```
+upload
+├── ontology
+├── python
+│   ├── classes
+│   ├── data
+│   ├── ontologies -> ../ontology
+│   ├── outputs
+│   ├── release-rgi-v3.0.1
+│   │   └── mgm
+│   ├── samples
+│   └── tmp
+├── tests
+└── uml
+```
+
 ## UMLs
 _Note that not all the relationships between classes are shown since the UML of the entire project is broken up into categories below_
 * [Classes UML](https://drive.google.com/open?id=0ByyRuNDefwuUelhNai05TlpOYXc)

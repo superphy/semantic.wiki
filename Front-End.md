@@ -15,12 +15,15 @@ mithril
 ├── coffee_old
 ├── css
 │   └── font-awesome-4.5.0
-│       ├── css
-│       ├── fonts
-│       ├── less
-│       └── scss
 ├── images
 ├── js
 │   └── d3
 └── less
 ```
+####/coffee
+Holds all the `coffee` files for the front-end pages. Folder is split up into more directories:
+- `Components`: Reusable components of the pages
+- `Models`: Data models
+- `Pages`: Page "skeletons" for the components
+####/coffee_old
+####/css

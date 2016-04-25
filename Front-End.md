@@ -13,8 +13,6 @@ mithril
 │   └── Pages
 │       └── Auth
 ├── coffee_old
-│   ├── Components
-│   └── Pages
 ├── css
 │   └── font-awesome-4.5.0
 │       ├── css

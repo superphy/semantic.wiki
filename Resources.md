@@ -37,3 +37,6 @@ Links to resources that are helpful in developing and understanding the project.
 - [Biopython](http://biopython.org/)
 - [Panseq](http://www.biomedcentral.com/1471-2105/11/461)
 - [RGI (CARD)](https://card.mcmaster.ca/analyze/rgi)
+
+## UMLs
+- [PlantUML](http://plantuml.com/)

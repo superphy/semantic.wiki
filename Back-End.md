@@ -14,8 +14,14 @@ upload
 ├── tests
 └── uml
 ```
+####/data
+Contains JSON files with information on `hosts`, `host_categories`, `microbes`, `sources`, and `syndromes` for pre-loading into the database. A validation database for NCBI BLAST is also present.
+
 ####/ontology
 All ontologies used in SuperPhy
+
+####/outputs
+Where error logs are sent. Error logging is currently done through file IO statements, but it could be replaced with Python's `logging` module.
 
 ####/python
 Python scripts for the uploader
@@ -24,11 +30,11 @@ Python scripts for the uploader
 Currently the workflow is divided into separate files.
 - `main.py`: Initalizes the Blazegraph namespace and uploads all ontologies to the database.
 - `metadata_upload.py`: Uploads sample genome files and gene files. 
-- `contig_upload.py`: Uploads contigs for all the genomes without contigs that are uploaded into the database. Also performs sequence validation using methods from `sequence_validation.py`
-- `gene_location_upload.py`: Performs the gene identification analysis.
+- `contig_upload.py`: Uploads contigs for all the genomes without contigs that are uploaded into the database by downloading the sequence FASTA file. Also performs sequence validation using methods from `sequence_validation.py`
+- `gene_location_upload.py`: Performs the gene identification analysis. Reference genes must be found for virulence factors, and then they are BLASTed for gene identification. AMR gene analysis uses the RGI from CARD.
 
-####/outputs
-Where error logs are sent. Error logging is currently done through file IO statements, but it could be replaced with Python's `logging` module.
+####/samples
+Sample files for uploading.
 
 ####/tests
 Unit tests for uploader. Some of the tests are run on the assumption that Blazegraph has no data in it.

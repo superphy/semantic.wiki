@@ -25,5 +25,12 @@ Holds all the `coffee` files for the front-end pages. Folder is split up into mo
 - `Components`: Reusable components of the pages
 - `Models`: Data models
 - `Pages`: Page "skeletons" for the components
+
 ####/coffee_old
+Old coffee code
+
 ####/css
+Compiled CSS from the less files. All of these files are gitignored.
+
+####/less
+All Less styling files.

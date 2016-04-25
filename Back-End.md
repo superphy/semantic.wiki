@@ -22,9 +22,9 @@ Python scripts for the uploader
 
 #####Workflow
 Currently the workflow is divided into separate files.
-`main.py`: Initalizes the Blazegraph namespace and uploads all ontologies to the database.
-`metadata_upload.py`: Uploads sample genome files and gene files. 
-`contig_upload.py`: Uploads contigs for all the genomes without contigs that are uploaded into the database. Also performs sequence validation using methods from `sequence_validation.py`
+- `main.py`: Initalizes the Blazegraph namespace and uploads all ontologies to the database.
+- `metadata_upload.py`: Uploads sample genome files and gene files. 
+- `contig_upload.py`: Uploads contigs for all the genomes without contigs that are uploaded into the database. Also performs sequence validation using methods from `sequence_validation.py`
 
 ####/tests
 Unit tests for uploader

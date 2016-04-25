@@ -7,7 +7,7 @@ This wiki provides some useful notes and links about the semantic version of Sup
 Includes general information about the project, including tips for co-ops.
 ## [Back-end](https://github.com/superphy/semantic/wiki/Back-End)
 ## Server-side
-## Front-end
+## [Front-end](https://github.com/superphy/semantic/wiki/Front-End)
 
 ## [Resources](https://github.com/superphy/semantic/wiki/Resources)
 

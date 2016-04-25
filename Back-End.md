@@ -27,6 +27,9 @@ Currently the workflow is divided into separate files.
 - `contig_upload.py`: Uploads contigs for all the genomes without contigs that are uploaded into the database. Also performs sequence validation using methods from `sequence_validation.py`
 - `gene_location_upload.py`: Performs the gene identification analysis.
 
+####/outputs
+Where error logs are sent. Error logging is currently done through file IO statements, but it could be replaced with Python's `logging` module.
+
 ####/tests
 Unit tests for uploader. Some of the tests are run on the assumption that Blazegraph has no data in it.
 

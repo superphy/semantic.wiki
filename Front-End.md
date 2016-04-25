@@ -22,9 +22,10 @@ mithril
 ```
 ####/coffee
 Holds all the `coffee` files for the front-end pages. Folder is split up into more directories:
-- `Components`: Reusable components of the pages
+- `Components`: Reusable [components](https://github.com/superphy/semantic/wiki/Components) of the pages
 - `Models`: Data models
 - `Pages`: Page "skeletons" for the components
+All coffee pages are compiled into a one-page Javascript file.
 
 ####/coffee_old
 Old coffee code

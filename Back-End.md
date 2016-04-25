@@ -9,12 +9,22 @@ upload
 │   ├── ontologies -> ../ontology
 │   ├── outputs
 │   ├── release-rgi-v3.0.1
-│   │   └── mgm
 │   ├── samples
 │   └── tmp
 ├── tests
 └── uml
 ```
+####/ontology
+All ontologies used in SuperPhy
+
+####/python
+Python scripts for the uploader
+
+####/tests
+Unit tests for uploader
+
+####/uml
+UML diagrams for the classes in the uploader
 
 ## UMLs
 _Note that not all the relationships between classes are shown since the UML of the entire project is broken up into categories below_

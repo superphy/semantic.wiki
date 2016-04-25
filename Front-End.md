@@ -26,7 +26,7 @@ Holds all the `coffee` files for the front-end pages. Folder is split up into mo
 - `Models`: Data models
 - `Pages`: Page "skeletons" for the components
 
-All coffee pages are compiled into a one-page Javascript file.
+All `coffee` pages are compiled into a one-page Javascript file.
 
 ####/coffee_old
 Old coffee code

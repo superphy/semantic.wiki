@@ -1,4 +1,8 @@
-## Back-end structure
+The back-end mostly consists of the python uploader for data, Blazegraph, and Flask (as the intermediate between database and front-end).
+
+#Uploader 
+
+## Uploader structure
 Most of the back-end is in the folder `superphy/src/upload`
 ```
 upload
@@ -49,6 +53,11 @@ UML diagrams for the classes in the uploader
 _Note that not all the relationships between classes are shown since the UML of the entire project is broken up into categories below_
 * [Classes UML](https://drive.google.com/open?id=0ByyRuNDefwuUelhNai05TlpOYXc)
 * [Uploader UML](https://drive.google.com/open?id=0ByyRuNDefwuUOG9BRTIxNTNnM1E)
+
+# Flask
+###Notes
+(i.e. haven't really figured out how to organize these thoughts yet)
+- Format the data in Flask using Python when sending/getting requests, not in Mithril.
 
 ## SLURM (Simple Linux Utility for Resource Management)
 * [SLURM website](http://slurm.schedmd.com/)

@@ -20,6 +20,7 @@ upload
 ```
 ####data/
 Contains JSON files with information on `hosts`, `host_categories`, `microbes`, `sources`, and `syndromes` for pre-loading into the database, as well as the gene data JSON files. A validation database for NCBI BLAST is also present.
+_Note: if you are missing the `superphy_vf.xml` file in this repository when you run the uploader, you can retrieve it from the NAS. It is a virulence factor BLAST result file.
 
 ####ontology/
 All ontologies used in SuperPhy. More is described below.

@@ -34,4 +34,4 @@ App =
 In the example above, the object `{arg1: "hello", arg2: "world"}` is passed in as an argument to `Foo`, and can be accessed through the `args` parameter (in both the controller and view). Furthermore, the controller can be accessed in the view through the `ctrl` parameter.
 
 
-WARNING: Do not put request methods in a view, as views are redrawn for most user actions like scrolling. Use a config method instead (see Matrix component for example).
+_**WARNING**: Do not put request methods in a view, as views are redrawn for most user actions like scrolling. Use a config method instead (see Matrix component for example)._

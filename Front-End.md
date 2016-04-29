@@ -2,7 +2,7 @@
 - Mithril.js
 - Coffeescript
 
-## Front-End structure
+## Front-end structure
 ```
 mithril
 ├── bower_components

@@ -1,4 +1,4 @@
-## Tech-Stack
+## Front-end tech-stack
 - Mithril.js
 - Coffeescript
 

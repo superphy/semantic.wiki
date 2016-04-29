@@ -22,7 +22,7 @@ upload
 Contains JSON files with information on `hosts`, `host_categories`, `microbes`, `sources`, and `syndromes` for pre-loading into the database, as well as the gene data JSON files. A validation database for NCBI BLAST is also present.
 
 ####ontology/
-All ontologies used in SuperPhy.
+All ontologies used in SuperPhy. More is described below.
 
 ####outputs/
 Where error logs are sent. Error logging is currently done through file IO statements, but it could be replaced with Python's `logging` module.

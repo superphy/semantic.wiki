@@ -20,7 +20,7 @@ mithril
 │   └── d3
 └── less
 ```
-####/coffee
+####coffee/
 Holds all the `coffee` files for the front-end pages. Folder is split up into more directories:
 - `Components`: [Reusable components](https://github.com/superphy/semantic/wiki/Components) of the pages
 - `Models`: [Data models](https://github.com/superphy/semantic/wiki/Models)
@@ -28,11 +28,11 @@ Holds all the `coffee` files for the front-end pages. Folder is split up into mo
 
 All `coffee` pages are compiled into a one-page Javascript file.
 
-####/coffee_old
+####coffee_old/
 Old Coffeescript code. Most likely not relevant anymore.
 
-####/css
+####css/
 Compiled CSS from the less files, in addition to CSS libraries (i.e. Font Awesome and Bootstrap). All of these files are gitignored.
 
-####/less
+####less/
 All Less styling files.

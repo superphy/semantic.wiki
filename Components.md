@@ -9,3 +9,5 @@ class GroupBrowse extends Page
 
 ## Components
 Each component class should at least have a `view` method (controllers are optional).
+
+WARNING: Do not put request methods in a view, as views are redrawn for most user actions like scrolling. Use a config method instead (see Matrix component for example).

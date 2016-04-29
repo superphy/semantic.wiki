@@ -1,6 +1,7 @@
 The back-end mostly consists of the python uploader for data, Blazegraph, and Flask (as the intermediate between database and front-end).
 
 #Uploader 
+The uploader is responsible for uploading data to Blazegraph, our triplestore database.
 
 ## Uploader structure
 Most of the back-end is in the folder `superphy/src/upload`

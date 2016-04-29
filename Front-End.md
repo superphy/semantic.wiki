@@ -20,6 +20,8 @@ mithril
 │   └── d3
 └── less
 ```
+####bower-components/
+Currently only has the [mithril components by eddyystop](https://github.com/eddyystop/mithril-components)
 ####coffee/
 Holds all the `coffee` files for the front-end pages. Folder is split up into more directories:
 - `Components`: [Reusable components](https://github.com/superphy/semantic/wiki/Components) of the pages

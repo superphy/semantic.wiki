@@ -56,6 +56,10 @@ _Note that not all the relationships between classes are shown since the UML of 
 * [Classes UML](https://drive.google.com/open?id=0ByyRuNDefwuUelhNai05TlpOYXc)
 * [Uploader UML](https://drive.google.com/open?id=0ByyRuNDefwuUOG9BRTIxNTNnM1E)
 
+## Ontologies
+Ontologies are almost like the backbone of the triplestore database, as they lay out the models and relationships for the data.
+We've been using [Protégé](http://protege.stanford.edu/) to edit our ontologies as it provides a nice user interface. There is a tutorial available in the resources page.
+
 # Flask
 ###Notes
 (i.e. haven't really figured out how to organize these thoughts yet)

@@ -12,7 +12,7 @@ You should skim or read the following links in order to get a base of knowledge 
 The reason we are writing wiki article is because you are going to have a great time coding if you follow the following mindset:
 > **I will program in the same coding style as my peers and predesessors! I will follow a Ccommon Coding Style!**
 
-The links provided may or may not conform to the styles we are using in SuperPhy. It is important to note that it is far easier to work w
+The links provided may or may not conform to the styles we are using in SuperPhy. It is important to note that it is far easier to work with legacy code if you know what different tropes of objects do.
 
 ## Hello World ##
 Okay! So we are ready to make our first component. All of 

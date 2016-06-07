@@ -18,4 +18,5 @@ You should skim or read the following links in order to get a base of knowledge 
 
 
 ## Hello World ##
-Okay! So we are ready to make our first component. All of 
+Okay! So we are ready to make our first component.
+https://jsfiddle.net/oLeqx0za/

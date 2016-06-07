@@ -6,8 +6,8 @@ You should skim or read the following links in order to get a base of knowledge 
 
 * [CoffeeScript Overview](http://coffeescript.org/)
 * [Mithril 101 - Getting Started](http://mithril.js.org/getting-started.html)
-* [Mithril 101 - How routing works](http://mithril.js.org/routing.html)
-* [Mithril 101 - Components](http://mithril.js.org/components.html)
+* [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
+* [Mithril 103 - Components](http://mithril.js.org/components.html)
 
 
 

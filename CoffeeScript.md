@@ -9,6 +9,9 @@ You should skim or read the following links in order to get a base of knowledge 
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
 * [Mithril 103 - Components](http://mithril.js.org/components.html)
 
+"HELLO"
 
+The links provided may or may not conform to the styles we are using in SuperPhy. It is important to note that it is far easier to work w
 
 ## Hello World ##
+Okay! So we are ready to make our first component. All of 

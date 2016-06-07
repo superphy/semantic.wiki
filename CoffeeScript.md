@@ -4,9 +4,11 @@ For those of us new to CoffeeScript and Mithril, the challenges inherent with le
 
 You should skim or read the following links in order to get a base of knowledge to work with going forward:
 
-    http://coffeescript.org/
+    [CoffeeScript Overview](http://coffeescript.org/)
     http://mithril.js.org/getting-started.html
     http://mithril.js.org/routing.html
     http://mithril.js.org/components.html
+
+
 
 ## Hello World ##

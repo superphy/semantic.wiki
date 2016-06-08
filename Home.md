@@ -4,9 +4,11 @@
 
 
 ## [Project Overview](https://github.com/superphy/semantic/wiki/Project-Overview) 
+
 Important information about the project as well as tips for co-op students.
 
 ## [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
+
 Information on data structuring, storage, and querying.
 
 ## [Front-end](https://github.com/superphy/semantic/wiki/Front-End)
@@ -23,3 +25,4 @@ A CoffeeScript and Mithril tutorial.
 
 ## [SLURM Install Guide](https://github.com/superphy/semantic/wiki/SLURM-install-guide)
 A step-by-step guide to installing SLURM (Simple Linux Utility for Resource Management)
+

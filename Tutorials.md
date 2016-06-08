@@ -1,4 +1,17 @@
 # Mithril & CoffeeScript Tutorial #
+## NOTES ##
+#### CoffeeScript ####
+What is CoffeeScript? How is it different from JavaScript?
+How do I make an object?
+How do I make a subclass?
+Examples of How to do both.
+#### Mithril ####
+How do I make a basic page? (view)
+How do I define a route?
+How do I go from page to page?
+How do I get data from a database? (model
+How do I change/update some data?
+## /NOTES ##
 
 For those of us new to CoffeeScript and Mithril, the challenges inherent with learning a new language, and a new framework can lead to more than a few headaches. This page is for starting out with SuperPhy and learning how to program the front-end interface. The target audience is for this is a new Coop, with experience programming, but not necessarily any experience with either Mithril or CofeeScript.
 

@@ -4,7 +4,7 @@
 
 
 ## [Project Overview](https://github.com/superphy/semantic/wiki/Project-Overview) 
-General information about the project and tips for co-ops.
+Important information about the project as well as tips for co-op students.
 
 ## [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
 Information on data structuring, storage, and querying.

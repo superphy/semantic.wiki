@@ -18,23 +18,19 @@ You should skim or read the following links in order to get a base of knowledge 
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
 * [Mithril 103 - Components](http://mithril.js.org/components.html)
 
-### CoffeeScript ###
-#### What is CoffeeScript? How is it different from JavaScript? ####
-How do I make an object?
-How do I make a subclass?
-Examples of How to do both.
-### Mithril ###
-How do I make a basic page? (view)
-How do I define a route?
-How do I go from page to page?
-How do I get data from a database? (model
-How do I change/update some data?
-
-
-
 `@` is the CoffeeScript version of JavaScript's `this` keyword.
 a `static` component is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. (See Hello World!)
 
+### Mithril ###
+#### How do I define a route? ####
+FOO BAR BING BANG
+
+
+How do I make a basic page? (view)
+
+How do I go from page to page?
+How do I get data from a database? (model
+How do I change/update some data?
 
 ## [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/) ##
     class Hello

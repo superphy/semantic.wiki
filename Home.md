@@ -20,8 +20,12 @@ Server-side information.
 ## [Resources](https://github.com/superphy/semantic/wiki/Resources)
 Links for further reading.
 
-## [Mithril & CoffeeScript Tutorial](https://github.com/superphy/semantic/wiki/CoffeeScript)
+## [Mithril & CoffeeScript Tutorial](https://github.com/superphy/semantic/wiki/Tutorials)
 Tutorial information.
 
 ## [SLURM Install Guide](https://github.com/superphy/semantic/wiki/SLURM-install-guide)
 A step-by-step guide to installing SLURM (Simple Linux Utility for Resource Management)
+
+
+
+![Superphy](https://github.com/superphy/version-1/blob/master/App/Pictures/superphy_logo_with_title.png)

@@ -18,12 +18,12 @@ You should skim or read the following links in order to get a base of knowledge 
 
 ## Hello World ##
     class Hello
-    @view: (ctrl) ->
-    	m('.', "Hello World!")
+        @view: (ctrl) ->
+    	    m('.', "Hello World!")
 
-m.route(document.body, "/"
-    "/": Hello
-)
+    m.route(document.body, "/"
+        "/": Hello
+    )
 
 
 Okay! So we are ready to make our first component.

@@ -3,7 +3,7 @@
 <center>Welcome to the SuperPhy 2.0 Wiki. This document provides useful information to get you up to speed with the project, as well as links about the semantic version of SuperPhy.</center>
 
 
-## [Project Overview](https://github.com/superphy/semantic/wiki/General) 
+## [Project Overview](https://github.com/superphy/semantic/wiki/Project-Overview) 
 General information about the project and tips for co-ops.
 
 ## [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)

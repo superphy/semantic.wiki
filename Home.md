@@ -2,7 +2,7 @@
 
 Welcome to the SuperPhy 2.0 Wiki!
 
-This document provides useful information to get you up to speed with the project background, as well as links about the semantic version of SuperPhy.
+This document provides useful information to get you up to speed with the project, as well as links about the semantic version of SuperPhy.
 
 
 ## [Project Overview](https://github.com/superphy/semantic/wiki/General) 

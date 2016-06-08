@@ -12,6 +12,8 @@ How do I go from page to page?
 How do I get data from a database? (model
 How do I change/update some data?
 
+## Introduction ##
+
 For those of us new to CoffeeScript and Mithril, the challenges inherent with learning a new language, and a new framework can lead to more than a few headaches. This page is for starting out with SuperPhy and learning how to program the front-end interface. The target audience is for this is a new Coop, with experience programming, but not necessarily any experience with either Mithril or CofeeScript.
 
 The reason we are writing wiki article is because you are going to have a great time coding if you follow the following mindset:

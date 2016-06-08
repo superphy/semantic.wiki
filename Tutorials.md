@@ -9,7 +9,7 @@ The reason we are writing wiki article is because you are going to have a great 
 
 The links provided may or may not conform to the styles we are using in SuperPhy. It is important to note that it is far easier to work with legacy code if you know what different tropes of objects do. If you work in the same style as your previous peers, you will be able to understand how they worked. I won't promise that we do things in the most efficient way possible, but we will try to at least be consistent.
 
-### Getting Started ###
+### Lesson 1: Getting Started ###
 
 You should skim or read the following links in order to get a base of knowledge to work with going forward:
 
@@ -20,6 +20,24 @@ You should skim or read the following links in order to get a base of knowledge 
 
 `@` is the CoffeeScript version of JavaScript's `this` keyword.
 a `static` component is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. (See Hello World!)
+
+## [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/) ##
+    m.route(document.body, "/"
+        "/": view: -> m('.', "Hello World!")
+    )
+
+## Lesson 2: Separation of Responsibilities. ##
+    class Hello
+        @view: () ->
+    	    m('.', "Hello World!")
+
+    m.route(document.body, "/"
+        "/": Hello
+    )
+
+
+
+
 
 ### Mithril ###
 #### How do I define a route? ####
@@ -32,13 +50,6 @@ How do I go from page to page?
 How do I get data from a database? (model
 How do I change/update some data?
 
-## [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/) ##
-    class Hello
-        @view: (ctrl) ->
-    	    m('.', "Hello World!")
 
-    m.route(document.body, "/"
-        "/": Hello
-    )
 ### Explanaiton: ###
 We created a class Hello. 

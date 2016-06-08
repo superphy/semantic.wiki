@@ -28,27 +28,27 @@ a `static` component is a component that doesn't have a controller to deal with 
     )
 
 ## Lesson 2: Separation of Responsibilities. ##
-class Hello
-    class Name
-        constructor: (name) ->
-            this.name = name or "Bryce"
-            return
-        greet: () ->
-            return  "Hello #{@name}!"
+    class Hello
+        class Name
+            constructor: (name) ->
+                this.name = name or "Bryce"
+                return
+            greet: () ->
+                return  "Hello #{@name}!"
 
-    @controller: () ->
-        @me = new Name()
-        @you = new Name("Coop")
-        return this
-    @view: (ctrl) ->
-        m('.'
-          m('.', ctrl.you.greet())
-          m('.', ctrl.me.greet())
-        )
+        @controller: () ->
+            @me = new Name()
+            @you = new Name("Coop")
+            return this
+        @view: (ctrl) ->
+            m('.'
+              m('.', ctrl.you.greet())
+              m('.', ctrl.me.greet())
+            )
 
-m.route(document.body, "/"
-    "/": Hello
-)
+    m.route(document.body, "/"
+        "/": Hello
+    )
 
 
 

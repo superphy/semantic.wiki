@@ -13,21 +13,26 @@ In order for everyone on the team to be aware of changes and updates, we sue the
 + **Asana**: Asana is used for tracking tasks and project goals. It is recommended that you set weekly and daily goals to help you with tracking your progress.
 
 
-### Brief Technical Information
+### Brief Technical Information - Model-View-Controller (MVC) framework 
 
-##### Model-View-Controller framework - what is it and why do we use it?
+**What is MVC?**
 
-The Model-view-controller (MVC) is a software development pattern used to isolate design logic from the user interface. 
+The Model-view-controller is a software development pattern used to isolate design logic from the user interface. 
 
-The MVC model is used in the development of this application because it promotes code usability (and re-usability), and allows for division of concern into different components of the code. The division of software components are defined as follows:
+**Why do we use MVC?**
+
+The MVC model is used in the development of this application because it has many advantages: it promotes code usability (and re-usability), and allows for division of concern into different components of the code. It also provides better readability, maintainability, and extensibility, and it allows us to change the view without touching the underlying business logic and to define several views of the same data. [1]
+
+The division of software components are defined as follows:
 
 1. **Model**: is the "brains" of the application. This is the software logic (or business rules) used to define how data is manipulated.
 
 2. **View**: is the presentation layer of the application that corresponds to the user interface. It defines the things that will be displayed on the screen (e.g. text, check-boxes, color). Each time a page in the SuperPhy application is loaded (or reloaded), the view component is called and the page is rendered.
 
-3. **Controller**: the controller handles communication between the users of the application and the model. Users interact with the interface produced by the view component, and when this interaction between the view and the model happens, the controller contains code to deal with the interactions. Actions such as keystrokes and mouse movements are piped into the model or view as required. [1] The controller component typically contains various functions.
+3. **Controller**: the controller handles communication between the users of the application and the model. Users interact with the interface produced by the view component, and when this interaction between the view and the model happens, the controller contains code to deal with the interactions. Actions such as keystrokes and mouse movements are piped into the model or view as required. [2] The controller component typically contains various functions.
 
-The diagram below illustrates this concept.
+
+The diagram below illustrates this concept. [3]
 
 ![ModelViewController](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller.png)
 
@@ -41,8 +46,10 @@ Historically, most bugs are to be tracked through the issues feature in GitHub. 
 
 ### References
 
-[1] [MVC on Code Project](http://www.codeproject.com/Articles/25057/Simple-Example-of-MVC-Model-View-Controller-Design)
+[1] [MVC on SAP](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)
 
-[2] [MVC Diagramatically](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)
+[2] [MVC on Code Project](http://www.codeproject.com/Articles/25057/Simple-Example-of-MVC-Model-View-Controller-Design)
 
-[3] [Great video on MVC ~5 min](https://www.youtube.com/watch?v=qXRcVhWxuaU)
+[3] [MVC Diagramatically](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)
+
+[Great video on MVC ~5 min](https://www.youtube.com/watch?v=qXRcVhWxuaU)

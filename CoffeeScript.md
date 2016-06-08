@@ -16,7 +16,15 @@ You should skim or read the following links in order to get a base of knowledge 
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
 * [Mithril 103 - Components](http://mithril.js.org/components.html)
 
-
 ## Hello World ##
+    class Hello
+    @view: (ctrl) ->
+    	m('.', "Hello World!")
+
+m.route(document.body, "/"
+    "/": Hello
+)
+
+
 Okay! So we are ready to make our first component.
 [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/)

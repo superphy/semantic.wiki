@@ -24,7 +24,4 @@ You should skim or read the following links in order to get a base of knowledge 
     m.route(document.body, "/"
         "/": Hello
     )
-
-
-Okay! So we are ready to make our first component.
 [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/)

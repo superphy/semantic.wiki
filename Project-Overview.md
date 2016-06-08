@@ -34,12 +34,20 @@ The division of software components are defined as follows:
 
 The diagrams below illustrate this concept.
 
+***
 
-![ModelViewController](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller2.png) [3]
+<img src="https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller2.png" width="500">
+
+[3]
 
 ***
 
-![ModelViewController2](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller.png) [4]
+![ModelViewController2](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller.png) 
+
+[4]
+
+***
+
 
 #### How do YOU learn?
 

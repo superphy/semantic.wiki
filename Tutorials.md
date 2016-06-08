@@ -23,6 +23,7 @@ You should skim or read the following links in order to get a base of knowledge 
 a `static` component is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. (See Hello World!)
 
 ## [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/) ##
+How do I make a basic page? (view)
     m.route(document.body, "/"
         "/": view: -> m('.', "Hello World!")
     )
@@ -51,6 +52,9 @@ a `static` component is a component that doesn't have a controller to deal with 
     )
 
 ## Lesson 3: Routing Object. ##
+#### How do I define a route? ####
+How do I go from page to page?
+
     Routes = {}
     Routes.add = (route, class_, args) ->
         args = args || {}
@@ -86,17 +90,35 @@ a `static` component is a component that doesn't have a controller to deal with 
             )
 
     m.route(document.body, "/", Routes.routes)
+## Lesson 4: Inheritance ##
+    Routes = {}
+    Routes.add = (route, class_, args) ->
+        args = args || {}
+        Routes.routes ?= {}
+        if route.substring(0,1) is '/'
+            route = route.substring(1)
+        Routes.routes["/#{route}"] = view: -> m.component(class_, args)
 
-### Mithril ###
-#### How do I define a route? ####
-<span style="color:red">FOO BAR BING BANG</span>
+    class SuperComponent
+        @view: (args) ->
+            args = args or {}
+            m('.', "This is From the SuperComponent", args)
 
-How do I make a basic page? (view)
+    class SubComponent extends SuperComponent
+        Routes.add('/', this)
+        @controller: () ->
+            @data = m.prop('')
+            return this
+        @view:(ctrl, args) ->
+            return super(
+                m('.', "This is From the SubComponent", args)
+            )
 
-How do I go from page to page?
+    m.route(document.body, "/", Routes.routes)
+
+## Lesson 4: Promise Objects. ##
+
+
+
 How do I get data from a database? (model
 How do I change/update some data?
-
-
-### Explanaiton: ###
-We created a class Hello. 

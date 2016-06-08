@@ -1,16 +1,4 @@
 # Mithril & CoffeeScript Tutorial #
-## NOTES ##
-### CoffeeScript ###
-What is CoffeeScript? How is it different from JavaScript?
-How do I make an object?
-How do I make a subclass?
-Examples of How to do both.
-### Mithril ###
-How do I make a basic page? (view)
-How do I define a route?
-How do I go from page to page?
-How do I get data from a database? (model
-How do I change/update some data?
 
 ## Introduction ##
 
@@ -19,7 +7,7 @@ For those of us new to CoffeeScript and Mithril, the challenges inherent with le
 The reason we are writing wiki article is because you are going to have a great time coding if you follow the following mindset:
 > **I will program in the same coding style as my peers and predesessors! I will follow a Common Coding Style!**
 
-The links provided may or may not conform to the styles we are using in SuperPhy. It is important to note that it is far easier to work with legacy code if you know what different tropes of objects do.
+The links provided may or may not conform to the styles we are using in SuperPhy. It is important to note that it is far easier to work with legacy code if you know what different tropes of objects do. If you work in the same style as your previous peers, you will be able to understand how they worked. I won't promise that we do things in the most efficient way possible, but we will try to at least be consistent.
 
 ### Getting Started ###
 
@@ -30,8 +18,23 @@ You should skim or read the following links in order to get a base of knowledge 
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
 * [Mithril 103 - Components](http://mithril.js.org/components.html)
 
+### CoffeeScript ###
+#### What is CoffeeScript? How is it different from JavaScript? ####
+How do I make an object?
+How do I make a subclass?
+Examples of How to do both.
+### Mithril ###
+How do I make a basic page? (view)
+How do I define a route?
+How do I go from page to page?
+How do I get data from a database? (model
+How do I change/update some data?
+
+
+
 `@` is the CoffeeScript version of JavaScript's `this` keyword.
 a `static` component is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. (See Hello World!)
+
 
 ## [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/) ##
     class Hello

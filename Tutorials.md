@@ -24,7 +24,8 @@ The links provided may or may not conform to the styles we are using in SuperPhy
 
 When we refer to a `static` component. It is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. See this lesson's exercise for an example of that.
 
-If you want to start testing things out, an empty project with the correct jsfiddle settings are [here](https://jsfiddle.net/Bryce_Drew/98fLmx5v/).
+### [Empty Project](https://jsfiddle.net/Bryce_Drew/98fLmx5v/). ###
+If you want to start testing things out, an empty project with the correct JSFiddle settings are linked above.
 
 ### Hello World! ###
 This exercise will show you how to make the simplest implementation of a Mithril view. This simply populates the document.body DOM element with a div containing a string "Hello World", when the user is at the root of the view.

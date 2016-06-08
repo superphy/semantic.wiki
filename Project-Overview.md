@@ -32,9 +32,14 @@ The division of software components are defined as follows:
 3. **Controller**: the controller handles communication between the users of the application and the model. Users interact with the interface produced by the view component, and when this interaction between the view and the model happens, the controller contains code to deal with the interactions. Actions such as keystrokes and mouse movements are piped into the model or view as required. [2] The controller component typically contains various functions.
 
 
-The diagram below illustrates this concept. [3]
+The diagrams below illustrate this concept.
 
-![ModelViewController](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller.png)
+
+![ModelViewController](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller2.png) [3]
+
+***
+
+![ModelViewController2](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller.png) [4]
 
 #### How do YOU learn?
 
@@ -50,6 +55,6 @@ Historically, most bugs are to be tracked through the issues feature in GitHub. 
 
 [2] [MVC on Code Project](http://www.codeproject.com/Articles/25057/Simple-Example-of-MVC-Model-View-Controller-Design)
 
-[3] [MVC Diagramatically](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)
+[3] [Great video on MVC ~5 min](https://www.youtube.com/watch?v=qXRcVhWxuaU)
 
-[Great video on MVC ~5 min](https://www.youtube.com/watch?v=qXRcVhWxuaU)
+[4] [MVC Diagramatically](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)

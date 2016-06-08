@@ -50,8 +50,42 @@ a `static` component is a component that doesn't have a controller to deal with 
         "/": Hello
     )
 
+## Lesson 3: Routing Object. ##
+    Routes = {}
+    Routes.add = (route, class_, args) ->
+        args = args || {}
+        Routes.routes ?= {}
+        if route.substring(0,1) is '/'
+            route = route.substring(1)
+        Routes.routes["/#{route}"] = view: -> m.component(class_, args)
 
+    class Hello
+        Routes.add("/Hello", this)
+        class Name
+            constructor: (name) ->
+                this.name = name or "Bryce"
+                return
+            greet: () ->
+                return  "Hello #{@name}!"
 
+        @controller: () ->
+            @me = new Name()
+            @you = new Name("Coop")
+            return this
+        @view: (ctrl) ->
+            m('.'
+                m('.', ctrl.you.greet())
+                m('.', ctrl.me.greet())
+            )
+
+    class Api
+        Routes.add('/', this)
+        @view: (ctrl, args) ->
+            m('.'
+                m('.', key) for key in Object.keys(Routes.routes).sort()
+            )
+
+    m.route(document.body, "/", Routes.routes)
 
 ### Mithril ###
 #### How do I define a route? ####

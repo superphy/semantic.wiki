@@ -22,3 +22,6 @@ Links for further reading.
 
 ## [Mithril & CoffeeScript Tutorial](https://github.com/superphy/semantic/wiki/CoffeeScript)
 Tutorial information.
+
+## [SLURM Install Guide](https://github.com/superphy/semantic/wiki/SLURM-install-guide)
+A step-by-step guide to installing SLURM (Simple Linux Utility for Resource Management)

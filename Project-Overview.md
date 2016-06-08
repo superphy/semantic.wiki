@@ -1,0 +1,44 @@
+# Project Overview
+
+## Background Information
+
+SuperPhy is an online predictive genomics platform that will help provide important organism-specific knowledge from the growing amounts of genome data. The application will be used to analyze information generated from whole-genome sequencing, specifically information on the bacteria Escherichia coli (E. coli). This analysis may benefit health research, epidemiology, clinical medicine and ecology. The current platform is being remodeled as it has problems scaling from 2,000 to 20,000 genomes.
+
+The platform consists of three views for interacting with the genome data. The first is a list-based or table-based view which should allow the user to dynamically add and remove columns of meta-data information to customize their view. Another component is the map-based graph which allows the user to focus on a specific geographical region and analyze meta-data relating to the selected genomes in that area. Finally, the tree-based view displays relationships between sets of selected genome data with the ability to expand or collapse additional information relating to the selected group or node.
+
+Further information can be found on the paper linked [here](https://github.com/superphy/semantic/wiki/Resources#superphy).
+
+
+## Communication Tools
+In order for everyone on the team to be aware of changes and updates, we sue these two online communication tools throughout the day to stay updated on what everyone is working on.
+
+###### Slack
+Slack is the is the primary means of communication for the Superphy team. 
+
+###### Asana
+Asana is used for tracking tasks and project goals. It is recommended to set weekly/daily goals to help you with tracking your progress.
+
+
+## Brief Technical Information
+
+##### Model-View-Controller framework - what is it and why do we use it?
+
+The Model-view-controller (MVC) is a pattern used to isolate business logic from the user interface. Using MVC, the Model represents the information (the data) of the application and the business rules used to manipulate the data, the View corresponds to elements of the user interface such as text, checkbox items, and so forth, and the Controller manages details involving the communication between the model and view. The controller handles user actions such as keystrokes and mouse movements and pipes them into the model or view as required. [1]
+
+
+![ModelViewController](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller.png)
+
+##### How do YOU learn?
+
+Everyone learns differently. You might find it helpful to brush up on your JavaScript (or CoffeeScript) skills before you proceed with implementing features in the application. However, some of your best learning will probably happen during the time you spend debugging the code, so there is great value in jumping in and seeing how things work.
+
+## Bugs
+
+Historically, most bugs are to be tracked through the issues feature in Github. Feel free to look through them and tackle any, and add to the list if you find any others.
+
+## References
+
+[1] [MVC on Code Project](http://www.codeproject.com/Articles/25057/Simple-Example-of-MVC-Model-View-Controller-Design)
+
+[2] [MVC Diagramatically](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)
+

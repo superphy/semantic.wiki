@@ -2,7 +2,7 @@ SuperPhy is an online predictive genomics platform that will help provide import
 
 The platform consists of three views for interacting with the genome data. The first is a list-based or table-based view which should allow the user to dynamically add and remove columns of meta-data information to customize their view. Another component is the map-based graph which allows the user to focus on a specific geographical region and analyse meta-data relating to the selected genomes in that area. Finally, the tree-based view displays relationships between sets of selected genome data with the ability to expand or collapse additional information relating to the selected group or node.
 
-Further information can be found on the paper linked [here](https://github.com/superphy/semantic/wiki/Resources#superphy).
+Further information can be found on the [SuperPhy paper](https://github.com/superphy/semantic/wiki/Resources#superphy) linked here.
 
 
 ### Communication Tools

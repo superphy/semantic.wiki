@@ -4,10 +4,10 @@
 
 For those of us new to CoffeeScript and Mithril, the challenges inherent with learning a new language, and a new framework can lead to more than a few headaches. This page is for starting out with SuperPhy and learning how to program the front-end interface. The target audience is for this is a new Coop, with experience programming, but not necessarily any experience with either Mithril or CofeeScript.
 
-The reason we are writing wiki article is because you are going to have a great time coding if you follow the following mindset:
+The reason we are writing a wiki article is because you are going to have a great time coding if you follow the following mindset:
 > **I will program in the same coding style as my peers and predesessors! I will follow a Common Coding Style!**
 
-The links provided may or may not conform to the styles we are using in SuperPhy. It is important to note that it is far easier to work with legacy code if you know what different tropes of objects do. If you work in the same style as your previous peers, you will be able to understand how they worked. I won't promise that we do things in the most efficient way possible, but we will try to at least be consistent.
+It is far easier to work with legacy code if you know what different tropes of objects do. If you work in the same style as your previous peers, you will be able to understand how they worked. I won't promise that we do things in the most efficient way possible, but we will try to at least be consistent.
 
 ### Lesson 1: Getting Started ###
 
@@ -17,6 +17,8 @@ You should skim or read the following links in order to get a base of knowledge 
 * [Mithril 101 - Getting Started](http://mithril.js.org/getting-started.html)
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
 * [Mithril 103 - Components](http://mithril.js.org/components.html)
+
+The links provided may or may not conform to the styles we are using in SuperPhy.
 
 `@` is the CoffeeScript version of JavaScript's `this` keyword.
 

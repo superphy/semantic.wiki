@@ -15,7 +15,7 @@ In order for everyone on the team to be aware of changes and updates, we sue the
 + **Asana**: Asana is used for tracking tasks and project goals. It is recommended that you set weekly and daily goals to help you with tracking your progress.
 
 
-### Brief Technical Information - Model-View-Controller (MVC) framework 
+### Some Technical Information - Model-View-Controller (MVC) framework 
 
 **What is MVC?**
 

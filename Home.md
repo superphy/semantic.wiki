@@ -9,7 +9,14 @@ This document provides useful information to get you up to speed with the projec
 General information about the project and tips for co-ops.
 
 ## [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
-Information on data structure and storage.
+What is it?
+How do we store data?
+How do we add new data?
+How do we query data?
+
+## Python ##
+How do I query Blazegraph Using Python?
+What format does the data come back as?
 
 ## [Front-end](https://github.com/superphy/semantic/wiki/Front-End)
 Interface styling and functionality.

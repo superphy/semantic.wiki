@@ -1,11 +1,11 @@
 # Mithril & CoffeeScript Tutorial #
 ## NOTES ##
-#### CoffeeScript ####
+### CoffeeScript ###
 What is CoffeeScript? How is it different from JavaScript?
 How do I make an object?
 How do I make a subclass?
 Examples of How to do both.
-#### Mithril ####
+### Mithril ###
 How do I make a basic page? (view)
 How do I define a route?
 How do I go from page to page?

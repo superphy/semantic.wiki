@@ -20,3 +20,4 @@ Server-side information.
 Links for further reading.
 
 ## [Mithril & CoffeeScript Tutorial](https://github.com/superphy/semantic/wiki/CoffeeScript)
+Tutorial information.

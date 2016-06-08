@@ -117,8 +117,54 @@ How do I go from page to page?
     m.route(document.body, "/", Routes.routes)
 
 ## Lesson 4: Promise Objects. ##
+There are two ways to bind data asynchronously into the model:
+* User input
+* Ajax
 
+Both of these methods are handled by the mithril promise object: m.prop()
 
+In the following example, we have a fake Ajax request, and a field that you can fill out. Both of these are going to be behind an object that sets and gets the data.
+
+    Routes = {}
+    Routes.add = (route, class_, args) ->
+        args = args || {}
+        Routes.routes ?= {}
+        if route.substring(0,1) is '/'
+            route = route.substring(1)
+        Routes.routes["/#{route}"] = view: -> m.component(class_, args)
+
+    fake_request = () ->
+        return m.prop({
+            headers: ['a','b','c']
+            rows: [
+                {'a':"Foo", 'b':"Bar", 'c':"Bing"}
+                {'a':"Alpha", 'b':"Beta", 'c':"Gamma"}
+                {'a':"Lorem", 'b':"Ipsum", 'c':"Dolor"}
+            ]
+        })
+
+    class Promises
+        Routes.add('/', this)
+        @controller: (args) ->
+            @data = fake_request()
+            @name = m.prop("")
+            return this
+        @view: (ctrl) ->
+            return m('.'
+                m('table', {border:"1"},
+                    m('tr', m('th', header) for header in ctrl.data().headers)
+                    m('tr', m('td', row[header]) for header in ctrl.data().headers
+                    ) for row in ctrl.data().rows
+                )
+                m('input[type=text]'
+                    oninput:m.withAttr('value', ctrl.name)
+                    value:ctrl.name()
+                    placeholder:"Name"
+                )
+                m('.', "Name = #{ctrl.name()}")
+            )
+
+    m.route(document.body, "/", Routes.routes)
 
 How do I get data from a database? (model
 How do I change/update some data?

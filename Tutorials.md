@@ -25,10 +25,13 @@ The links provided may or may not conform to the styles we are using in SuperPhy
 a `static` component is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. (See Hello World!)
 
 ### Hello World! ###
-How do I make a basic page? (view)
+This example will show you how to make the simplest implementation of a Mithril view. This simply populates the document.body DOM element with a div containing a string "Hello World", when the user is at the root of the view.
+
     m.route(document.body, "/"
         "/": view: -> m('.', "Hello World!")
     )
+
+You can find a working example on [here](https://jsfiddle.net/Bryce_Drew/79z6pjy4/).
 
 ## Lesson 2: Separation of Responsibilities. ##
     class Hello

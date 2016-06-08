@@ -89,8 +89,7 @@ a `static` component is a component that doesn't have a controller to deal with 
 
 ### Mithril ###
 #### How do I define a route? ####
-FOO BAR BING BANG
-
+<span style="color:red">FOO BAR BING BANG</span>
 
 How do I make a basic page? (view)
 

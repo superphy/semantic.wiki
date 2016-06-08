@@ -1,8 +1,8 @@
-Welcome to the SuperPhy 2.0 Wiki
+# Superphy Wiki 
 
+Welcome to the SuperPhy 2.0 Wiki
 This wiki provides some useful notes and links about the semantic version of SuperPhy.
 
-# Superphy Wiki 
 
 ## [Project Overview](https://github.com/superphy/semantic/wiki/General) 
 General information about the project and tips for co-ops.

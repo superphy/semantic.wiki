@@ -27,14 +27,12 @@ When we refer to a `static` component. It is a component that doesn't have a con
 ### [Empty Project](https://jsfiddle.net/Bryce_Drew/98fLmx5v/). ###
 If you want to start testing things out, an empty project with the correct JSFiddle settings are linked above.
 
-### Hello World! ###
-This exercise will show you how to make the simplest implementation of a Mithril view. This simply populates the document.body DOM element with a div containing a string "Hello World", when the user is at the root of the view.
+### Exercise: [Hello World!](https://jsfiddle.net/Bryce_Drew/79z6pjy4/) ###
+This exercise will show you how to make the simplest implementation of a Mithril view. This simply populates the document.body DOM element with a div containing a string "Hello World", when the user is at the root of the URL.
 
     m.route(document.body, "/"
         "/": view: -> m('.', "Hello World!")
     )
-
-You can find a working example on [here](https://jsfiddle.net/Bryce_Drew/79z6pjy4/).
 
 ## Lesson 2: Separation of Responsibilities. ##
     class Hello

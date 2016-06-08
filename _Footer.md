@@ -1,1 +1,1 @@
-[Back to Wiki Home](https://github.com/superphy/semantic/wiki)  || [Back to Superphy / Semantic](https://github.com/superphy/semantic)
+[Wiki Home](https://github.com/superphy/semantic/wiki)  | [Superphy-Semantic](https://github.com/superphy/semantic)

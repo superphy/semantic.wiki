@@ -9,7 +9,7 @@ The reason we are writing a wiki article is because you are going to have a grea
 
 It is far easier to work with legacy code if you know what different tropes of objects do. If you work in the same style as your previous peers, you will be able to understand how they worked. I won't promise that we do things in the most efficient way possible, but we will try to at least be consistent.
 
-### Lesson 1: Getting Started ###
+## Lesson 1: Getting Started ##
 
 You should skim or read the following links in order to get a base of knowledge to work with going forward:
 
@@ -24,7 +24,7 @@ The links provided may or may not conform to the styles we are using in SuperPhy
 
 a `static` component is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. (See Hello World!)
 
-## Hello World! ##
+### Hello World! ###
 How do I make a basic page? (view)
     m.route(document.body, "/"
         "/": view: -> m('.', "Hello World!")

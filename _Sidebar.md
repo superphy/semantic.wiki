@@ -1,4 +1,4 @@
-## Wiki Navigation 
+# Wiki Navigation 
 ###### [Project Overview](https://github.com/superphy/semantic/wiki/General) 
 ###### [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
 ###### [Front-end](https://github.com/superphy/semantic/wiki/Front-End)

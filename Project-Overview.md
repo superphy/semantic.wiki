@@ -47,7 +47,7 @@ Everyone learns differently. You might find it helpful to brush up on your JavaS
 
 ##### Bugs
 
-Historically, most bugs are to be tracked through the issues feature in GitHub. Feel free to look through them and tackle any, and add to the list if you find any others.
+Historically, most bugs are to be tracked through the [issues](https://github.com/superphy/semantic/issues) feature in GitHub. Feel free to look through them and tackle any, and add to the list if you find any others.
 
 ### References
 

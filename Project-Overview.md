@@ -5,7 +5,7 @@ The platform consists of three views for interacting with the genome data. The f
 Further information can be found on the paper linked [here](https://github.com/superphy/semantic/wiki/Resources#superphy).
 
 
-## Communication Tools
+### Communication Tools
 In order for everyone on the team to be aware of changes and updates, we sue these two online communication tools throughout the day to stay updated on what everyone is working on.
 
 + **Slack**: Slack is the primary means of communication for the SuperPhy team. 
@@ -13,9 +13,9 @@ In order for everyone on the team to be aware of changes and updates, we sue the
 + **Asana**: Asana is used for tracking tasks and project goals. It is recommended that you set weekly and daily goals to help you with tracking your progress.
 
 
-## Brief Technical Information
+### Brief Technical Information
 
-#### Model-View-Controller framework - what is it and why do we use it?
+##### Model-View-Controller framework - what is it and why do we use it?
 
 The Model-view-controller (MVC) is a software development pattern used to isolate design logic from the user interface. 
 
@@ -35,11 +35,11 @@ The diagram below illustrates this concept.
 
 Everyone learns differently. You might find it helpful to brush up on your JavaScript (or CoffeeScript) skills before you proceed with implementing features in the application. However, some of your best learning will probably happen during the time you spend debugging the code, so there is great value in jumping in and seeing how things work.
 
-#### Bugs
+##### Bugs
 
 Historically, most bugs are to be tracked through the issues feature in GitHub. Feel free to look through them and tackle any, and add to the list if you find any others.
 
-## References
+### References
 
 [1] [MVC on Code Project](http://www.codeproject.com/Articles/25057/Simple-Example-of-MVC-Model-View-Controller-Design)
 

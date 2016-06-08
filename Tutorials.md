@@ -22,7 +22,7 @@ You should skim or read the following links in order to get a base of knowledge 
 
 a `static` component is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. (See Hello World!)
 
-## [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/) ##
+## Hello World! ##
 How do I make a basic page? (view)
     m.route(document.body, "/"
         "/": view: -> m('.', "Hello World!")
@@ -116,7 +116,7 @@ How do I go from page to page?
 
     m.route(document.body, "/", Routes.routes)
 
-## Lesson 4: Promise Objects. ##
+## Lesson 5: Promise Objects. ##
 There are two ways to bind data asynchronously into the model:
 * User input
 * Ajax
@@ -165,6 +165,9 @@ In the following example, we have a fake Ajax request, and a field that you can 
             )
 
     m.route(document.body, "/", Routes.routes)
+
+## Lesson 6: Requests ##
+
 
 How do I get data from a database? (model
 How do I change/update some data?

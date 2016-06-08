@@ -1,6 +1,6 @@
 ![Superphy](https://github.com/superphy/version-1/blob/master/App/Pictures/superphy_logo_with_title.png)
 
-<center>Welcome to the SuperPhy 2.0 Wiki. This document provides useful information to get you up to speed with the project, as well as links about the semantic version of SuperPhy.</center>
+<center>Welcome to the SuperPhy 2.0 Wiki. This document provides useful information to get you up to speed with the project, as well as links about the semantic version of SuperPhy. Click on each link to find out more.</center>
 
 
 ## [Project Overview](https://github.com/superphy/semantic/wiki/Project-Overview) 

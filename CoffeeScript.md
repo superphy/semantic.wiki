@@ -16,6 +16,8 @@ You should skim or read the following links in order to get a base of knowledge 
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
 * [Mithril 103 - Components](http://mithril.js.org/components.html)
 
+    @ is the CoffeeScript symbol for the 'this' keyword
+
 ## [Hello World!](https://jsfiddle.net/Bryce_Drew/sbjkyewk/) ##
     class Hello
         @view: (ctrl) ->
@@ -24,3 +26,5 @@ You should skim or read the following links in order to get a base of knowledge 
     m.route(document.body, "/"
         "/": Hello
     )
+### Explanaiton: ###
+We created a class Hello. 

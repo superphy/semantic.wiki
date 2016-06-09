@@ -9,11 +9,16 @@ According to the website, the database is an open source platform that supports 
 
 ##### How do we store data in Blazegraph?
 
-For the SuperPhy project, our deployment mode is a standalone database, and our operating mode is [triples](https://github.com/superphy/semantic/wiki/Blazegraph#triplestore). We use Blazegraph to store all the information on *Escherichia coli* genomes) which is needed for the project. (We also store analysis done on them).
+For the SuperPhy project, our deployment mode is a standalone database, and our operating mode is [triples](https://github.com/superphy/semantic/wiki/Blazegraph#triplestore). We use Blazegraph to store all the information on *Escherichia coli* genomes and any associated analysis done on this genome.
 
 Turtle uploaded the triples
 
 - a different language called turtle was used to *upload the triples*. 
+
+
+
+
+
 
 
 

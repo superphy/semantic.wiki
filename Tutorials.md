@@ -69,11 +69,11 @@ Since you read the links, you know that this class has two instance methods `con
 Next, let's make a Component that uses our Name model.
 
     class Hello
-        @controller: () ->
+        @controller: (args) ->
             @me = new Name()
             @you = new Name("Coop Student")
             return this
-        @view: (ctrl) ->
+        @view: (ctrl, args) ->
             m('.'
               m('.', ctrl.you.greet())
               m('.', ctrl.me.greet())
@@ -83,9 +83,19 @@ Next, let's make a Component that uses our Name model.
         "/": Hello
     )
 
-Again, you read the links and know that the @methods are class methods. This is similar to having a dictionary object with functions as it's values, and keys as it's method name, but it allows us to use inheritance as well.
+Again, you read the links and know that the @methods are class methods. The whole result is similar to having a dictionary object with functions as it's values, and keys as it's method name, but it allows us to use inheritance as well. When you see this other style of component in the mithril.js tutorial pages, you will now know the equivalent for us in CoffeeScript.
 
-All views return mithril, not strings or lists, but one mithril object.
+All views return __one__ mithril virtual element. It will not work to return strings or even lists of mithril virtual elements.
+
+Not all controllers return themselves, but most do in our application. We are able to build a dictionary object out the the controller itself. It is also perfectly valid to return a model if that is the only model being used, but for clarity purposes, this is how we makes controllers.
+
+When you tell mithril to try to make a virtual element out of your class, it looks for the two class methods `@view` and `@controller`. It goes through the following process:
+
+* It tries to run `@controller` if it exists, passing in any arguments that you give it (`args`).
+* It passes the return of `@controller` to the `@view` as `(ctrl)`, as well as the arguments it tried to give to controller. (`args`).
+* It returns the virtual element object from the view.
+
+When you see a an`@view`, or an `@controller`, you know that it is a component class.
 
 All view
 
@@ -211,5 +221,4 @@ In the following example, we have a fake Ajax request, and a field that you can 
 
 How do I get data from a database? (model
 How do I change/update some data?
-
 

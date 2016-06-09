@@ -48,11 +48,10 @@ Is a type of graph database... <sup>[3]</sup>
 
 A triplestore is a purpose-built database for the storage and retrieval of triples through semantic queries. A triple is a data entity composed of subject-predicate-object, like "Bob is 35". <sup>[5]</sup> A triplestore is optimized for the storage and retrieval of triples. In addition to queries, triples can usually be imported/exported using Resource Description Framework (RDF) and other formats.
 
-For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". Therefore, RDF swaps object for subject that would be used in the classical notation of an entity–attribute–value model within object-oriented design; Entity (sky), attribute (color) and value (blue). 
+For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". Therefore, RDF swaps object for subject that would be used in the classical notation of an entity–attribute–value model within object-oriented design; Entity (sky), attribute (color) and value (blue). <sup>[6]</sup>
 
 
 Triplestores also allow for greater freedom, efficient handing of powerful queries and serving unforeseen information needs. 
-
 
 A triple is a 
 
@@ -77,4 +76,4 @@ Semantic queries are
 
 <sup>[5]</sup> [Triplestore](https://en.wikipedia.org/wiki/Triplestore)
 
-[6] [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework#Overview)
+<sup>[6]</sup> [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework#Overview)

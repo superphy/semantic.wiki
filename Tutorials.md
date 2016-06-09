@@ -2,25 +2,30 @@
 
 ## Introduction ##
 
-For those of us new to CoffeeScript and Mithril, the challenges inherent with learning a new language, and a new framework can lead to more than a few headaches. This page is for starting out with SuperPhy and learning how to program the front-end interface. The target audience is for this is a new Coop, with experience programming, but not necessarily any experience with either Mithril or CofeeScript.
+This page is a tutorial for starting to develop with CoffeeScript and Mithril for our application. For those of us new to CoffeeScript and Mithril, the challenges inherent with learning a new language, and a new framework can lead to more than a few headaches.  The target audience is for this is a new Coop, with experience programming, but not necessarily any experience with Mithril CofeeScript, or webapp development. 
 
-The reason we are writing a wiki article is because you are going to have a great time coding if you follow the following mindset:
-> **I will program in the same coding style as my peers and predesessors! I will follow a Common Coding Style!**
+The reason we are writing a wiki article is because you are going to have a great time coding if you follow this mindset:
 
-It is far easier to work with legacy code if you know what different tropes of objects do. If you work in the same style as your previous peers, you will be able to understand how they worked. I won't promise that we do things in the most efficient way possible, but we will try to at least be consistent.
+>It is far easier to work with legacy code when you use the same coding conventions. I will do this, and thus I will be able to understand how they worked more easily.
+
+I won't promise that we do things in the most efficient way possible, but we will try to at least be consistent.
+
+
+----------
+
 
 ## Lesson 1: Getting Started ##
 
-You should skim or read the following links in order to get a base of knowledge to work with going forward:
+You should have an understanding of the following topics in order to get a base of knowledge to work with for this lesson:
 
 * [CoffeeScript Overview](http://coffeescript.org/)
 * [Mithril 101 - Getting Started](http://mithril.js.org/getting-started.html)
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
-* [Mithril 103 - Components](http://mithril.js.org/components.html)
 
-The links provided may or may not conform to the styles we are using in SuperPhy.
+_*The links provided may or may not conform to the styles we are using in SuperPhy._
 
-`@` is the CoffeeScript version of JavaScript's `this` keyword. We use these interchangeably, as they both mean `this` when the CoffeeScript is compiled into JavaScript. Whatever feels best.
+### Terminology: ###
+`@` is the CoffeeScript version of JavaScript's `this` keyword. So when CoffeeScript is compiled into JavaScript, `@` becomes `this`.
 
 When we refer to a `static` component. It is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. See this lesson's exercise for an example of that.
 
@@ -35,17 +40,38 @@ This exercise will show you how to make the simplest implementation of a Mithril
     )
 
 ## Lesson 2: Separation of Responsibilities. ##
-    class Hello
-        class Name
-            constructor: (name) ->
-                this.name = name or "Bryce"
-                return
-            greet: () ->
-                return  "Hello #{@name}!"
 
+You should have an understanding of the following topics in order to get a base of knowledge to work with for this lesson:
+
+* [CoffeeScript Class and Instance Methods](https://coffeescript-cookbook.github.io/chapters/classes_and_objects/class-methods-and-instance-methods)
+* [Mithril 103 - Components](http://mithril.js.org/components.html) (Specifically **Classic MVC**)
+* []()
+* []()
+
+_*The links provided may or may not conform to the styles we are using in SuperPhy._
+
+
+----------
+
+We won't get far using just the `m.route` method. In this lesson we are going to make a component class, and a model class. This will designate distinct responsibilities for different components.
+
+Let's make a name model:
+
+    class Name
+        constructor: (name) ->
+            this.name = name or "Bryce"
+            return
+        greet: () ->
+            return  "Hello #{@name}!"
+
+Since you read the links, you know that this class has two instance methods `constructor` and `greet`. You know you can have multiple instances of different `Name`s, and you know how to make a `new Name()`. This is what a model is in our application. You probably have some familiarity with this format from school. This particular example has no Mithril in it, but models can and will have Mithril.
+
+Next, let's make a Component that uses our Name model.
+
+    class Hello
         @controller: () ->
             @me = new Name()
-            @you = new Name("Coop")
+            @you = new Name("Coop Student")
             return this
         @view: (ctrl) ->
             m('.'
@@ -56,6 +82,12 @@ This exercise will show you how to make the simplest implementation of a Mithril
     m.route(document.body, "/"
         "/": Hello
     )
+
+Again, you read the links and know that the @methods are class methods. This is similar to having a dictionary object with functions as it's values, and keys as it's method name, but it allows us to use inheritance as well.
+
+All views return mithril, not strings or lists, but one mithril object.
+
+All view
 
 ## Lesson 3: Routing Object. ##
 #### How do I define a route? ####
@@ -123,6 +155,8 @@ How do I go from page to page?
     m.route(document.body, "/", Routes.routes)
 
 ## Lesson 5: Promise Objects. ##
+[Mithril - Auto-redrawing](http://mithril.js.org/auto-redrawing.html)
+
 There are two ways to bind data asynchronously into the model:
 * User input
 * Ajax
@@ -177,3 +211,5 @@ In the following example, we have a fake Ajax request, and a field that you can 
 
 How do I get data from a database? (model
 How do I change/update some data?
+
+

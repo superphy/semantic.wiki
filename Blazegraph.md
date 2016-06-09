@@ -2,7 +2,7 @@
 
 Blazegraph is high performance [graph database](https://github.com/superphy/semantic/wiki/Blazegraph#graph-databases) platform that provides supports RDF/SPARQL APIs and the Apache TinkerPop™ stack with scalable solutions including embedded, HA, scale-out, and GPU-acceleration. It is a standards-based, high-performance, scalable graph database written entirely in Java. 
 
-According to the website, the database is an open source platform that supports multi-tenancy and can be deployed as an embedded database, or as a standalone server. It has been under development since 2006 and it offers support subscriptions for both commercial and open-source users. [1]
+According to the website, the database is an open source platform that supports multi-tenancy and can be deployed as an embedded database, or as a standalone server. It has been under development since 2006 and it offers support subscriptions for both commercial and open-source users. <sup>[1]</sup>
 
 
 
@@ -28,7 +28,7 @@ Turtle uploaded the triples
 
 - The superphy platform, at this time, is the only component that uploads genomes.
 
-- In the new version- the semantic git repository, the upload functionality consists of a bulk upload script that initially populates the database with select data (ask Bryce about the location of this script, its moved and i can't find it).  
+- In the new version- the semantic git repository, the upload functionality consists of a bulk upload script that initially populates the database with select data.
 
 - To my knowledge, there are no functions to upload / add new genomes on the fly. The data at this time consists of genomes, their metadata and sequences.  More will be added as we work on the upload process
 
@@ -53,16 +53,20 @@ Graph databases are databases that use graph structures such as nodes, edges, an
 
 Graph databases are defined as any storage system that provides index-free adjacency. This means that every element in the database contains a direct link to its adjacent element. This also means that no index lookups are required and every node knows what node or nodes it is connected with, this connection is called an edge. Due to this design, graph databases make use of [graph theory](http://world.mathigon.org/Graph_Theory) to very rapidly find the connections between nodes.
 
-The query language we use to retrieve data is SPARQL, which stands for SPARQL Protocol and RDF Query Language). It is an RDF query language, meaning a semantic query language for databases, able to retrieve and manipulate data stored in Resource Description Framework (RDF) format. [4]
+The query language we use to retrieve data is SPARQL, which stands for SPARQL Protocol and RDF Query Language). It is an RDF query language, meaning a semantic query language for databases, able to retrieve and manipulate data stored in Resource Description Framework (RDF) format. <sup>[4]</sup>
 
 
 #### Triplestore
  
-Is a type of graph database... [3]
+Is a type of graph database... <sup>[3]</sup>
 
-A triplestore is a purpose-built database for the storage and retrieval of triples through semantic queries. A triple is a data entity composed of subject-predicate-object, like "Bob is 35". [5]
+A triplestore is a purpose-built database for the storage and retrieval of triples through semantic queries. A triple is a data entity composed of subject-predicate-object, like "Bob is 35". <sup>[5]</sup> A triplestore is optimized for the storage and retrieval of triples. In addition to queries, triples can usually be imported/exported using Resource Description Framework (RDF) and other formats.
 
 For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". Therefore, RDF swaps object for subject that would be used in the classical notation of an entity–attribute–value model within object-oriented design; Entity (sky), attribute (color) and value (blue). 
+
+
+Triplestores also allow for greater freedom, efficient handing of powerful queries and serving unforeseen information needs. 
+
 
 A triple is a 
 
@@ -71,20 +75,20 @@ Semantic queries are
 
 
 
-#### Ontologies
-
 
 
 
 
 ##### References
 
-[1] [Blazegraph website](https://wiki.blazegraph.com/wiki/index.php/About_Blazegraph)
+<sup>[1]</sup> [Blazegraph website](https://wiki.blazegraph.com/wiki/index.php/About_Blazegraph)
 
-[2] [Graph Databases] (http://www.seguetech.com/blog/2013/02/04/what-are-the-differences-between-relational-and-graph-databases)
+<sup>[2]</sup> [Graph Databases] (http://www.seguetech.com/blog/2013/02/04/what-are-the-differences-between-relational-and-graph-databases)
 
-[3] [Ontotext](https://ontotext.com/documents/white_papers/The-Truth-About-Triplestores.pdf)
+<sup>[3]</sup> [Ontotext](https://ontotext.com/documents/white_papers/The-Truth-About-Triplestores.pdf)
 
-[4] [SPARQL](https://en.wikipedia.org/wiki/SPARQL)
+<sup>[4]</sup> [SPARQL](https://en.wikipedia.org/wiki/SPARQL)
 
-[5] [Triplestore](https://en.wikipedia.org/wiki/Triplestore)
+<sup>[5]</sup> [Triplestore](https://en.wikipedia.org/wiki/Triplestore)
+
+[6] [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework#Overview)

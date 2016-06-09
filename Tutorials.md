@@ -19,6 +19,7 @@ I won't promise that we do things in the most efficient way possible, but we wil
 You should have an understanding of the following topics in order to get a base of knowledge to work with for this lesson:
 
 * [CoffeeScript Overview](http://coffeescript.org/)
+* [The JavaScript 'this' keyword](http://quirksmode.org/js/this.html)
 * [Mithril 101 - Getting Started](http://mithril.js.org/getting-started.html)
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
 
@@ -29,8 +30,8 @@ _*The links provided may or may not conform to the styles we are using in SuperP
 
 When we refer to a `static` component. It is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. See this lesson's exercise for an example of that.
 
-### [Empty Project](https://jsfiddle.net/Bryce_Drew/98fLmx5v/). ###
-If you want to start testing things out, an empty project with the correct JSFiddle settings are linked above.
+**[Empty Project](https://jsfiddle.net/Bryce_Drew/98fLmx5v/).**
+If you want to start testing things out, an empty project with the correct JSFiddle settings is linked above.
 
 ### Exercise: [Hello World!](https://jsfiddle.net/Bryce_Drew/79z6pjy4/) ###
 This exercise will show you how to make the simplest implementation of a Mithril view. This simply populates the document.body DOM element with a div containing a string "Hello World", when the user is at the root of the URL.
@@ -45,7 +46,6 @@ You should have an understanding of the following topics in order to get a base 
 
 * [CoffeeScript Class and Instance Methods](https://coffeescript-cookbook.github.io/chapters/classes_and_objects/class-methods-and-instance-methods)
 * [Mithril 103 - Components](http://mithril.js.org/components.html) (Specifically **Classic MVC**)
-* []()
 * []()
 
 _*The links provided may or may not conform to the styles we are using in SuperPhy._

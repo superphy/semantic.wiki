@@ -21,11 +21,14 @@ For the SuperPhy project, our deployment mode is a standalone database, and our 
 
 If you have any database experience, it is very likely that you have worked on relational databases which are far more common than graph databases. Graph databases are databases that use graph structures such as nodes, edges, and other graph properties to represent and store data. 
 
- graph databases, which are defined as any storage system that provides index-free adjacency. What this means is that every element in the database contains a direct link to its adjacent element. No index lookups are required; every element (or node) knows what node or nodes it is connected with, this connection is called an edge. This allows graph database systems to utilize graph theory to very rapidly examine the connections and interconnectedness of nodes [2]
+Graph databases are defined as any storage system that provides index-free adjacency. This means that every element in the database contains a direct link to its adjacent element. This also means that no index lookups are required and every node knows what node or nodes it is connected with, this connection is called an edge. Due to this design, graph databases make use of [graph theory](http://world.mathigon.org/Graph_Theory) to very rapidly find the connections between nodes.
 
 
 
 ##### References
 
 [1] [Blazegraph website](https://wiki.blazegraph.com/wiki/index.php/About_Blazegraph)
+
 [2] [Graph Databases] (http://www.seguetech.com/blog/2013/02/04/what-are-the-differences-between-relational-and-graph-databases)
+
+[3] []()

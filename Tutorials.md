@@ -30,14 +30,14 @@ _*The links provided may or may not conform to the styles we are using in SuperP
 
 When we refer to a `static` component. It is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. See this lesson's exercise for an example of that.
 
-**[Empty Project](https://jsfiddle.net/Bryce_Drew/98fLmx5v/).**
-If you want to start testing things out, an empty project with the correct JSFiddle settings is linked above.
+**[Empty Project]().**
+If you want to start testing things out, an empty project with the correct JSFiddle settings is here.
 
-### Exercise: [Hello World!](https://jsfiddle.net/Bryce_Drew/79z6pjy4/) ###
+### Exercise: [Hello World!]() ###
 This exercise will show you how to make the simplest implementation of a Mithril view. This simply populates the document.body DOM element with a div containing a string "Hello World", when the user is at the root of the URL.
 
     m.route(document.body, "/"
-        "/": view: -> m('.', "Hello World!")
+      "/": view: -> m('.', "Hello World!")
     )
 
 ## Lesson 2: Separation of Responsibilities. ##
@@ -46,10 +46,8 @@ You should have an understanding of the following topics in order to get a base 
 
 * [CoffeeScript Class and Instance Methods](https://coffeescript-cookbook.github.io/chapters/classes_and_objects/class-methods-and-instance-methods)
 * [Mithril 103 - Components](http://mithril.js.org/components.html) (Specifically **Classic MVC**)
-* []()
 
 _*The links provided may or may not conform to the styles we are using in SuperPhy._
-
 
 ----------
 
@@ -58,29 +56,27 @@ We won't get far using just the `m.route` method. In this lesson we are going to
 Let's make a name model:
 
     class Name
-        constructor: (name) ->
-            this.name = name or "Bryce"
-            return
-        greet: () ->
-            return  "Hello #{@name}!"
+      constructor: (name) ->
+        this.name = name or ""
+        return
+      greet: () ->
+        return  "Hello #{@name}!"
 
 Since you read the links, you know that this class has two instance methods `constructor` and `greet`. You know you can have multiple instances of different `Name`s, and you know how to make a `new Name()`. This is what a model is in our application. You probably have some familiarity with this format from school. This particular example has no Mithril in it, but models can and will have Mithril.
 
 Next, let's make a Component that uses our Name model.
 
     class Hello
-        @controller: (args) ->
-            @me = new Name()
-            @you = new Name("Coop Student")
-            return this
-        @view: (ctrl, args) ->
-            m('.'
-              m('.', ctrl.you.greet())
-              m('.', ctrl.me.greet())
-            )
+      @controller: (args) ->
+        @name = new Name(args.name or "")
+        return this
+      @view: (ctrl, args) ->
+        m('.'
+          m('.', ctrl.name.greet())
+         )
 
     m.route(document.body, "/"
-        "/": Hello
+        "/": m.component(Hello, name:"Coop Student")
     )
 
 Again, you read the links and know that the @methods are class methods. The whole result is similar to having a dictionary object with functions as it's values, and keys as it's method name, but it allows us to use inheritance as well. When you see this other style of component in the mithril.js tutorial pages, you will now know the equivalent for us in CoffeeScript.
@@ -97,12 +93,42 @@ When you tell mithril to try to make a virtual element out of your class, it loo
 
 When you see a an`@view`, or an `@controller`, you know that it is a component class.
 
-All view
+### Exercise: [Greetings](https://jsfiddle.net/Bryce_Drew/74a0ou7b/) ###
+This exercise will show you how to make 1 component use another.
 
-## Lesson 3: Routing Object. ##
-#### How do I define a route? ####
-How do I go from page to page?
+    class Name
+      constructor: (name) ->
+        this.name = name or ""
+        return
+      greet: () ->
+        return  "Hello #{@name}!"
 
+    class Hello
+      @controller: (args) ->
+        @name = new Name(args.name or "")
+        return this
+      @view: (ctrl, args) ->
+        m('.'
+          m('.', ctrl.name.greet())
+         )
+
+    class Hello_Coops
+      @controller: (args) ->
+        return this
+      @view: (ctrl, args) ->
+        m('.'
+          m.component(Hello, {name: "Coop Student"})
+          "I hope you are having a good time with this tutorial!"
+         )
+
+    m.route(document.body, "/"
+        "/": Hello_Coops
+    )
+
+### Exercise: [Routing Object]() ###
+__How do I define a route?__ Our project uses a global object `Routes`. It has a method `add`, that takes a url to direct to, and a component. In this exercise, we are going to re-create it.
+
+    #Top of file
     Routes = {}
     Routes.add = (route, class_, args) ->
         args = args || {}
@@ -110,25 +136,14 @@ How do I go from page to page?
         if route.substring(0,1) is '/'
             route = route.substring(1)
         Routes.routes["/#{route}"] = view: -> m.component(class_, args)
-
-    class Hello
-        Routes.add("/Hello", this)
-        class Name
-            constructor: (name) ->
-                this.name = name or "Bryce"
-                return
-            greet: () ->
-                return  "Hello #{@name}!"
-
-        @controller: () ->
-            @me = new Name()
-            @you = new Name("Coop")
-            return this
-        @view: (ctrl) ->
-            m('.'
-                m('.', ctrl.you.greet())
-                m('.', ctrl.me.greet())
-            )
+        
+    #Components
+    #...
+    
+    #Bottom of File
+    m.route(document.body, "/", Routes.routes)
+  
+Now we can define routes inside of the page class. This means we won't have to hunt for a large JSON file that contains our routes. A drawback is we won't have one place to look to see all the the different endpoints we have in the application. Let's fix that with our first endpoint:
 
     class Api
         Routes.add('/', this)
@@ -137,7 +152,26 @@ How do I go from page to page?
                 m('.', key) for key in Object.keys(Routes.routes).sort()
             )
 
-    m.route(document.body, "/", Routes.routes)
+_*You must have the default route populated, so we are putting this at `/`, but currently this Api class is in our project at_ `/api`.
+
+If you run this code, the result would just be the `/`, so let's add another route for clarity purposes.
+
+    class Hello
+      Routes.add('/hello', this)
+      @controller: (args) ->
+        @name = new Name(args.name or "")
+        return this
+      @view: (ctrl, args) ->
+        m('.'
+          m('.', ctrl.name.greet())
+         )
+
+Now we can run this all together to get our desired result. Keep in mind, our real application is a SPA (Single Page Application), but our CoffeeScript is in different files and folders. When we compile the CoffeeScript, we create one large JavaScript file to give to Apache.
+
+
+
+ **How do I go from page to page?**
+ 
 ## Lesson 4: Inheritance ##
     Routes = {}
     Routes.add = (route, class_, args) ->

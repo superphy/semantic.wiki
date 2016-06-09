@@ -35,27 +35,27 @@ Currently, the SuperPhy platform is the only way to upload genomes. This uploadi
 
 If you have any database experience, it is very likely that you have worked on relational databases which tend to be more common than graph databases. However, due to the limitations of relational databases (such as the difficulty that arises from trying to query complex information from columns), graph databases are becoming increasingly popular.
 
-Graph databases are databases that use graph structures such as nodes, edges, and other graph properties to represent and store data. 
+Graph databases use graph structures such as nodes, edges, and other graph properties to represent and store data. They naturally scale to large data sets because they do not require huge joins operations. 
 
-Graph databases are defined as any storage system that provides index-free adjacency. This means that every element in the database contains a direct link to its adjacent element. This also means that no index lookups are required and every node knows what node or nodes it is connected with, this connection is called an edge. Due to this design, graph databases make use of [graph theory](http://world.mathigon.org/Graph_Theory) to very rapidly find the connections between nodes.
+Because of their flexibility, they are well suited for data sets that are evolving data schemas. They are often very fast at computing graph-like operations such as the shortest path between two nodes (or genomes).
+
+Graph databases are any storage system that provides index-free adjacency. This means that every element in the database contains a direct link to its adjacent element. This also means that no index lookups are required and every node knows what node or nodes it is connected with, this connection is called an edge. Due to this design, graph databases make use of [graph theory](http://world.mathigon.org/Graph_Theory) to very rapidly find the connections between nodes.
 
 The query language we use to retrieve data is SPARQL, which stands for SPARQL Protocol and RDF Query Language). It is an RDF query language, meaning a semantic query language for databases, able to retrieve and manipulate data stored in Resource Description Framework (RDF) format. <sup>[4]</sup>
 
 
 #### Triplestore
- 
-Is a type of graph database... <sup>[3]</sup>
 
-A triplestore is a purpose-built database for the storage and retrieval of triples through semantic queries. A triple is a data entity composed of subject-predicate-object, like "Bob is 35". <sup>[5]</sup> A triplestore is optimized for the storage and retrieval of triples. In addition to queries, triples can usually be imported/exported using Resource Description Framework (RDF) and other formats.
+A triplestore is a type of graph database that is purpose-built for the storage and retrieval of triples through semantic queries. <sup>[3]</sup>
+
+A triple is a data entity composed of subject-predicate-object, like "Bob is 35". <sup>[5]</sup> A triplestore is optimized for the storage and retrieval of triples. In addition to queries, triples can usually be imported/exported using Resource Description Framework (RDF) and other formats.
 
 For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". Therefore, RDF swaps object for subject that would be used in the classical notation of an entity–attribute–value model within object-oriented design; Entity (sky), attribute (color) and value (blue). <sup>[6]</sup>
 
 
 Triplestores also allow for greater freedom, efficient handing of powerful queries and serving unforeseen information needs. 
 
-A triple is a 
-
-Semantic queries are
+Semantic queries allow for the retrieval of both explicitly and implicitly derived information based on syntactic, semantic and structural information contained in a database. This is what SPARQL does when used with the SuperPhy triplestore database: it formulates semantic queries in a syntax similar to SQL. These queries are able to answer open-ended questions through pattern matching and digital reasoning. <sup>[7]</sup>
 
 
 
@@ -65,6 +65,8 @@ Semantic queries are
 
 
 ##### References
+
+If you would like more information, follow the following links.
 
 <sup>[1]</sup> [Blazegraph website](https://wiki.blazegraph.com/wiki/index.php/About_Blazegraph)
 
@@ -77,3 +79,5 @@ Semantic queries are
 <sup>[5]</sup> [Triplestore](https://en.wikipedia.org/wiki/Triplestore)
 
 <sup>[6]</sup> [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework#Overview)
+
+<sup>[7]</sup> [Semantic queries](https://en.wikipedia.org/wiki/Semantic_query)

@@ -9,27 +9,15 @@ According to the website, the database is an open source platform that supports 
 
 ##### How do we store data in Blazegraph?
 
-For the SuperPhy project, our deployment mode is a standalone database, and our operating mode is [triples](https://github.com/superphy/semantic/wiki/Blazegraph#triplestore). We use Blazegraph to store all the information on *Escherichia coli* genomes and any associated analysis done on this genome.
-
-Turtle uploaded the triples
-
-- a different language called turtle was used to *upload the triples*. 
-
-
-
-
-
-
+For the SuperPhy project, our deployment mode is a standalone database, and our operating mode is [triples](https://github.com/superphy/semantic/wiki/Blazegraph#triplestore). We use Blazegraph to store all the information on *Escherichia coli* genomes and any associated analysis done on this genome. The design of our graph database is explained further below.
 
 
 
 ##### How do we add new data?
 
-- Scripts handle the data upload
+The process for uploading data to the database is handled by [scripts](https://github.com/superphy/semantic/blob/master/superphy/src/upload/python/sequence_upload.py) developed by the team. When the database is running, requests are submitted to it, to either retrieve or add data.
 
-- Sparql is an option but not required. The database needs to be running to submit any turtle Sparql or other request
 
-- [Scripts](https://github.com/superphy/semantic/blob/master/superphy/src/upload/python/sequence_upload.py) handle the upload
 
 - The superphy platform, at this time, is the only component that uploads genomes.
 

@@ -17,14 +17,7 @@ For the SuperPhy project, our deployment mode is a standalone database, and our 
 
 The process for uploading data to the database is handled by [scripts](https://github.com/superphy/semantic/blob/master/superphy/src/upload/python/sequence_upload.py) developed by the team. When the database is running, requests are submitted to it, to either retrieve or add data.
 
-
-
-- The superphy platform, at this time, is the only component that uploads genomes.
-
-- In the new version- the semantic git repository, the upload functionality consists of a bulk upload script that initially populates the database with select data.
-
-- To my knowledge, there are no functions to upload / add new genomes on the fly. The data at this time consists of genomes, their metadata and sequences.  More will be added as we work on the upload process
-
+Currently, the SuperPhy platform at this time is the only way to upload genomes. This uploading process is a bulk uploading process that populates the database with the select data. There is currently no functionality to upload or add new genomes "on the fly". The data currently consists of genomes, their associated metadata, and sequences.
 
 
 

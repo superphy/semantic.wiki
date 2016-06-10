@@ -24,14 +24,14 @@ Currently, the SuperPhy platform is the only way to upload genomes. This uploadi
 Here is an example using books, that shows how triples are inserted into a database using SPARQL.
 
 Generally, the syntax will take the form:
-```
+```SPARQL
 INSERT DATA [ INTO <uri> ] *
 { triples }
 ```
 
 The snippet below describes two RDF triples to be inserted into the default graph of the RDF store.
 
-```
+```SPARQL
 PREFIX dc: <https://purl.org/dc/elements/1.1/>
 INSERT DATA
 { <http://example/book3> dc:title    "A new book";
@@ -50,24 +50,26 @@ INSERT DATA
 When using the SuperPhy application and you click in a link that calls a [view](https://github.com/superphy/semantic/wiki/Project-Overview#some-technical-information---model-view-controller-mvc-framework) function on the page, data that is stored in your local copy of the database is fetched and displayed to the screen. You can also load up our Blazegraph workbench and write queries in the "Query" tab.
 
 Similar to SQL, the general form of a query looks something like this:
-```
+```SPARQL
  SELECT * WHERE { pattern } 
 ```
 
 Continuing with the example about adding data, here's another book example below which shows a SPARQL query to find the title of a book from the information in the given RDF graph. The query consists of two parts, the `SELECT` clause and the `WHERE` clause. The `SELECT` clause identifies the variables to appear in the query results, and the `WHERE` clause has one triple pattern.
 
 Data:
-```
+```SPARQL
 <http://example.org/book/book1> <http://purl.org/dc/elements/1.1/title> "SPARQL Tutorial" .
 ```
+
 Query:
-```
+```SPARQL
 SELECT ?title
 WHERE
 {
   <http://example.org/book/book1> <http://purl.org/dc/elements/1.1/title> ?title .
 }
 ```
+
 Query Result:
 
 | Title |

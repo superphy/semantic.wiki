@@ -7,7 +7,7 @@ According to the website, the database is an open source platform that supports 
 
 
 
-##### How do we store data in Blazegraph?
+#### How do we store data in Blazegraph?
 
 For the SuperPhy project, our deployment mode is a standalone database, and our operating mode is [triples](https://github.com/superphy/semantic/wiki/Blazegraph#triplestore). We use Blazegraph to store all the information on *Escherichia coli* genomes and any associated analysis done on this genome. The design of our graph database is explained further below.
 
@@ -15,13 +15,13 @@ We have used a script to downloads data from various sources (e.g. NCBI Genbank)
 
 
 
-##### How do we add new data?
+#### How do we add new data?
 
 The process for uploading data to the database is handled by [scripts](https://github.com/superphy/semantic/blob/master/superphy/src/upload/python/sequence_upload.py) developed by the team. When the database is running, requests are submitted to it, to either retrieve or add data.
 
 Currently, the SuperPhy platform is the only way to upload genomes. This uploading process is a bulk upload that populates the database with the select data. There is currently no functionality to upload or add new genomes "on the fly". The data currently consists of genomes, their associated metadata, and sequences.
 
-Here is an example of how triples are inserted into a database using SPARQL. More examples can be found on [this page](https://www.w3.org/Submission/SPARQL-Update/).
+Here is an example using books, that shows how triples are inserted into a database using SPARQL. More examples can be found on [this page](https://www.w3.org/Submission/SPARQL-Update/).
 
 Generally, the syntax will take the form:
 ```
@@ -41,17 +41,58 @@ INSERT DATA
 ```
 
 
-##### How do we query data from Blazegraph?
+
+
+
+
+#### How do we query data from Blazegraph?
 
 - Example query
 - Explain  backend
 - There are also python libs for retrieval that internally use sparql
 - The sparql query- an example to show how the data is organized in the db
 
+The general form of a query looks something like this:
+```
+ SELECT * WHERE { pattern } 
+```
+
+Similar to the example about adding data, here's another book example below which shows a SPARQL query to find the title of a book from the information in the given RDF graph. 
+
+The query consists of two parts, the `SELECT` clause and the `WHERE` clause. The `SELECT` clause identifies the variables to appear in the query results, and the `WHERE` clause has one triple pattern.
+
+Data:
+```
+<http://example.org/book/book1> <http://purl.org/dc/elements/1.1/title> "SPARQL Tutorial" .
+```
+Query:
+```
+SELECT ?title
+WHERE
+{
+  <http://example.org/book/book1> <http://purl.org/dc/elements/1.1/title> ?title .
+}
+```
+Query Result:
+
+| Title |
+|-------------------|
+| "SPARQL Tutorial" |
 
 
 
-#### Graph Databases
+
+
+
+
+
+
+
+
+
+
+
+### Graph Databases
 
 If you have any database experience, it is very likely that you have worked on relational databases which tend to be more common than graph databases. However, due to the limitations of relational databases (such as the difficulty that arises from trying to query complex information from columns), graph databases are becoming increasingly popular.
 

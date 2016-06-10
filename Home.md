@@ -11,10 +11,10 @@ Start here. This page contains information about the project and many tips for c
 
 Database, data structuring, data storage, and data querying information.
 
-## [Front-End](https://github.com/superphy/semantic/wiki/Front-End)
+## [Front-End](https://github.com/superphy/semantic/wiki#front-end)
 This is an introduction to the front-end development of SuperPhy.
 
-## [Back-End](https://github.com/superphy/semantic/wiki/Back-End)
+## [Back-End](https://github.com/superphy/semantic/wiki/back-end)
 This is an introduction to the server-side of SuperPhy.
 
 ## [Resources](https://github.com/superphy/semantic/wiki/Resources)

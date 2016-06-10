@@ -49,7 +49,7 @@ The diagrams below illustrate this concept.
 [4]
 
 ***
-Be sure to head over to the [front-end]https://github.com/superphy/semantic/wiki/Introduction-to-Front-End) and [back-end](https://github.com/superphy/semantic/wiki/Back-End) pages of the wiki next!
+Be sure to head over to the [front-end](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End) and [back-end](https://github.com/superphy/semantic/wiki/Back-End) pages of the wiki next!
 
 
 #### How do YOU learn?

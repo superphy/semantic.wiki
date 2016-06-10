@@ -11,6 +11,8 @@ According to the website, the database is an open source platform that supports 
 
 For the SuperPhy project, our deployment mode is a standalone database, and our operating mode is [triples](https://github.com/superphy/semantic/wiki/Blazegraph#triplestore). We use Blazegraph to store all the information on *Escherichia coli* genomes and any associated analysis done on this genome. The design of our graph database is explained further below.
 
+We have used a script to downloads data from various sources (e.g. NCBI Genbank), then maps the data to our triples [ontology](https://en.wikipedia.org/wiki/Ontology_%28information_science%29). These triples are then stored in our database.
+
 
 
 ##### How do we add new data?
@@ -19,6 +21,24 @@ The process for uploading data to the database is handled by [scripts](https://g
 
 Currently, the SuperPhy platform is the only way to upload genomes. This uploading process is a bulk upload that populates the database with the select data. There is currently no functionality to upload or add new genomes "on the fly". The data currently consists of genomes, their associated metadata, and sequences.
 
+Here is an example of how triples are inserted into a database using SPARQL. More examples can be found on [this page](https://www.w3.org/Submission/SPARQL-Update/).
+
+Generally, the syntax will take the form:
+```
+INSERT DATA [ INTO <uri> ] *
+{ triples }
+```
+
+The snippet below describes two RDF triples to be inserted into the default graph of the RDF store.
+
+```
+PREFIX dc: <https://purl.org/dc/elements/1.1/>
+INSERT DATA
+{ <http://example/book3> dc:title    "A new book";
+                         dc:creator  "A.N.Other" .
+}
+
+```
 
 
 ##### How do we query data from Blazegraph?
@@ -81,3 +101,5 @@ If you would like more information, follow the following links.
 <sup>[6]</sup> [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework#Overview)
 
 <sup>[7]</sup> [Semantic queries](https://en.wikipedia.org/wiki/Semantic_query)
+
+<sup>[8]</sup> [Ontologies in information sciences](https://en.wikipedia.org/wiki/Ontology_%28information_science%29)

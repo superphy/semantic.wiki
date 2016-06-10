@@ -31,7 +31,7 @@ All ontologies used in SuperPhy. More is described below.
 Where error logs are sent. Error logging is currently done through file IO statements, but it could be replaced with Python's `logging` module.
 
 ###python/
-Python scripts for the uploader.
+Python scripts for the uploader. There are also python libs for retrieval that internally use sparql
 
 ####Workflow
 Currently the workflow is divided into separate files.

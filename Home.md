@@ -12,10 +12,10 @@ Start here. This page contains information about the project and many tips for c
 Database, data structuring, data storage, and data querying information.
 
 ## [Front-End](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End)
-This is an introduction to the front-end development of SuperPhy.
+An introduction to CoffeeScript and Mitril.js - front-end development of SuperPhy.
 
 ## [Back-End](https://github.com/superphy/semantic/wiki/back-end)
-This is an introduction to the server-side of SuperPhy.
+An introduction to the server-side of SuperPhy.
 
 ## [Resources](https://github.com/superphy/semantic/wiki/Resources)
 Links for further reading.

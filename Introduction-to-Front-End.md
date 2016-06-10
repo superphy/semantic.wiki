@@ -1,4 +1,9 @@
-## Front-end tech-stack
+This page will give you an introduction to the front-end of the SuperPhy application. It will cover the combination of software products and programming languages currently being used to create the application.
+
+Applications typically have two software components: client-side and server-side, also known as front-end and back-end.
+
+## Front-end (client-side) tech stack
+
 - Mithril.js
 - Coffeescript
 

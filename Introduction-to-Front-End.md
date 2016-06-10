@@ -1,13 +1,94 @@
-This page will give you an introduction to the front-end of the SuperPhy application. It will cover the combination of software products and programming languages currently being used to create the application.
+This is an introduction to the front-end of the SuperPhy application. It will cover the combination of software products and programming languages that are currently being used to create the application. Applications typically have two software components: client-side and server-side (also known as front-end and back-end). The front-end tech stack consists of:
 
-Applications typically have two software components: client-side and server-side, also known as front-end and back-end.
-
-## Front-end (client-side) tech stack
-
-- Mithril.js
 - Coffeescript
+- Mithril.js
 
-## Front-end structure
+
+
+# COFFEESCRIPT
+
+##### What is CoffeeScript (CS)? How is it different from JavaScript (JS)?
+
+ CoffeeScript is basically a shorthand of JavaSciript. In fact, it compiles directly into JavaScript. It's an open-source project that provides a simpler and more readable syntax for JavaScript. Code written in `.coffee` files are not interpreted at run time, like JavaScript, instead they are compiled into `.js` files.
+
+ Before learning CoffeeScript, I first brushed up on my JavaScript knowledge. This is crucial because you need to have a good grasp of JS in order for CS to make sense and to help you with debugging. CS is very concise and it's easy to miss what's happening in your code if you don't have a good background knowledge of the underlying language. CS has comparatively less code (no curly braces, different ways of declaring function, e.t.c.) than JS, and it's syntax is closer to natural language than JS. Here's an example:
+
+
+
+
+
+
+##### How do I learn CoffeeScript?
+
+ You could start by working through [this course](https://www.codecademy.com/learn/javascript) on Codecademy, then going to various websites listed in the [resources page](https://github.com/superphy/semantic/wiki/Resources) and working through some examples on your own. Don't be afraid to jump in and start working on a feature in your copy of the SuperPhy code, change things and see what happens.
+
+
+ 
+ 
+
+
+
+
+
+
+
+***
+
+
+Below you will find a description and reasoning behind the separation of `Model`, `Component`, and `Pages`.
+
+
+# MODELS
+
+##### GeneSearchModel
+- global object for storing information when performing the gene search.
+- Currently, the genome data or search structure has not been developed yet, so for testing, genomes are manually entered for the `selectedGenomes` field.
+
+
+
+ The front-end pages are mostly based on the [component system of Mithril.js](https://lhorie.github.io/mithril/components.html). 
+Each component class should at least have a `view` method (controllers are optional). In `coffeescript`, if the component is a class and it has a controller object with other variables/methods in it, it can be passed to the view if you `return @` (equivalent to `this` in javascript).
+
+# PAGES
+
+Each page should be an extension of the `Page` component, as it has the `Navbar` component in it.
+
+```coffeescript
+class GroupBrowse extends Page
+```
+
+# COMPONENTS
+
+Each component class should at least have a `view` method (controllers are optional).
+
+##### Class components
+- When creating a class component, make sure the controller does `return @`, otherwise the arguments will not be accessible in the view.
+
+###### Example
+
+```coffeescript
+class Foo
+    controller: (args) ->
+        @someString = args.arg1
+        @method1= () ->
+            console.log(args.arg2)
+        return @
+    view: (ctrl, args) ->
+        ctrl.method1() ## Logs "world"
+        m('.', "Some div")
+App =
+    m.component(Foo, {
+        arg1: "hello"
+        arg2: "world"
+    })
+```
+In the example above, the object `{arg1: "hello", arg2: "world"}` is passed in as an argument to `Foo`, and can be accessed through the `args` parameter (in both the controller and view). Furthermore, the controller can be accessed in the view through the `ctrl` parameter.
+
+
+_**WARNING**: Do not put request methods in a view, as views are redrawn for most user actions like scrolling. Use a config method instead (see Matrix component for example)._
+
+
+# FRONT-END STRUCTURE
 ```
 mithril
 ├── bower_components
@@ -25,21 +106,27 @@ mithril
 │   └── d3
 └── less
 ```
-####bower-components/
+
+###### "bower-components"
+
 Currently only has the [mithril components by eddyystop](https://github.com/eddyystop/mithril-components)
-####coffee/
+
+###### "coffee" folder
+
 Holds all the `coffee` files for the front-end pages. Folder is split up into more directories:
 - `Components`: [Reusable components](https://github.com/superphy/semantic/wiki/Components) of the pages
 - `Models`: [Data models](https://github.com/superphy/semantic/wiki/Models)
 - `Pages`: Page "skeletons" for the components
 
-All `coffee` pages are compiled into a one-page Javascript file.
+All `.coffee` files are compiled into a one-page Javascript file.
 
-####coffee_old/
+###### "coffee_old" files
 Old Coffeescript code. Most likely not relevant anymore.
 
-####css/
+###### "css" files
 Compiled CSS from the less files, in addition to CSS libraries (i.e. Font Awesome and Bootstrap). All of these files are gitignored.
 
-####less/
+###### "less" files
 All Less styling files.
+
+                                                                                       

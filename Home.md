@@ -5,7 +5,7 @@
 
 ## [Project Overview](https://github.com/superphy/semantic/wiki/Project-Overview) 
 
-Important information about the project as well as tips for co-op students.
+Start here. This page contains information about the project and many tips for co-op students.
 
 ## [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
 

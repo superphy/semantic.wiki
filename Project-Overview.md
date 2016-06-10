@@ -15,7 +15,7 @@ In order for everyone on the team to be aware of changes and updates, we sue the
 + **Asana**: Asana is used for tracking tasks and project goals. It is recommended that you set weekly and daily goals to help you with tracking your progress.
 
 
-# Technical Information - Model-View-Controller (MVC) framework 
+# Technical Information: Model-View-Controller (MVC) framework 
 
 Head over to the [front-end](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End) and [back-end](https://github.com/superphy/semantic/wiki/Introduction-to-Back-End) sections of the wiki after reading this page.
 

@@ -130,7 +130,7 @@ If you would like more information, follow the following links.
 
 <sup>[3]</sup> [Ontotext](https://ontotext.com/documents/white_papers/The-Truth-About-Triplestores.pdf)
 
-<sup>[4]</sup> [SPARQL](https://en.wikipedia.org/wiki/SPARQL)
+<sup>[4]</sup> [SPARQL](https://en.wikipedia.org/wiki/SPARQL), [SPARQL Queries](https://www.w3.org/2001/sw/DataAccess/rq23/)
 
 <sup>[5]</sup> [Triplestore](https://en.wikipedia.org/wiki/Triplestore)
 

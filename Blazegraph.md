@@ -47,19 +47,14 @@ INSERT DATA
 
 #### How do we query data from Blazegraph?
 
-- Example query
-- Explain  backend
-- There are also python libs for retrieval that internally use sparql
-- The sparql query- an example to show how the data is organized in the db
+When using the SuperPhy application and you click in a link that calls a [view](https://github.com/superphy/semantic/wiki/Project-Overview#some-technical-information---model-view-controller-mvc-framework) function on the page, data that is stored in your local copy of the database is fetched and displayed to the screen. You can also load up our Blazegraph workbench and write queries in the "Query" tab.
 
-The general form of a query looks something like this:
+Similar to SQL, the general form of a query looks something like this:
 ```
  SELECT * WHERE { pattern } 
 ```
 
-Similar to the example about adding data, here's another book example below which shows a SPARQL query to find the title of a book from the information in the given RDF graph. 
-
-The query consists of two parts, the `SELECT` clause and the `WHERE` clause. The `SELECT` clause identifies the variables to appear in the query results, and the `WHERE` clause has one triple pattern.
+Continuing with the example about adding data, here's another book example below which shows a SPARQL query to find the title of a book from the information in the given RDF graph. The query consists of two parts, the `SELECT` clause and the `WHERE` clause. The `SELECT` clause identifies the variables to appear in the query results, and the `WHERE` clause has one triple pattern.
 
 Data:
 ```

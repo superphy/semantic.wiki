@@ -9,7 +9,7 @@ Start here. This page contains information about the project and many tips for c
 
 ## [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
 
-Information on data structuring, storage, and querying.
+Database, data structuring, data storage, and data querying information.
 
 ## [Front-End](https://github.com/superphy/semantic/wiki/Front-End)
 This is an introduction to the front-end development of SuperPhy.

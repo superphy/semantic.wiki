@@ -14,7 +14,7 @@ Database, data structuring, data storage, and data querying information.
 ## [Front-End](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End)
 An introduction to CoffeeScript and Mitril.js - front-end development of SuperPhy.
 
-## [Back-End](https://github.com/superphy/semantic/wiki/back-end)
+## [Back-End](https://github.com/superphy/semantic/wiki/Introduction-to-Back-End)
 An introduction to the server-side of SuperPhy.
 
 ## [Resources](https://github.com/superphy/semantic/wiki/Resources)

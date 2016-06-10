@@ -7,7 +7,7 @@ According to the website, the database is an open source platform that supports 
 
 
 
-#### How do we store data in Blazegraph?
+### How do we store data in Blazegraph?
 
 For the SuperPhy project, our deployment mode is a standalone database, and our operating mode is [triples](https://github.com/superphy/semantic/wiki/Blazegraph#triplestore). We use Blazegraph to store all the information on *Escherichia coli* genomes and any associated analysis done on this genome. The design of our graph database is explained further below.
 
@@ -15,13 +15,13 @@ We have used a script to downloads data from various sources (e.g. NCBI Genbank)
 
 
 
-#### How do we add new data?
+### How do we add new data?
 
 The process for uploading data to the database is handled by [scripts](https://github.com/superphy/semantic/blob/master/superphy/src/upload/python/sequence_upload.py) developed by the team. When the database is running, requests are submitted to it, to either retrieve or add data.
 
 Currently, the SuperPhy platform is the only way to upload genomes. This uploading process is a bulk upload that populates the database with the select data. There is currently no functionality to upload or add new genomes "on the fly". The data currently consists of genomes, their associated metadata, and sequences.
 
-Here is an example using books, that shows how triples are inserted into a database using SPARQL. More examples can be found on [this page](https://www.w3.org/Submission/SPARQL-Update/).
+Here is an example using books, that shows how triples are inserted into a database using SPARQL.
 
 Generally, the syntax will take the form:
 ```
@@ -45,7 +45,7 @@ INSERT DATA
 
 
 
-#### How do we query data from Blazegraph?
+### How do we query data from Blazegraph?
 
 When using the SuperPhy application and you click in a link that calls a [view](https://github.com/superphy/semantic/wiki/Project-Overview#some-technical-information---model-view-controller-mvc-framework) function on the page, data that is stored in your local copy of the database is fetched and displayed to the screen. You can also load up our Blazegraph workbench and write queries in the "Query" tab.
 
@@ -130,7 +130,7 @@ If you would like more information, follow the following links.
 
 <sup>[3]</sup> [Ontotext](https://ontotext.com/documents/white_papers/The-Truth-About-Triplestores.pdf)
 
-<sup>[4]</sup> [SPARQL](https://en.wikipedia.org/wiki/SPARQL), [SPARQL Queries](https://www.w3.org/2001/sw/DataAccess/rq23/)
+<sup>[4]</sup> [SPARQL](https://en.wikipedia.org/wiki/SPARQL); [SPARQL Insert](https://www.w3.org/Submission/SPARQL-Update/); [SPARQL Queries](https://www.w3.org/2001/sw/DataAccess/rq23/)
 
 <sup>[5]</sup> [Triplestore](https://en.wikipedia.org/wiki/Triplestore)
 

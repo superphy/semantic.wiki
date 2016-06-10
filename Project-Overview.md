@@ -7,7 +7,7 @@ The platform consists of three views for interacting with the genome data. The f
 Further information can be found on the [SuperPhy paper](https://github.com/superphy/semantic/wiki/Resources#superphy) linked here.
 
 
-### Communication Tools
+# Team Communication
 In order for everyone on the team to be aware of changes and updates, we sue these two online communication tools throughout the day to stay updated on what everyone is working on.
 
 + **Slack**: Slack is the primary means of communication for the SuperPhy team. 
@@ -15,7 +15,10 @@ In order for everyone on the team to be aware of changes and updates, we sue the
 + **Asana**: Asana is used for tracking tasks and project goals. It is recommended that you set weekly and daily goals to help you with tracking your progress.
 
 
-### Some Technical Information - Model-View-Controller (MVC) framework 
+# Technical Information - Model-View-Controller (MVC) framework 
+
+Head over to the [front-end](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End) and [back-end](https://github.com/superphy/semantic/wiki/Introduction-to-Back-End) sections of the wiki after reading this page.
+
 
 **What is MVC?**
 
@@ -23,7 +26,7 @@ The Model-view-controller is a software development pattern used to isolate desi
 
 **Why do we use MVC?**
 
-The MVC model is used in the development of this application because it has many advantages: it promotes code usability (and re-usability), and allows for division of concern into different components of the code. It also provides better readability, maintainability, and extensibility, and it allows us to change the view without touching the underlying business logic and to define several views of the same data. [1]
+The MVC model is used in the development of this application because it has many advantages: it promotes code usability (and re-usability), and allows for division of concern into different components of the code. It also provides better readability, maintainability, and extensibility, and it allows us to change the view without touching the underlying business logic and to define several views of the same data. <sup>[1]</sup>
 
 The division of software components are defined as follows:
 
@@ -31,7 +34,7 @@ The division of software components are defined as follows:
 
 2. **View**: is the presentation layer of the application that corresponds to the user interface. It defines the things that will be displayed on the screen (e.g. text, check-boxes, color). Each time a page in the SuperPhy application is loaded (or reloaded), the view component is called and the page is rendered.
 
-3. **Controller**: the controller handles communication between the users of the application and the model. Users interact with the interface produced by the view component, and when this interaction between the view and the model happens, the controller contains code to deal with the interactions. Actions such as keystrokes and mouse movements are piped into the model or view as required. [2] The controller component typically contains various functions.
+3. **Controller**: the controller handles communication between the users of the application and the model. Users interact with the interface produced by the view component, and when this interaction between the view and the model happens, the controller contains code to deal with the interactions. Actions such as keystrokes and mouse movements are piped into the model or view as required. <sup>[2]</sup> The controller component typically contains various functions.
 
 
 The diagrams below illustrate this concept.
@@ -40,32 +43,31 @@ The diagrams below illustrate this concept.
 
 <img src="https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller2.png" width="500">
 
-[3]
+<sup>[3]</sup>
 
 ***
 
 ![ModelViewController2](https://github.com/superphy/version-1/blob/master/App/Pictures/modelviewcontroller.png) 
 
-[4]
+<sup>[4]</sup>
 
 ***
-Be sure to head over to the [front-end](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End) and [back-end](https://github.com/superphy/semantic/wiki/Introduction-to-Back-End) pages of the wiki next!
 
 
 #### How do YOU learn?
 
 Everyone learns differently. You might find it helpful to brush up on your JavaScript (or CoffeeScript) skills before you proceed with implementing features in the application. However, some of your best learning will probably happen during the time you spend debugging the code, so there is great value in jumping in and seeing how things work.
 
-##### Bugs
+#### Bugs
 
 Historically, most bugs are to be tracked through the [issues](https://github.com/superphy/semantic/issues) feature in GitHub. Feel free to look through them and tackle any, and add to the list if you find any others.
 
-### References
+#### References
 
-[1] [MVC on SAP](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)
+<sup>[1]</sup> [MVC on SAP](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)
 
-[2] [MVC on Code Project](http://www.codeproject.com/Articles/25057/Simple-Example-of-MVC-Model-View-Controller-Design)
+<sup>[2]</sup> [MVC on Code Project](http://www.codeproject.com/Articles/25057/Simple-Example-of-MVC-Model-View-Controller-Design)
 
-[3] [Great video on MVC ~5 min](https://www.youtube.com/watch?v=qXRcVhWxuaU)
+<sup>[3]</sup> [Great video on MVC ~5 min](https://www.youtube.com/watch?v=qXRcVhWxuaU)
 
-[4] [MVC Diagramatically](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)
+<sup>[4]</sup> [MVC Diagramatically](https://help.sap.com/saphelp_uiaddon10/helpdata/en/91/f233476f4d1014b6dd926db0e91070/content.htm)

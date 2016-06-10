@@ -1,18 +1,22 @@
 # Mithril & CoffeeScript Tutorial #
+created by Bryce Drew for PHAC
+## Introduction: Hello new Co-ops ##
 
-## Introduction ##
-
-This page is a tutorial for starting to develop with CoffeeScript and Mithril for our application. For those of us new to CoffeeScript and Mithril, the challenges inherent with learning a new language, and a new framework can lead to more than a few headaches.  The target audience is for this is a new Coop, with experience programming, but not necessarily any experience with Mithril CofeeScript, or webapp development. 
+This page is a tutorial for starting to develop with CoffeeScript and Mithril for our application. For those of you new to CoffeeScript and Mithril, the challenges inherent with learning a new language, and a new framework can lead to more than a few headaches.  The target audience is for this is a new Coop, with experience programming, but not necessarily any experience with Mithril, CofeeScript, or webapp development. 
 
 The reason we are writing a wiki article is because you are going to have a great time coding if you follow this mindset:
 
->It is far easier to work with legacy code when you use the same coding conventions. I will do this, and thus I will be able to understand how they worked more easily.
+>It is far easier to work with legacy code when you use the same coding conventions. I will do this.
+
+You have probably heard of [Collective Code Ownership](http://www.jamesshore.com/Agile-Book/collective_code_ownership.html). That is a tough thing to implement when all the developers are leaving before their replacements come for the next semester. The purpose of this tutorial is to facilitate your transition to the team, and allow you to 'own the code'. 
+
+All of the code is now your responsibility. You can change, modify, or break the code as you see fit. But you should follow a style, or mold the code to a style that works. When you finish your term, the additions you make should be synonymous with the existing code, so the next Co-op doesn't need to comprehend two distinct formats to do the same thing.
 
 I won't promise that we do things in the most efficient way possible, but we will try to at least be consistent.
 
+**Prerequisates:** This tutorial has been set up so that you can run it in your browser with JSFiddle. This is not the most efficient way to program CoffeeScript, and working on the application won't work running it there. When you do start developing, I suggest using [Sublime Text 3](http://www.sublimetext.com/3), with [Sublime​Linter-coffeelint](https://packagecontrol.io/packages/SublimeLinter-coffeelint), but it is up to your personal preference how you develop your code.
 
 ----------
-
 
 ## Lesson 1: Getting Started ##
 
@@ -28,17 +32,42 @@ _*The links provided may or may not conform to the styles we are using in SuperP
 ### Terminology: ###
 `@` is the CoffeeScript version of JavaScript's `this` keyword. So when CoffeeScript is compiled into JavaScript, `@` becomes `this`.
 
-When we refer to a `static` component. It is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. See this lesson's exercise for an example of that.
+[//]: # (When we refer to a `static` component. It is a component that doesn't have a controller to deal with interactions. All the the data displayed in the view is either passed in as arguments from a parent component, or is static data in the class. See this lesson's exercise for an example of that.)
 
 **[Empty Project]().**
 If you want to start testing things out, an empty project with the correct JSFiddle settings is here.
 
+**[js2.coffee](http://js2.coffee/)**
+This is a handy tool to understand quickly what the JavaScript looks like from the code that you are compiling. It also lints syntax errors, because JSFiddle won't.
+
 ### Exercise: [Hello World!]() ###
-This exercise will show you how to make the simplest implementation of a Mithril view. This simply populates the document.body DOM element with a div containing a string "Hello World", when the user is at the root of the URL.
+This exercise will show you how to make a simple implementation of a Mithril view. This simply populates the document.body DOM element via a virtual element: a div with contents "Hello World". when the user is at the root of the URL.
 
     m.route(document.body, "/"
       "/": view: -> m('.', "Hello World!")
     )
+
+Give it a try by adding this to your JSFiddle. 
+
+_*If it doesn't work, you need to check the settings to make sure it recognizes that you are using CoffeeScript, and that it knows to source the Mithril.js framework._
+
+### Exercise: [FooBar]() ###
+Let's not have just one endpoint. Our application is a SPA (Single Page Application). This means that we can route to different pages, but the source-code is only loaded once.
+JSFIddle only let's us route to different endpoints via code, so for this exercise, lets populate one view with a hyperlink to the other, and vice-versa.
+
+    m.route(document.body, "/foo"
+      "/foo": view: ->
+        m('a', {href:"/bar", config:m.route}
+          "Bar"
+        )
+      "/bar": view: ->
+        m('a', {href:"/foo", config:m.route}
+          "Foo"
+        )
+    )
+
+### Conclusion ###
+We have a working example of Mithril, and are starting to understand how we can use mithril to build applications sections of code.
 
 ## Lesson 2: Separation of Responsibilities. ##
 
@@ -47,7 +76,7 @@ You should have an understanding of the following topics in order to get a base 
 * [CoffeeScript Class and Instance Methods](https://coffeescript-cookbook.github.io/chapters/classes_and_objects/class-methods-and-instance-methods)
 * [Mithril 103 - Components](http://mithril.js.org/components.html) (Specifically **Classic MVC**)
 
-_*The links provided may or may not conform to the styles we are using in SuperPhy._
+_*The links provided may or may not conform to the styles we are using in our application._
 
 ----------
 
@@ -62,7 +91,7 @@ Let's make a name model:
       greet: () ->
         return  "Hello #{@name}!"
 
-Since you read the links, you know that this class has two instance methods `constructor` and `greet`. You know you can have multiple instances of different `Name`s, and you know how to make a `new Name()`. This is what a model is in our application. You probably have some familiarity with this format from school. This particular example has no Mithril in it, but models can and will have Mithril.
+Since you read the links, you know that this class has two instance methods `constructor` and `greet`. You know you can have multiple instances of different `Name`s, and you know how to make a `new Name()`. This is what a model is in our application. You probably have some familiarity with this format from school. This particular example has no Mithril in it, but models can and will have Mithril objects and method calls.
 
 Next, let's make a Component that uses our Name model.
 
@@ -76,10 +105,12 @@ Next, let's make a Component that uses our Name model.
          )
 
     m.route(document.body, "/"
-        "/": m.component(Hello, name:"Coop Student")
+        "/": m.component(Hello, name: "Coop Student")
     )
 
-Again, you read the links and know that the @methods are class methods. The whole result is similar to having a dictionary object with functions as it's values, and keys as it's method name, but it allows us to use inheritance as well. When you see this other style of component in the mithril.js tutorial pages, you will now know the equivalent for us in CoffeeScript.
+Since you have read the links, you know that the @methods are class methods. The whole result is similar to having a dictionary object with functions as it's values, and keys as it's method name, but it allows us to use inheritance as well. When you see this other style of component in the mithril.js tutorial pages, you will now know the equivalent for us in CoffeeScript. 
+
+_*Using a `class` for a component compiles different than the javascript examples at mithril.js, but I feel this way allows a more legible comprehension than using dictionaries as components._
 
 All views return __one__ mithril virtual element. It will not work to return strings or even lists of mithril virtual elements.
 
@@ -94,7 +125,7 @@ When you tell mithril to try to make a virtual element out of your class, it loo
 When you see a an`@view`, or an `@controller`, you know that it is a component class.
 
 ### Exercise: [Greetings](https://jsfiddle.net/Bryce_Drew/74a0ou7b/) ###
-This exercise will show you how to make 1 component use another.
+This exercise will show you how to nest components.
 
     class Name
       constructor: (name) ->
@@ -125,6 +156,8 @@ This exercise will show you how to make 1 component use another.
         "/": Hello_Coops
     )
 
+As you can see, we can have mithril virtual elements nested as content in other virtual elements.
+
 ### Exercise: [Routing Object]() ###
 __How do I define a route?__ Our project uses a global object `Routes`. It has a method `add`, that takes a url to direct to, and a component. In this exercise, we are going to re-create it.
 
@@ -141,20 +174,18 @@ __How do I define a route?__ Our project uses a global object `Routes`. It has a
     #...
     
     #Bottom of File
-    m.route(document.body, "/", Routes.routes)
+    m.route(document.body, "/api", Routes.routes)
   
 Now we can define routes inside of the page class. This means we won't have to hunt for a large JSON file that contains our routes. A drawback is we won't have one place to look to see all the the different endpoints we have in the application. Let's fix that with our first endpoint:
 
     class Api
-        Routes.add('/', this)
+        Routes.add('/api', this)
         @view: (ctrl, args) ->
             m('.'
                 m('.', key) for key in Object.keys(Routes.routes).sort()
             )
 
-_*You must have the default route populated, so we are putting this at `/`, but currently this Api class is in our project at_ `/api`.
-
-If you run this code, the result would just be the `/`, so let's add another route for clarity purposes.
+If you run this code, the result would just be the `/api`, so let's add another route for clarity purposes.
 
     class Hello
       Routes.add('/hello', this)
@@ -168,11 +199,12 @@ If you run this code, the result would just be the `/`, so let's add another rou
 
 Now we can run this all together to get our desired result. Keep in mind, our real application is a SPA (Single Page Application), but our CoffeeScript is in different files and folders. When we compile the CoffeeScript, we create one large JavaScript file to give to Apache.
 
-
-
- **How do I go from page to page?**
+ **How do I go from page to page?** JSFiddle won't let you type it into the address bar, as they have their own routing, but if you put an hyperlink as your virtual element like in FooBar example, you navigate to a non-default view from that. For using our application, if the view is valid, you can just type it into the url on your browser.
  
-## Lesson 4: Inheritance ##
+## Lesson 3: Inheritance ##
+
+
+
     Routes = {}
     Routes.add = (route, class_, args) ->
         args = args || {}
@@ -198,7 +230,7 @@ Now we can run this all together to get our desired result. Keep in mind, our re
 
     m.route(document.body, "/", Routes.routes)
 
-## Lesson 5: Promise Objects. ##
+## Lesson 4: Promise Objects. ##
 [Mithril - Auto-redrawing](http://mithril.js.org/auto-redrawing.html)
 
 There are two ways to bind data asynchronously into the model:
@@ -250,7 +282,7 @@ In the following example, we have a fake Ajax request, and a field that you can 
 
     m.route(document.body, "/", Routes.routes)
 
-## Lesson 6: Requests ##
+## Lesson 5: Requests ##
 
 
 How do I get data from a database? (model

@@ -2,7 +2,7 @@
 + [Project Overview](https://github.com/superphy/semantic/wiki/Project-Overview) 
 + [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
 + [Front-End](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End)
-+ [Back-End](https://github.com/superphy/semantic/wiki/Back-End)
++ [Back-End](https://github.com/superphy/semantic/wiki/Introduction-to-Back-End)
 + [Resources](https://github.com/superphy/semantic/wiki/Resources)
 + [Tutorial](https://github.com/superphy/semantic/wiki/Tutorials)
 + [SLURM Install Guide](https://github.com/superphy/semantic/wiki/SLURM-install-guide)

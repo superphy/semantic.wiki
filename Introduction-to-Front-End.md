@@ -10,9 +10,9 @@ This is an introduction to the front-end of the SuperPhy application. It will co
 
  CoffeeScript is basically a shorthand of JavaSciript. In fact, it compiles directly into JavaScript. It's an open-source project that provides a simpler and more readable syntax for JavaScript. Code written in `.coffee` files are not interpreted at run time, like JavaScript, instead they are compiled into `.js` files.
 
- Before learning CoffeeScript, I first brushed up on my JavaScript knowledge. This is crucial because you need to have a good grasp of JS in order for CS to make sense and to help you with debugging. CS is very concise and it's easy to miss what's happening in your code if you don't have a good background knowledge of the underlying language. CS has comparatively less code (no curly braces, different ways of declaring function, e.t.c.) than JS, and it's syntax is closer to natural language than JS. Below is a comparison of the two languages.
+ Before learning CoffeeScript, I first brushed up on my JavaScript knowledge. It is important to know JS because you need to have a good grasp of it in order for you to successfully understand and debug CS. It's a very concise language which makes it easy to miss what's happening in your code, especially if you don't have a good background knowledge of the underlying language (JS). CS has comparatively less code (no curly braces, semi-colons, e.t.c.) than JS, and it's syntax is closer to natural language than JS. Below is a comparison of the two languages.
 
- Here is JavaScript:
+ JavaScript:
 
 ```javascript
  var myFunc;
@@ -28,7 +28,7 @@ This is an introduction to the front-end of the SuperPhy application. It will co
 */
 ```
 
-And here is CoffeeScript:
+And CoffeeScript:
 
 ```coffeescript
 
@@ -50,7 +50,7 @@ myFunc = (myList) ->
  There is also a [CoffeeScript tutorial](https://github.com/superphy/semantic/wiki/Tutorials) once you are familiar with JS. It should help you with understanding some concepts in CS and Mithril (discussed below).
 
 
-#### Key points about CoffeeScript 
+#### Structuring classes
 
  Creating objects in CS is very similar to JS in syntax and logic. When creating classes, you use the `class`  keyword, and write a function that is invoked upon instantiation (a contructor). When creating an instance of the class, you use the `new` keyword. When a new instance of a class is created, the constructor of the parent class is invoked (unless you overwrite it). 
 
@@ -69,9 +69,6 @@ myFunc = (myList) ->
     - Tree view.
 - The VF & AMR feature.
 - Styling on various pages.
-
-
-
 
 
 

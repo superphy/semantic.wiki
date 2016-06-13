@@ -250,12 +250,13 @@ Now we can run this all together to get our desired result. Keep in mind, our re
 
     m.route(document.body, "/", Routes.routes)
 
-## Lesson 3: Promise Objects. ##
+## Lesson 3: Promise Objects/Requests ##
 
 You should have an understanding of the following topics in order to get a base of knowledge to work with for this lesson:
 
 * [Mithril 104 - Auto-redrawing](http://mithril.js.org/auto-redrawing.html)
 * [Mithril 105 - Requests](http://mithril.js.org/mithril.request.html)
+* [Mock objects](http://www.michaelminella.com/testing/the-concept-of-mocking.html)
 
 _*The links provided may or may not conform to the styles we are using in our application._
 
@@ -290,67 +291,49 @@ In the following example, we have a fake Ajax request, and a field that you can 
       '/': Example
     )
 
+### Exercise: [Mock Request]()
+We are going to make a mock request. These are nice when we don't have functionality, but want to test a component that needs that functionality. I will let the link above explain the rest.
 
-### Exercise: [Large Example]() ###
-
-    class Routes
-      @routes ?= {}
-      @add: (route, class_, args) ->
-        args = args || {}
-        Routes.routes ?= {}
-        if route.substring(0,1) is '/'
-            route = route.substring(1)
-        Routes.routes["/#{route}"] = view: -> m.component(class_, args)
+    class MockData
+      constructor: () ->
+        @data = m.prop({
+          headers: ['a','b','c']
+          rows: [
+            {'a':"Foo", 'b':"Bar", 'c':"Bing"}
+            {'a':"Alpha", 'b':"Beta", 'c':"Gamma"}
+            {'a':"Lorem", 'b':"Ipsum", 'c':"Dolor"}
+          ]
+        })
+      get: () ->
+        return @data
 
     class Example
-            Routes.add('/', this)
-            class Data
-                constructor: () ->
-                    @data = m.prop({
-                        headers: ['a','b','c']
-                        rows: [
-                            {'a':"Foo", 'b':"Bar", 'c':"Bing"}
-                            {'a':"Alpha", 'b':"Beta", 'c':"Gamma"}
-                            {'a':"Lorem", 'b':"Ipsum", 'c':"Dolor"}
-                        ]
-                    })
-                get: () ->
-                    return @data
-                    
-            @controller: (args) ->
-                @data = new Data().get()
-                @name = m.prop("")
-                return this
-            @view: (ctrl) ->
-                @table = (data) ->
-                    return m('table', {border:"1"},
-                        m('tr', m('th', header) for header in ctrl.data().headers)
-                        m('tr', m('td', row[header]) for header in ctrl.data().headers
-                        ) for row in ctrl.data().rows
-                    )
-                @namebox = (name) ->
-                    return [
-                        m('input[type=text]'
-                            oninput:m.withAttr('value', name)
-                            value: name()
-                            placeholder:"Name"
-                        )
-                        m('.', "Name = #{name()}")
-                    ]
+      @controller: (args) ->
+        @data = new MockData().get()
+        return this
+      @view: (ctrl) ->
+        return m('table', {border:"1"},
+          m('tr', m('th', header) for header in ctrl.data().headers)
+          m('tr'
+            m('td', row[header]) for header in ctrl.data().headers
+          ) for row in ctrl.data().rows
+        )
 
-                m('.'
-                    @table(ctrl.data)
-                    @namebox(ctrl.name)
-                )
+    m.route(document.body, "/",
+      '/': Example
+    )
 
+### Exercise: [Requests - For Real]()
+So we went through all this, and now you are thinking: How do I actually make some requests? Well, 
 
-        m.route(document.body, "/", Routes.routes)
-
-## Lesson 5: Requests ##
 
 One of the many reasons we are using mithril, is we are 
 
 How do I get data from a database? (model
 How do I change/update some data?
 
+
+## Lesson 4: Advanced Design Patterns ##
+
+[MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
 

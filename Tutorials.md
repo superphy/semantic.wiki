@@ -27,7 +27,7 @@ You should have an understanding of the following topics in order to get a base 
 * [Mithril 101 - Getting Started](http://mithril.js.org/getting-started.html)
 * [Mithril 102 - How routing works](http://mithril.js.org/routing.html)
 
-_*The links provided may or may not conform to the styles we are using in SuperPhy._
+_*The links provided may or may not conform to the styles we are using in our application._
 
 ### Terminology: ###
 `@` is the CoffeeScript version of JavaScript's `this` keyword. So when CoffeeScript is compiled into JavaScript, `@` becomes `this`.
@@ -40,7 +40,7 @@ If you want to start testing things out, an empty project with the correct JSFid
 **[js2.coffee](http://js2.coffee/)**
 This is a handy tool to understand quickly what the JavaScript looks like from the code that you are compiling. It also lints syntax errors, because JSFiddle won't.
 
-### Exercise: [Hello World!]() ###
+### Exercise 1a: [Hello World!]() ###
 This exercise will show you how to make a simple implementation of a Mithril view. This simply populates the document.body DOM element via a virtual element: a div with contents "Hello World". when the user is at the root of the URL.
 
     m.route(document.body, "/"
@@ -51,7 +51,7 @@ Give it a try by adding this to your JSFiddle.
 
 _*If it doesn't work, you need to check the settings to make sure it recognizes that you are using CoffeeScript, and that it knows to source the Mithril.js framework._
 
-### Exercise: [FooBar]() ###
+### Exercise 1b: [FooBar]() ###
 Let's not have just one endpoint. Our application is a SPA (Single Page Application). This means that we can route to different pages, but the source-code is only loaded once.
 JSFIddle only let's us route to different endpoints via code, so for this exercise, lets populate one view with a hyperlink to the other, and vice-versa.
 
@@ -124,7 +124,7 @@ When you tell mithril to try to make a virtual element out of your class, it loo
 
 When you see a an`@view`, or an `@controller`, you know that it is a component class.
 
-### Exercise: [Greetings](https://jsfiddle.net/Bryce_Drew/74a0ou7b/) ###
+### Exercise 2a: [Greetings](https://jsfiddle.net/Bryce_Drew/74a0ou7b/) ###
 This exercise will show you how to nest components.
 
     class Name
@@ -158,7 +158,29 @@ This exercise will show you how to nest components.
 
 As you can see, we can have mithril virtual elements nested as content in other virtual elements.
 
-### Exercise: [Routing Object]() ###
+### Exercise 2b: [Refactor FooBar]() ###
+We are going to spruce up some of our old code. Remember those hyperlinks we made earlier? They were essentially using the same code, with static values where variables should have been. So let's move it all out to it's own component:
+
+    class Link
+      @controller: (args) ->
+        @link = args.link
+        @text = args.text
+        return this
+      @view: (ctrl, args) ->
+        m('a', {href: ctrl.link, config:m.route}
+          ctrl.text
+        )
+
+
+    m.route(document.body, "/foo"
+        "/foo": m.component(Link, link: "/bar", text: "Bar")
+        "/bar": m.component(Link, link: "/foo", text: "Foo")
+    )
+
+
+Hey! Now we don't need to worry about implementing a hyper-link in the future. If you imagine this to be a little more complicated, we can
+
+### Exercise 2c: [Routing Object]() ###
 __How do I define a route?__ Our project uses a global object `Routes`. It has a method `add`, that takes a url to direct to, and a component. In this exercise, we are going to re-create it.
 
     #Top of file
@@ -201,17 +223,18 @@ Now we can run this all together to get our desired result. Keep in mind, our re
 
  **How do I go from page to page?** JSFiddle won't let you type it into the address bar, as they have their own routing, but if you put an hyperlink as your virtual element like in FooBar example, you navigate to a non-default view from that. For using our application, if the view is valid, you can just type it into the url on your browser.
  
-## Lesson 3: Inheritance ##
+### Exercise 2d: [Inheritance]() ###
 
 
-
-    Routes = {}
-    Routes.add = (route, class_, args) ->
+    class Routes
+      @routes ?= {}
+      @add: (route, class_, args) ->
         args = args || {}
         Routes.routes ?= {}
         if route.substring(0,1) is '/'
             route = route.substring(1)
         Routes.routes["/#{route}"] = view: -> m.component(class_, args)
+
 
     class SuperComponent
         @view: (args) ->
@@ -219,10 +242,7 @@ Now we can run this all together to get our desired result. Keep in mind, our re
             m('.', "This is From the SuperComponent", args)
 
     class SubComponent extends SuperComponent
-        Routes.add('/', this)
-        @controller: () ->
-            @data = m.prop('')
-            return this
+        Routes.add('/', this, m('hr'))
         @view:(ctrl, args) ->
             return super(
                 m('.', "This is From the SubComponent", args)
@@ -230,8 +250,16 @@ Now we can run this all together to get our desired result. Keep in mind, our re
 
     m.route(document.body, "/", Routes.routes)
 
-## Lesson 4: Promise Objects. ##
-[Mithril - Auto-redrawing](http://mithril.js.org/auto-redrawing.html)
+## Lesson 3: Promise Objects. ##
+
+You should have an understanding of the following topics in order to get a base of knowledge to work with for this lesson:
+
+* [Mithril 104 - Auto-redrawing](http://mithril.js.org/auto-redrawing.html)
+* [Mithril 105 - Requests](http://mithril.js.org/mithril.request.html)
+
+_*The links provided may or may not conform to the styles we are using in our application._
+
+----------
 
 There are two ways to bind data asynchronously into the model:
 * User input
@@ -239,52 +267,90 @@ There are two ways to bind data asynchronously into the model:
 
 Both of these methods are handled by the mithril promise object: m.prop()
 
+Why do we want to do that? We just told you!  We want to be able to take user input, perform any nessesary operations (including Ajax requests), and show the User the updated views. In our previous lessons, we are making views that only have one static view. We need to instead, create an interface with the User. 
+
 In the following example, we have a fake Ajax request, and a field that you can fill out. Both of these are going to be behind an object that sets and gets the data.
 
-    Routes = {}
-    Routes.add = (route, class_, args) ->
+### Exercise: [Intro To Promises]()
+    class Example
+      @controller: (args) ->
+        @name = m.prop("")
+        return this
+      @view: (ctrl) ->
+        m('.'
+          m('input[type=text]'
+            oninput:m.withAttr('value', ctrl.name)
+            value: ctrl.name()
+            placeholder:"Name"
+          )
+          m('.', "Name = #{ctrl.name()}")
+        )
+
+    m.route(document.body, "/",
+      '/': Example
+    )
+
+
+### Exercise: [Large Example]() ###
+
+    class Routes
+      @routes ?= {}
+      @add: (route, class_, args) ->
         args = args || {}
         Routes.routes ?= {}
         if route.substring(0,1) is '/'
             route = route.substring(1)
         Routes.routes["/#{route}"] = view: -> m.component(class_, args)
 
-    fake_request = () ->
-        return m.prop({
-            headers: ['a','b','c']
-            rows: [
-                {'a':"Foo", 'b':"Bar", 'c':"Bing"}
-                {'a':"Alpha", 'b':"Beta", 'c':"Gamma"}
-                {'a':"Lorem", 'b':"Ipsum", 'c':"Dolor"}
-            ]
-        })
+    class Example
+            Routes.add('/', this)
+            class Data
+                constructor: () ->
+                    @data = m.prop({
+                        headers: ['a','b','c']
+                        rows: [
+                            {'a':"Foo", 'b':"Bar", 'c':"Bing"}
+                            {'a':"Alpha", 'b':"Beta", 'c':"Gamma"}
+                            {'a':"Lorem", 'b':"Ipsum", 'c':"Dolor"}
+                        ]
+                    })
+                get: () ->
+                    return @data
+                    
+            @controller: (args) ->
+                @data = new Data().get()
+                @name = m.prop("")
+                return this
+            @view: (ctrl) ->
+                @table = (data) ->
+                    return m('table', {border:"1"},
+                        m('tr', m('th', header) for header in ctrl.data().headers)
+                        m('tr', m('td', row[header]) for header in ctrl.data().headers
+                        ) for row in ctrl.data().rows
+                    )
+                @namebox = (name) ->
+                    return [
+                        m('input[type=text]'
+                            oninput:m.withAttr('value', name)
+                            value: name()
+                            placeholder:"Name"
+                        )
+                        m('.', "Name = #{name()}")
+                    ]
 
-    class Promises
-        Routes.add('/', this)
-        @controller: (args) ->
-            @data = fake_request()
-            @name = m.prop("")
-            return this
-        @view: (ctrl) ->
-            return m('.'
-                m('table', {border:"1"},
-                    m('tr', m('th', header) for header in ctrl.data().headers)
-                    m('tr', m('td', row[header]) for header in ctrl.data().headers
-                    ) for row in ctrl.data().rows
+                m('.'
+                    @table(ctrl.data)
+                    @namebox(ctrl.name)
                 )
-                m('input[type=text]'
-                    oninput:m.withAttr('value', ctrl.name)
-                    value:ctrl.name()
-                    placeholder:"Name"
-                )
-                m('.', "Name = #{ctrl.name()}")
-            )
 
-    m.route(document.body, "/", Routes.routes)
+
+        m.route(document.body, "/", Routes.routes)
 
 ## Lesson 5: Requests ##
 
+One of the many reasons we are using mithril, is we are 
 
 How do I get data from a database? (model
 How do I change/update some data?
+
 

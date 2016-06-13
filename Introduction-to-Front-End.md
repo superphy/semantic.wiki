@@ -45,9 +45,9 @@ myFunc = (myList) ->
 
 ##### How do I learn CoffeeScript?
 
- If you don't know JavaScript, you could start by working through [this JavaScript course](https://www.codecademy.com/learn/javascript) on Codecademy, then going to various websites listed in the [resources page](https://github.com/superphy/semantic/wiki/Resources) and working through some examples of CS on your own. Don't be afraid to jump in and start working on a feature in your copy of the SuperPhy code, change things and see what happens.
+ If you don't know JavaScript, you could start by working through [this](https://www.codecademy.com/learn/javascript) JavaScript course on Codecademy, then going to various websites listed in the [resources page](https://github.com/superphy/semantic/wiki/Resources) and working through some examples of CS on your own. Don't be afraid to jump in and start working on a feature in your copy of the SuperPhy code, change things and see what happens.
  
- There is a tutorial [here](https://github.com/superphy/semantic/wiki/Tutorials) on the wiki that could help you with understanding concepts in CS and Mithril (discussed below).
+ There is a [CoffeeScript tutorial](https://github.com/superphy/semantic/wiki/Tutorials) on the wiki that could help you with understanding concepts in CS and Mithril (discussed below).
 
 
 

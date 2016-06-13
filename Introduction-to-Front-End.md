@@ -4,27 +4,108 @@ This is an introduction to the front-end of the SuperPhy application. It will co
 - Mithril.js
 
 
-
 # COFFEESCRIPT
 
 ##### What is CoffeeScript (CS)? How is it different from JavaScript (JS)?
 
  CoffeeScript is basically a shorthand of JavaSciript. In fact, it compiles directly into JavaScript. It's an open-source project that provides a simpler and more readable syntax for JavaScript. Code written in `.coffee` files are not interpreted at run time, like JavaScript, instead they are compiled into `.js` files.
 
- Before learning CoffeeScript, I first brushed up on my JavaScript knowledge. This is crucial because you need to have a good grasp of JS in order for CS to make sense and to help you with debugging. CS is very concise and it's easy to miss what's happening in your code if you don't have a good background knowledge of the underlying language. CS has comparatively less code (no curly braces, different ways of declaring function, e.t.c.) than JS, and it's syntax is closer to natural language than JS. Here's an example:
+ Before learning CoffeeScript, I first brushed up on my JavaScript knowledge. This is crucial because you need to have a good grasp of JS in order for CS to make sense and to help you with debugging. CS is very concise and it's easy to miss what's happening in your code if you don't have a good background knowledge of the underlying language. CS has comparatively less code (no curly braces, different ways of declaring function, e.t.c.) than JS, and it's syntax is closer to natural language than JS. Below is a comparison of the two languages.
 
+ Here is JavaScript:
 
+```javascript
+ var myFunc;
 
+ myFunc = function (myList) {
+    for(var x in myList) {
+      console.log(x);
+    }
+ };
 
+/*
+ The syntax for JS is typical to most programming languages
+*/
+```
+
+And here is CoffeeScript:
+
+```coffeescript
+
+myFunc = (myList) ->
+    for x of myList
+        console.log x
+  return
+
+###
+ Notice the syntax is simpler
+###
+```
 
 
 ##### How do I learn CoffeeScript?
 
- You could start by working through [this course](https://www.codecademy.com/learn/javascript) on Codecademy, then going to various websites listed in the [resources page](https://github.com/superphy/semantic/wiki/Resources) and working through some examples on your own. Don't be afraid to jump in and start working on a feature in your copy of the SuperPhy code, change things and see what happens.
+ If you don't know JavaScript, you could start by working through [this JavaScript course](https://www.codecademy.com/learn/javascript) on Codecademy, then going to various websites listed in the [resources page](https://github.com/superphy/semantic/wiki/Resources) and working through some examples of CS on your own. Don't be afraid to jump in and start working on a feature in your copy of the SuperPhy code, change things and see what happens.
+ 
+ There is a tutorial [here](https://github.com/superphy/semantic/wiki/Tutorials) on the wiki that could help you with understanding concepts in CS and Mithril (discussed below).
+
+- How do I make an object?
+ 
+ 
+ 
+- How do I make a subclass?
+ 
 
 
  
+
+- What front-end features are currently being developed?
  
+
+
+
+
+
+
+
+
+
+
+
+# MITHRIL
+
+- What is Mithril and why do we use it?
+ 
+ 
+
+- How do I learn Mithril?
+ 
+ 
+
+- How do I make a basic page?
+ 
+ 
+
+- How do I get data from database (model)?
+ 
+ 
+
+- How do I change/update some data?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -92,18 +173,18 @@ _**WARNING**: Do not put request methods in a view, as views are redrawn for mos
 ```
 mithril
 ├── bower_components
-│   └── mithril-components
+│   └── mithril-components
 ├── coffee
-│   ├── Components
-│   ├── Models
-│   └── Pages
-│       └── Auth
+│   ├── Components
+│   ├── Models
+│   └── Pages
+│       └── Auth
 ├── coffee_old
 ├── css
-│   └── font-awesome-4.5.0
+│   └── font-awesome-4.5.0
 ├── images
 ├── js
-│   └── d3
+│   └── d3
 └── less
 ```
 
@@ -128,5 +209,3 @@ Compiled CSS from the less files, in addition to CSS libraries (i.e. Font Awesom
 
 ###### "less" files
 All Less styling files.
-
-                                                                                       

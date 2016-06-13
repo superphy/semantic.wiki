@@ -6,7 +6,7 @@ This is an introduction to the front-end of the SuperPhy application. It will co
 
 # COFFEESCRIPT
 
-##### What is CoffeeScript (CS)? How is it different from JavaScript (JS)?
+#### What is CoffeeScript (CS)? How is it different from JavaScript (JS)?
 
  CoffeeScript is basically a shorthand of JavaSciript. In fact, it compiles directly into JavaScript. It's an open-source project that provides a simpler and more readable syntax for JavaScript. Code written in `.coffee` files are not interpreted at run time, like JavaScript, instead they are compiled into `.js` files.
 
@@ -43,11 +43,32 @@ myFunc = (myList) ->
 ```
 
 
-##### How do I learn CoffeeScript?
+#### How do I learn CoffeeScript?
 
- If you don't know JavaScript, you could start by working through [this](https://www.codecademy.com/learn/javascript) JavaScript course on Codecademy, then going to various websites listed in the [resources page](https://github.com/superphy/semantic/wiki/Resources) and working through some examples of CS on your own. Don't be afraid to jump in and start working on a feature in your copy of the SuperPhy code, change things and see what happens.
+ You should start by working through [this](https://www.codecademy.com/learn/javascript) JavaScript course on Codecademy, if you don't know JS already. Then go to the various websites listed in the [resources](https://github.com/superphy/semantic/wiki/Resources) page and work through some examples of CS on your own. Don't be afraid to jump in and start working on a feature in your copy of the SuperPhy code, change things and see what happens.
  
- There is a [CoffeeScript tutorial](https://github.com/superphy/semantic/wiki/Tutorials) on the wiki that could help you with understanding concepts in CS and Mithril (discussed below).
+ There is also a [CoffeeScript tutorial](https://github.com/superphy/semantic/wiki/Tutorials) once you are familiar with JS. It should help you with understanding some concepts in CS and Mithril (discussed below).
+
+
+#### Key points about CoffeeScript 
+
+ Creating objects in CS is very similar to JS in syntax and logic. When creating classes, you use the `class`  keyword, and write a function that is invoked upon instantiation (a contructor). When creating an instance of the class, you use the `new` keyword. When a new instance of a class is created, the constructor of the parent class is invoked (unless you overwrite it). 
+
+ It's also important to know that there the function in the class named `constructor` is similar to the `__init__` function in Python. Again, similar to python and JS, the keyword `this` is used in a similar way. Inside a class definition, `this` refers to the class object. In other words you can set class properties by setting them directly on `this`.
+ 
+
+
+ 
+
+#### What front-end features are currently being developed?
+ 
+
+- The Group Browse pape.
+    - Table view.
+    - Map view.
+    - Tree view.
+- The VF & AMR feature.
+- Styling on various pages.
 
 
 
@@ -60,14 +81,7 @@ myFunc = (myList) ->
 
 
 
-
-
-
-
-***
-
-
-Below you will find a description and reasoning behind the separation of `Model`, `Component`, and `Pages`.
+Below you will find more information about the development of the front-end, the file structures on GitHub, and a description and reasoning behind the separation of `Model`, `Component`, and `Pages`.
 
 
 # MODELS

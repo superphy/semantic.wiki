@@ -49,55 +49,6 @@ myFunc = (myList) ->
  
  There is a tutorial [here](https://github.com/superphy/semantic/wiki/Tutorials) on the wiki that could help you with understanding concepts in CS and Mithril (discussed below).
 
-- How do I make an object?
- 
- 
- 
-- How do I make a subclass?
- 
-
-
- 
-
-- What front-end features are currently being developed?
- 
-
-
-
-
-
-
-
-
-
-
-
-# MITHRIL
-
-- What is Mithril and why do we use it?
- 
- 
-
-- How do I learn Mithril?
- 
- 
-
-- How do I make a basic page?
- 
- 
-
-- How do I get data from database (model)?
- 
- 
-
-- How do I change/update some data?
-
-
-
-
-
-
-
 
 
 

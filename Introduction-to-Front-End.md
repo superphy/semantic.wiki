@@ -72,7 +72,40 @@ myFunc = (myList) ->
 
 
 
+# MITHRIL
 
+
+#### What is Mithril and why do we use it?
+ 
+ Mithril is a front-end MVC JavaScript Framework for building applications. A framework is used to organize code in an easily understandable and maintanable way. It is a comparatively fast and simple JS framework. It's syntax is similar to HTML and CSS (but in JavaScript), which makes it familiar and easy to understand if you know HTML or CSS.
+
+
+Look at some Mithril code:
+
+```javascript
+m(".panel.panel-default", [
+        m(".panel-heading", [
+            m("h3.panel-title", "Panel title")
+        ]),
+        m(".panel-body", [
+            "Panel content"
+        ])
+])
+```
+
+And the equivalent HTML...
+
+```html
+ <div class="panel panel-default">
+        <div class="panel-heading">
+            <h3 class="panel-title">Panel title</h3>
+        </div>
+        <div class="panel-body">
+            Panel content
+        </div>
+ </div>
+    
+```
 
 
 

@@ -23,7 +23,7 @@ Links for further reading.
 ## [Tutorials](https://github.com/superphy/semantic/wiki/Tutorials)
 A CoffeeScript and Mithril tutorial.
 
-## [SuperPhy Set-up](https://github.com/superphy/semantic/wiki/SuperPhy-Step-by-Step-Setup)
+## [SuperPhy Set-Up](https://github.com/superphy/semantic/wiki/SuperPhy-Step-by-Step-Setup)
 A step-by-step description of how to set up the project on a fresh computer.
 
 ## [SLURM Install Guide](https://github.com/superphy/semantic/wiki/SLURM-install-guide)

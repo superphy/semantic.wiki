@@ -5,6 +5,7 @@
 + [Back-End](https://github.com/superphy/semantic/wiki/Introduction-to-Back-End)
 + [Resources](https://github.com/superphy/semantic/wiki/Resources)
 + [Tutorial](https://github.com/superphy/semantic/wiki/Tutorials)
++ [SuperPhy Set-up](https://github.com/superphy/semantic/wiki/SuperPhy-Step-by-Step-Setup)
 + [SLURM Install Guide](https://github.com/superphy/semantic/wiki/SLURM-install-guide)
 
 #### Project Navigation

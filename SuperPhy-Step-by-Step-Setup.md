@@ -2,6 +2,11 @@
 
 These steps are contained in the program [run.py](https://github.com/superphy/semantic/blob/mod_wsgi/run.py).
 
+##### The "mod_wsgi" branch
+
+The main purpose of the mod_wsgi branch was to revise the code and file structure in the project. The mod_wsgi package implements a simple to use Apache module which can host any Python web application which supports the Python WSGI specification. 
+
+
 ##### Assume you have a new system.
 
 Make sure you have Java dowloaded or updated. The following command will take a few minutes to complete.

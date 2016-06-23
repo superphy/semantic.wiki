@@ -1,6 +1,6 @@
 #### Wiki Navigation 
 + [Project Overview](https://github.com/superphy/semantic/wiki/Project-Overview) 
-+ [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
++ [Database Information](https://github.com/superphy/semantic/wiki/Database-Information)
 + [Front-End](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End)
 + [Back-End](https://github.com/superphy/semantic/wiki/Introduction-to-Back-End)
 + [Resources](https://github.com/superphy/semantic/wiki/Resources)

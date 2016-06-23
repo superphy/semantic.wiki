@@ -7,9 +7,9 @@
 
 Start here. This page contains information about the project and many tips for co-op students.
 
-## [Blazegraph](https://github.com/superphy/semantic/wiki/Blazegraph)
+## [Database Information](https://github.com/superphy/semantic/wiki/Database-Information)
 
-Database, data structuring, data storage, and data querying information.
+Blazegraph, ontology, data storage, and data querying information.
 
 ## [Front-End](https://github.com/superphy/semantic/wiki/Introduction-to-Front-End)
 An introduction to CoffeeScript and Mitril.js - front-end development of SuperPhy.

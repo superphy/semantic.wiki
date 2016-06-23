@@ -4,7 +4,7 @@ If you have any database experience, it is very likely that you have worked on r
 
 Graph databases are any storage system that provides index-free adjacency. This means that every element in the database contains a direct link to its adjacent element. This also means that no index lookups are required and every node knows what node or nodes it is connected with, this connection is called an edge. Due to this design, graph databases make use of [graph theory](http://world.mathigon.org/Graph_Theory) to very rapidly find the connections between nodes.
 
-The query language we use to retrieve data is SPARQL, which stands for SPARQL Protocol and RDF Query Language). It is an RDF query language, meaning a semantic query language for databases, able to retrieve and manipulate data stored in Resource Description Framework (RDF) format. <sup>[4]</sup>
+The query language we use to retrieve data is **SPARQL**, which stands for "SPARQL Protocol and RDF Query Language". It is an RDF query language able to retrieve and manipulate data stored in Resource Description Framework (RDF) format. SPARQL is used to formulate semantic queries in a syntax similar to SQL which are able to answer open-ended questions through pattern matching and digital reasoning.
 
 
 #### What is a Triplestore database
@@ -14,14 +14,13 @@ A **triplestore** is a type of graph database that is purpose-built for the stor
 
 A **triple** is a data entity composed of `subject-predicate-object`, like "Bob is 35". Triples can usually be imported/exported using Resource Description Framework (RDF) format. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". 
 
-Therefore, RDF swaps object for subject that would be used in the classical notation of an entity–attribute–value model within object-oriented design; Entity (sky), attribute (color) and value (blue). <sup>[6]</sup> Triplestores also allow for greater freedom, efficient handing of powerful queries and serving unforeseen information needs. Semantic queries allow for the retrieval of both explicitly and implicitly derived information based on syntactic, semantic and structural information contained in a database. This is what SPARQL does when used with the SuperPhy triplestore database: it formulates semantic queries in a syntax similar to SQL. These queries are able to answer open-ended questions through pattern matching and digital reasoning. <sup>[7]</sup>
 
 
 
 
 ### Superphy Ontologies
 
-Ontologies are used to describe concepts and terms used in the Blazegraph database.
+Ontologies are used to describe concepts and terms used in the Blazegraph database. 
 
 
 

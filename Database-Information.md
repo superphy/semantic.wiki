@@ -1,5 +1,7 @@
 <img src="https://github.com/superphy/version-1/blob/master/App/Pictures/blazegraph.png" width="150", align="left">
 
+### Introduction to Blazegraph
+
 Blazegraph is high performance [graph database](https://github.com/superphy/semantic/wiki/Blazegraph#graph-databases) platform that provides supports RDF/SPARQL APIs and the Apache TinkerPop™ stack with scalable solutions including embedded, HA, scale-out, and GPU-acceleration. It is a standards-based, high-performance, scalable graph database written entirely in Java. 
 
 According to the website, the database is an open source platform that supports multi-tenancy and can be deployed as an embedded database, or as a standalone server. It has been under development since 2006 and it offers support subscriptions for both commercial and open-source users. <sup>[1]</sup>
@@ -7,7 +9,7 @@ According to the website, the database is an open source platform that supports 
 
 
 
-### How do we store data in Blazegraph?
+#### How do we store data in Blazegraph?
 
 For the SuperPhy project, our deployment mode is a standalone database, and our operating mode is [triples](https://github.com/superphy/semantic/wiki/Blazegraph#triplestore). We use Blazegraph to store all the information on *Escherichia coli* genomes and any associated analysis done on this genome. The design of our graph database is explained further below.
 
@@ -15,7 +17,7 @@ We have used a script to downloads data from various sources (e.g. NCBI Genbank)
 
 
 
-### How do we add new data?
+#### How do we add new data?
 
 The process for uploading data to the database is handled by [scripts](https://github.com/superphy/semantic/blob/master/superphy/src/upload/python/sequence_upload.py) developed by the team. When the database is running, requests are submitted to it, to either retrieve or add data.
 
@@ -45,7 +47,7 @@ INSERT DATA
 
 
 
-### How do we query data from Blazegraph?
+#### How do we query data from Blazegraph?
 
 When using the SuperPhy application and you click in a link that calls a [view](https://github.com/superphy/semantic/wiki/Project-Overview#some-technical-information---model-view-controller-mvc-framework) function on the page, data that is stored in your local copy of the database is fetched and displayed to the screen. You can also load up our Blazegraph workbench and write queries in the "Query" tab.
 
@@ -98,24 +100,25 @@ Graph databases are any storage system that provides index-free adjacency. This 
 The query language we use to retrieve data is SPARQL, which stands for SPARQL Protocol and RDF Query Language). It is an RDF query language, meaning a semantic query language for databases, able to retrieve and manipulate data stored in Resource Description Framework (RDF) format. <sup>[4]</sup>
 
 
-#### Triplestore
+#### What is a Triplestore database
 
 A triplestore is a type of graph database that is purpose-built for the storage and retrieval of triples through semantic queries. <sup>[3]</sup>
 
-A triple is a data entity composed of `subject-predicate-object`, like "Bob is 35". <sup>[5]</sup> A triplestore is optimized for the storage and retrieval of triples. In addition to queries, triples can usually be imported/exported using Resource Description Framework (RDF) and other formats. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". Therefore, RDF swaps object for subject that would be used in the classical notation of an entity–attribute–value model within object-oriented design; Entity (sky), attribute (color) and value (blue). <sup>[6]</sup> Triplestores also allow for greater freedom, efficient handing of powerful queries and serving unforeseen information needs. 
+
+A **triple** is a data entity composed of `subject-predicate-object`, like "Bob is 35". <sup>[5]</sup> A triplestore is optimized for the storage and retrieval of triples. In addition to queries, triples can usually be imported/exported using Resource Description Framework (RDF) and other formats. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". Therefore, RDF swaps object for subject that would be used in the classical notation of an entity–attribute–value model within object-oriented design; Entity (sky), attribute (color) and value (blue). <sup>[6]</sup> Triplestores also allow for greater freedom, efficient handing of powerful queries and serving unforeseen information needs. 
 
 Semantic queries allow for the retrieval of both explicitly and implicitly derived information based on syntactic, semantic and structural information contained in a database. This is what SPARQL does when used with the SuperPhy triplestore database: it formulates semantic queries in a syntax similar to SQL. These queries are able to answer open-ended questions through pattern matching and digital reasoning. <sup>[7]</sup>
 
 
+### Superphy Ontologies
+
+Ontologies are used to describe concepts and terms used in the Blazegraph database.
 
 
 
 
 
-
-##### References
-
-If you would like more information, follow the following links.
+##### If you would like more information, follow the following links.
 
 <sup>[1]</sup> [Blazegraph website](https://wiki.blazegraph.com/wiki/index.php/About_Blazegraph)
 

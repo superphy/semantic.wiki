@@ -11,8 +11,12 @@ The query language we use to retrieve data is **SPARQL**, which stands for "SPAR
 
 A **triplestore** is a type of graph database that is purpose-built for the storage and retrieval of triples through semantic queries. A triplestore is optimized for the storage and retrieval of triples.
 
+#### What is a Triple
 
-A **triple** is a data entity composed of `subject-predicate-object`, like "Bob is 35". Triples can usually be imported/exported using Resource Description Framework (RDF) format. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". 
+
+A **triple** is a data entity composed of three part: `subject-predicate-object`, like "Bob's age is 35". The subject is the tells us about the resource we are about to describe. The predicate is the property of that resource, and the object is the value of the property.
+
+Triples can usually be imported/exported using RDF (Resource Description Framework) data model. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". 
 
 
 
@@ -20,7 +24,16 @@ A **triple** is a data entity composed of `subject-predicate-object`, like "Bob 
 
 ### Superphy Ontologies
 
-Ontologies are used to describe concepts and terms used in the Blazegraph database. 
+Ontologies are used to describe concepts and terms used in the Blazegraph database...
+
+##### Overview: What and Why
+
+....
+
+
+
+
+
 
 
 

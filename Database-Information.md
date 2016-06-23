@@ -4,7 +4,7 @@ If you have any database experience, it is very likely that you have worked on r
 
 Graph databases are any storage system that provides index-free adjacency. This means that every element in the database contains a direct link to its adjacent element. This also means that no index lookups are required and every node knows what node or nodes it is connected with, this connection is called an edge. Due to this design, graph databases make use of [graph theory](http://world.mathigon.org/Graph_Theory) to very rapidly find the connections between nodes.
 
-The query language we use to retrieve data is **SPARQL**, which stands for "SPARQL Protocol and RDF Query Language". It is an RDF query language able to retrieve and manipulate data stored in Resource Description Framework (RDF) format. SPARQL is used to formulate semantic queries in a syntax similar to SQL which are able to answer open-ended questions through pattern matching and digital reasoning.
+The query language we use to retrieve data is **SPARQL**, which stands for "SPARQL Protocol and RDF Query Language". It is an RDF query language able to retrieve and manipulate data stored in RDF (Resource Description Framework) format. SPARQL is used to formulate semantic queries in a syntax similar to SQL which are able to answer open-ended questions through pattern matching and digital reasoning.
 
 
 #### What is a Triplestore database
@@ -13,20 +13,22 @@ A **triplestore** is a type of graph database that is purpose-built for the stor
 
 #### What is a Triple
 
-
 A **triple** is a data entity composed of three part: `subject-predicate-object`, like "Bob's age is 35". The subject is the tells us about the resource we are about to describe. The predicate is the property of that resource, and the object is the value of the property.
 
-Triples can usually be imported/exported using RDF (Resource Description Framework) data model. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". 
+Triples can usually be imported/exported using RDF data model. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". 
+
+**`.ttl` files (Turtle)**
+
+RDF is a data model, and it can be represented using different formats. One of these formats is the Turtle format. It is easy to read and it is used in the SuperPhy project. These files contain triples in the RDF model. These files usually contain `@prefix` tag at the top. These define the URI's (Uniform resource identifier) in a short-hand, and these are used to identify the resource being described. The `subject` and the `predicate` are prefixed with the URI short-hand, the `object` does not have to be.
+
+This RDF model for displaying data is used to represent data in a way that the computer can easily read and process.
 
 
-
-
-
-### Superphy Ontologies
+#### Overview: Superphy Ontologies
 
 Ontologies are used to describe concepts and terms used in the Blazegraph database...
 
-##### Overview: What and Why
+
 
 ....
 

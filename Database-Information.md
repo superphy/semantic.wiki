@@ -1,4 +1,4 @@
-### Graph Databases
+## Graph Databases
 
 If you have any database experience, it is very likely that you have worked on relational databases which tend to be more common than graph databases. However, due to the limitations of relational databases (such as the difficulty that arises from trying to query complex information from columns), graph databases are becoming increasingly popular. Graph databases use graph structures such as nodes, edges, and other graph properties to represent and store data. They naturally scale to large data sets because they do not require huge joins operations. Because of their flexibility, they are well suited for data sets that are evolving data schemas. They are often very fast at computing graph-like operations such as the shortest path between two nodes (or genomes).
 
@@ -17,16 +17,19 @@ A **triple** is a data entity composed of three part: `subject-predicate-object`
 
 Triples can usually be imported/exported using RDF data model. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". 
 
-**`.ttl` files (Turtle)**
+**`.ttl` (Turtle) files**
 
 RDF is a data model, and it can be represented using different formats. One of these formats is the Turtle format. It is easy to read and it is used in the SuperPhy project. These files contain triples in the RDF model. These files usually contain `@prefix` tag at the top. These define the URI's (Uniform resource identifier) in a short-hand, and these are used to identify the resource being described. The `subject` and the `predicate` are prefixed with the URI short-hand, the `object` does not have to be.
 
-This RDF model for displaying data is used to represent data in a way that the computer can easily read and process.
+This RDF model for displaying data is used to represent data in a way that the computer can easily read and process. 
+SPARQL endpoints are web services that accept SPARQL queries on the web, process them, and send results back, e.g dbpedia.org, Blazegraph.
 
 
 #### Overview: Superphy Ontologies
 
-Ontologies are used to describe concepts and terms used in the Blazegraph database...
+Ontologies are used to describe concepts and terms used in the Blazegraph database. The ontologies can be viewed and examined in detail using Protégé.
+
+
 
 
 
@@ -57,12 +60,11 @@ Ontologies are used to describe concepts and terms used in the Blazegraph databa
 
 <img src="https://github.com/superphy/version-1/blob/master/App/Pictures/blazegraph.png" width="150", align="left">
 
-### Introduction to Blazegraph
+## Introduction to Blazegraph
 
 Blazegraph is high performance [graph database](https://github.com/superphy/semantic/wiki/Blazegraph#graph-databases) platform that provides supports RDF/SPARQL APIs and the Apache TinkerPop™ stack with scalable solutions including embedded, HA, scale-out, and GPU-acceleration. It is a standards-based, high-performance, scalable graph database written entirely in Java. 
 
 According to the website, the database is an open source platform that supports multi-tenancy and can be deployed as an embedded database, or as a standalone server. It has been under development since 2006 and it offers support subscriptions for both commercial and open-source users. <sup>[1]</sup>
-
 
 
 
@@ -164,3 +166,5 @@ Query Result:
 <sup>[7]</sup> [Semantic queries](https://en.wikipedia.org/wiki/Semantic_query)
 
 <sup>[8]</sup> [Ontologies in information sciences](https://en.wikipedia.org/wiki/Ontology_%28information_science%29)
+
+<sup>[9]</sup> [Very good video series on Ontologies](https://www.youtube.com/playlist?list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt)

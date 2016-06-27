@@ -15,7 +15,8 @@ A **triplestore** is a type of graph database that is purpose-built for the stor
 
 A **triple** is a data entity composed of three part: `subject-predicate-object`, like "Bob's age is 35". The subject is the tells us about the resource we are about to describe. The predicate is the property of that resource, and the object is the value of the property. In a graph view, the subject and the object are nodes, and the predicate is an edge. 
 
-Triples can usually be imported/exported using RDF data model. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". 
+Triples can usually be imported/exported using RDF data model. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". RDF schemas (OWL onatologies) can be thought of as collections of triples, and so we can run SPARQL queries against them.
+
 
 
 
@@ -23,8 +24,7 @@ Triples can usually be imported/exported using RDF data model. For example, one 
 
 RDF is a data model, and it can be represented using different formats. One of these formats is the Turtle format. It is easy to read and it is used in the SuperPhy project. These files contain triples in the RDF model. These files usually contain `@prefix` tag at the top. These define the URI's (Uniform resource identifier) in a short-hand, and these are used to identify the resource being described. The `subject` and the `predicate` are prefixed with the URI short-hand, the `object` does not have to be.
 
-This RDF model for displaying data is used to represent data in a way that the computer can easily read and process. RDF schemas (OWL onatologies) can be thought of as collections of triples, and so we can run SPARQL queries against them.
-
+This RDF model for displaying data is used to represent data in a way that the computer can easily read and process. 
 
 
 #### SPARQL

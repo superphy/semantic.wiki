@@ -19,21 +19,49 @@ Triples can usually be imported/exported using RDF data model. For example, one 
 
 
 
+####`.ttl` (Turtle) files
+
+RDF is a data model, and it can be represented using different formats. One of these formats is the Turtle format. It is easy to read and it is used in the SuperPhy project. These files contain triples in the RDF model. These files usually contain `@prefix` tag at the top. These define the URI's (Uniform resource identifier) in a short-hand, and these are used to identify the resource being described. The `subject` and the `predicate` are prefixed with the URI short-hand, the `object` does not have to be.
+
+This RDF model for displaying data is used to represent data in a way that the computer can easily read and process.
+
+
 
 #### SPARQL
 
 The query language we use to retrieve data is **SPARQL**, which stands for "SPARQL Protocol and RDF Query Language". It is an RDF query language able to retrieve and manipulate data stored in RDF (Resource Description Framework) format. SPARQL is used to formulate semantic queries in a syntax similar to SQL which are able to answer open-ended questions through pattern matching and digital reasoning.
 
-
-
-
-####`.ttl` (Turtle) files
-
-RDF is a data model, and it can be represented using different formats. One of these formats is the Turtle format. It is easy to read and it is used in the SuperPhy project. These files contain triples in the RDF model. These files usually contain `@prefix` tag at the top. These define the URI's (Uniform resource identifier) in a short-hand, and these are used to identify the resource being described. The `subject` and the `predicate` are prefixed with the URI short-hand, the `object` does not have to be.
-
-This RDF model for displaying data is used to represent data in a way that the computer can easily read and process. 
-
 SPARQL endpoints are web services that accept SPARQL queries on the web, process them, and send results back, e.g dbpedia.org, Blazegraph.
+
+** Important points to help understand SPARQL**
+
+Consider data stored in the turtle format below:
+
+```SPARQL
+@prefix pr: <http://github.com/superphy/addressbook#>
+@prefix d: <http://github.com/superphy/data#>
+
+d:i2001 pr:firstname "Pierre"
+d:i2001 pr:lastname "Nom"
+
+d:i1555 pr:firstname "Rosa"
+d:i1555 pr:telephone "111-111-111"
+
+```
+
+The subject for the first line of data is `d:2001`, the predicate is `firstname`, and the object is `Pierre`. In order to obtain the firstname of the person/people with last name "Nom", the query below will be used to return the URI of first record which look like this `<http://github.com/superphy/data#i2001>`. (Note that variable ames start with `?`).
+
+```SPARQL
+PREFIX pr: <http://github.com/superphy/addressbook#>
+
+SELECT ?person
+WHERE
+{ ?person pr:lastname "Nom"}
+```
+
+ 
+
+
 
 
 #### Overview: Superphy Ontologies
@@ -75,7 +103,7 @@ Ontologies are used to describe concepts and terms used in the Blazegraph databa
 
 Blazegraph is high performance [graph database](https://github.com/superphy/semantic/wiki/Blazegraph#graph-databases) platform that provides supports RDF/SPARQL APIs and the Apache TinkerPop™ stack with scalable solutions including embedded, HA, scale-out, and GPU-acceleration. It is a standards-based, high-performance, scalable graph database written entirely in Java. 
 
-According to the website, the database is an open source platform that supports multi-tenancy and can be deployed as an embedded database, or as a standalone server. It has been under development since 2006 and it offers support subscriptions for both commercial and open-source users. <sup>[1]</sup>
+According to the website, the database is an open source platform that supports multi-tenancy and can be deployed as an embedded database, or as a standalone server. It has been under development since 2006 and it offers support subscriptions for both commercial and open-source users. 
 
 
 
@@ -133,7 +161,7 @@ Data:
 <http://example.org/book/book1> <http://purl.org/dc/elements/1.1/title> "SPARQL Tutorial" .
 ```
 
-Query:
+Query: **(Remember that variable names begin with a "?")**
 ```SPARQL
 SELECT ?title
 WHERE
@@ -162,20 +190,10 @@ Query Result:
 
 ##### If you would like more information, follow the following links.
 
-<sup>[1]</sup> [Blazegraph website](https://wiki.blazegraph.com/wiki/index.php/About_Blazegraph)
+<sup>[1]</sup> [Blazegraph website](https://wiki.blazegraph.com/wiki/index.php/About_Blazegraph), [Graph Databases] (http://www.seguetech.com/blog/2013/02/04/what-are-the-differences-between-relational-and-graph-databases), [Ontotext](https://ontotext.com/documents/white_papers/The-Truth-About-Triplestores.pdf)
 
-<sup>[2]</sup> [Graph Databases] (http://www.seguetech.com/blog/2013/02/04/what-are-the-differences-between-relational-and-graph-databases)
+<sup>[2]</sup> [SPARQL](https://en.wikipedia.org/wiki/SPARQL); [SPARQL Insert](https://www.w3.org/Submission/SPARQL-Update/); [SPARQL Queries](https://www.w3.org/2001/sw/DataAccess/rq23/)
 
-<sup>[3]</sup> [Ontotext](https://ontotext.com/documents/white_papers/The-Truth-About-Triplestores.pdf)
+<sup>[3]</sup> [Triplestore](https://en.wikipedia.org/wiki/Triplestore), [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework#Overview), [Semantic queries](https://en.wikipedia.org/wiki/Semantic_query), [Ontologies in information sciences](https://en.wikipedia.org/wiki/Ontology_%28information_science%29)
 
-<sup>[4]</sup> [SPARQL](https://en.wikipedia.org/wiki/SPARQL); [SPARQL Insert](https://www.w3.org/Submission/SPARQL-Update/); [SPARQL Queries](https://www.w3.org/2001/sw/DataAccess/rq23/)
-
-<sup>[5]</sup> [Triplestore](https://en.wikipedia.org/wiki/Triplestore)
-
-<sup>[6]</sup> [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework#Overview)
-
-<sup>[7]</sup> [Semantic queries](https://en.wikipedia.org/wiki/Semantic_query)
-
-<sup>[8]</sup> [Ontologies in information sciences](https://en.wikipedia.org/wiki/Ontology_%28information_science%29)
-
-<sup>[9]</sup> [Very good video series on Ontologies](https://www.youtube.com/playlist?list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt)
+<sup>[4]</sup> [Very good video series on Ontologies](https://www.youtube.com/playlist?list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt)

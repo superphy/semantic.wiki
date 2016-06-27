@@ -154,31 +154,6 @@ Similar to SQL, the general form of a query looks something like this:
  SELECT * WHERE { pattern } 
 ```
 
-Continuing with the example about adding data, here's another book example below which shows a SPARQL query to find the title of a book from the information in the given RDF graph. The query consists of two parts, the `SELECT` clause and the `WHERE` clause. The `SELECT` clause identifies the variables to appear in the query results, and the `WHERE` clause has one triple pattern.
-
-Data:
-```SPARQL
-<http://example.org/book/book1> <http://purl.org/dc/elements/1.1/title> "SPARQL Tutorial" .
-```
-
-Query: **(Remember that variable names begin with a "?")**
-```SPARQL
-SELECT ?title
-WHERE
-{
-  <http://example.org/book/book1> <http://purl.org/dc/elements/1.1/title> ?title .
-}
-```
-
-Query Result:
-
-| Title |
-|-------------------|
-| "SPARQL Tutorial" |
-
-
-
-
 
 
 

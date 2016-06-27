@@ -19,19 +19,17 @@ Triples can usually be imported/exported using RDF data model. For example, one 
 
 
 
-####`.ttl` (Turtle) files
+#### Turtle `.ttl` files
 
 RDF is a data model, and it can be represented using different formats. One of these formats is the Turtle format. It is easy to read and it is used in the SuperPhy project. These files contain triples in the RDF model. These files usually contain `@prefix` tag at the top. These define the URI's (Uniform resource identifier) in a short-hand, and these are used to identify the resource being described. The `subject` and the `predicate` are prefixed with the URI short-hand, the `object` does not have to be.
 
-This RDF model for displaying data is used to represent data in a way that the computer can easily read and process.
+This RDF model for displaying data is used to represent data in a way that the computer can easily read and process. RDF schemas (OWL onatologies) can be thought of as collections of triples, and so we can run SPARQL queries against them.
 
 
 
 #### SPARQL
 
-The query language we use to retrieve data is **SPARQL**, which stands for "SPARQL Protocol and RDF Query Language". It is an RDF query language able to retrieve and manipulate data stored in RDF (Resource Description Framework) format. SPARQL is used to formulate semantic queries in a syntax similar to SQL which are able to answer open-ended questions through pattern matching and digital reasoning.
-
-SPARQL endpoints are web services that accept SPARQL queries on the web, process them, and send results back, e.g dbpedia.org, Blazegraph.
+The query language we use to retrieve data is **SPARQL**, which stands for "SPARQL Protocol and RDF Query Language". It is an RDF query language able to retrieve and manipulate data stored in RDF (Resource Description Framework) format. SPARQL is used to formulate semantic queries in a syntax similar to SQL which are able to answer open-ended questions through pattern matching and digital reasoning. SPARQL endpoints are web services that accept SPARQL queries on the web, process them, and send results back, e.g dbpedia.org, Blazegraph.
 
 ** Important points to help understand SPARQL**
 

@@ -47,7 +47,7 @@ d:i1555 pr:firstname "Rosa" ;
 
 ```
 
-The subject for the first line of data is `d:i2001`, the predicate is `firstname`, and the object is the value `Pierre`. In order to obtain the firstname of the person/people with last name "Nom", the query below will be used to return the URI of first record which look like this `<http://github.com/superphy/data#i2001>`. (Note that variable ames start with `?`).
+The subject for the first line of data is `d:i2001`, the predicate is `firstname`, and the object is the value `Pierre`. In order to obtain the firstname of the person/people with last name "Nom", the result of the query below will be the URI of record for "Pierre" which look like this `<http://github.com/superphy/data#i2001>`. (Note that variable names start with '?').
 
 ```SPARQL
 PREFIX pr: <http://github.com/superphy/addressbook#>

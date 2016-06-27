@@ -58,7 +58,7 @@ WHERE
 ```
 
  
-
+SPARQL supports complicated queries involving filtering, optional "WHERE" clauses, exclusions, unions, sorting/ordering, counting, and ordering.
 
 
 

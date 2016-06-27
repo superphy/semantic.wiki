@@ -19,7 +19,7 @@ Triples can usually be imported/exported using RDF data model. For example, one 
 
 
 
-#### Turtle `.ttl` files
+#### Turtle (`.ttl`) files
 
 RDF is a data model, and it can be represented using different formats. One of these formats is the Turtle format. It is easy to read and it is used in the SuperPhy project. These files contain triples in the RDF model. These files usually contain `@prefix` tag at the top. These define the URI's (Uniform resource identifier) in a short-hand, and these are used to identify the resource being described. The `subject` and the `predicate` are prefixed with the URI short-hand, the `object` does not have to be.
 
@@ -39,11 +39,11 @@ Consider data stored in the turtle format below:
 @prefix pr: <http://github.com/superphy/addressbook#>
 @prefix d: <http://github.com/superphy/data#>
 
-d:i2001 pr:firstname "Pierre"
-d:i2001 pr:lastname "Nom"
+d:i2001 pr:firstname "Pierre" ;
+        pr:lastname "Nom" .
 
-d:i1555 pr:firstname "Rosa"
-d:i1555 pr:telephone "111-111-111"
+d:i1555 pr:firstname "Rosa" ;
+        pr:telephone "111-111-111" .
 
 ```
 
@@ -54,7 +54,7 @@ PREFIX pr: <http://github.com/superphy/addressbook#>
 
 SELECT ?person
 WHERE
-{ ?person pr:lastname "Nom"}
+{ ?person   pr:lastname     "Nom"}
 ```
 
  
@@ -97,7 +97,7 @@ Ontologies are used to describe concepts and terms used in the Blazegraph databa
 
 <img src="https://github.com/superphy/version-1/blob/master/App/Pictures/blazegraph.png" width="150", align="left">
 
-## Introduction to Blazegraph
+# Introduction to Blazegraph
 
 Blazegraph is high performance [graph database](https://github.com/superphy/semantic/wiki/Blazegraph#graph-databases) platform that provides supports RDF/SPARQL APIs and the Apache TinkerPop™ stack with scalable solutions including embedded, HA, scale-out, and GPU-acceleration. It is a standards-based, high-performance, scalable graph database written entirely in Java. 
 

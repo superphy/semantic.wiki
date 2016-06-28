@@ -61,14 +61,14 @@ WHERE
  
 Some useful functions to know include SPARQL's filter, optional "WHERE" clause, exclusions, unions, sorting/ordering, COUNT, SUM/AVG, e.t.c.
 
-- `UNION` combines the results of two different WHERE conditions into one table of results
+- `UNION` combines the results of two separate WHERE conditions, these two query results remain separate
 - `OFFSET x` begins displaying the resulting data after x number of rows 
 - `LIMIT x` limits the number of results returned to x
 - `COUNT(?x)` counts the number of times the x property occurs.
 - `SUM(?x)` sums all the values of x in the results returned from query (similar to AVG)
+- `Subqueries` - allow you to write select statements within a global select statements, has a unique syntax. It differs from the UNION function
 
-
-
+See [this](https://www.youtube.com/playlist?list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt) link for some detailed video explanations.
 
 
 #### Overview: Superphy Ontologies

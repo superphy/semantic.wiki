@@ -13,7 +13,7 @@ A **triplestore** is a type of graph database that is purpose-built for the stor
 
 #### What is a Triple
 
-A **triple** is a data entity composed of three part: `subject-predicate-object`, like "Bob's age is 35". The subject is the tells us about the resource we are about to describe. The predicate is the property of that resource, and the object is the value of the property. In a graph view, the subject and the object are nodes, and the predicate is an edge. 
+A **triple** is a data entity composed of three part: `subject (node) - predicate (edge) - object (node)`, like "Bob's age is 35". The subject is the tells us about the resource we are about to describe. The predicate is the property of that resource, and the object is the value of the property. 
 
 Triples can usually be imported/exported using RDF data model. For example, one way to represent the notion "The sky has the color blue" in RDF is as the triple: a subject denoting "the sky", a predicate denoting "has the color", and an object denoting "blue". RDF schemas (OWL onatologies) can be thought of as collections of triples, and so we can run SPARQL queries against them.
 
@@ -54,7 +54,12 @@ PREFIX pr: <http://github.com/superphy/addressbook#>
 
 SELECT ?person
 WHERE
-{ ?person   pr:lastname     "Nom"}
+{ ?p   pr:lastname     "Nom"}
+
+# ?person is what we want returned
+# ?p is a temporary variable to store the triple that will be returned
+# pr.lastnaem is the property of the triple we are interested in
+
 ```
 
 #### SPARQL FUNCTIONS
@@ -62,11 +67,12 @@ WHERE
 Some useful functions to know include SPARQL's filter, optional "WHERE" clause, exclusions, unions, sorting/ordering, COUNT, SUM/AVG, e.t.c.
 
 - `UNION` combines the results of two separate WHERE conditions, these two query results remain separate
-- `OFFSET x` begins displaying the resulting data after x number of rows 
-- `LIMIT x` limits the number of results returned to x
+- `OFFSET x` begins displaying the resulting data after x number of rows.
+- `LIMIT x` limits the number of results returned to x.
 - `COUNT(?x)` counts the number of times the x property occurs.
-- `SUM(?x)` sums all the values of x in the results returned from query (similar to AVG)
-- `Subqueries` - allow you to write select statements within a global select statements, has a unique syntax. It differs from the UNION function
+- `SUM(?x)` sums all the values of x in the results returned from query (similar to AVG).
+- Subqueries - allow you to write select statements within a global select statements, has a unique syntax. It differs from the UNION function.
+- Blank nodes - a way to group related triples in .ttl. Also used to search 
 
 See [this](https://www.youtube.com/playlist?list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt) link for some detailed video explanations.
 

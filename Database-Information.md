@@ -33,7 +33,7 @@ The query language we use to retrieve data is **SPARQL**, which stands for "SPAR
 
 ** Important points to help understand SPARQL**
 
-Consider data stored in the turtle format below:
+Look at the data stored in turtle format below:
 
 ```SPARQL
 @prefix pr: <http://github.com/superphy/addressbook#>
@@ -47,7 +47,7 @@ d:i1555 pr:firstname "Rosa" ;
 
 ```
 
-The subject for the first line of data is `d:i2001`, the predicate is `firstname`, and the object is the value `Pierre`. In order to obtain the firstname of the person/people with last name "Nom", the result of the query below will be the URI of record for "Pierre" which look like this `<http://github.com/superphy/data#i2001>`. (Note that variable names start with '?').
+The subject for the first line of data is `d:i2001`, the predicate is `firstname`, and the object is the value `Pierre`. In order to obtain the firstname of the person/people with last name "Nom", the result of the query below will be the URI of record for "Pierre" which look like this `<http://github.com/superphy/data#i2001>`. (Variable names start with '?', and a WHERE clause is a condition to be met by a query).
 
 ```SPARQL
 PREFIX pr: <http://github.com/superphy/addressbook#>
@@ -57,12 +57,16 @@ WHERE
 { ?person   pr:lastname     "Nom"}
 ```
 
+#### SPARQL FUNCTIONS
  
 Some useful functions to know include SPARQL's filter, optional "WHERE" clause, exclusions, unions, sorting/ordering, COUNT, SUM/AVG, e.t.c.
 
-- `UNION` combines the results of two sets of resulting data
+- `UNION` combines the results of two different WHERE conditions into one table of results
 - `OFFSET x` begins displaying the resulting data after x number of rows 
-- `COUNT x` can count the number of times the x property occurs.
+- `LIMIT x` limits the number of results returned to x
+- `COUNT(?x)` counts the number of times the x property occurs.
+- `SUM(?x)` sums all the values of x in the results returned from query (similar to AVG)
+
 
 
 

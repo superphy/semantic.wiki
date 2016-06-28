@@ -58,7 +58,12 @@ WHERE
 ```
 
  
-SPARQL supports complicated queries involving filtering, optional "WHERE" clauses, exclusions, unions, sorting/ordering, counting, and ordering.
+Some useful functions to know include SPARQL's filter, optional "WHERE" clause, exclusions, unions, sorting/ordering, COUNT, SUM/AVG, e.t.c.
+
+- `UNION` combines the results of two sets of resulting data
+- `OFFSET x` begins displaying the resulting data after x number of rows 
+- `COUNT x` can count the number of times the x property occurs.
+
 
 
 

@@ -2,14 +2,14 @@
 
 These steps are contained in the program [run.py](https://github.com/superphy/semantic/blob/mod_wsgi/run.py).
 
-##### The "mod_wsgi" branch
+##### "mod_wsgi" 
 
-The main purpose of the mod_wsgi branch was to revise the code and file structure in the project. The mod_wsgi package implements a simple to use Apache module which can host any Python web application which supports the Python WSGI specification. 
+The main purpose of mod_wsgi was to revise the code and file structure in the project. The mod_wsgi package implements a simple to use Apache module which can host any Python web application which supports the Python WSGI specification. 
 
 
 ##### Assume you have a new system.
 
-Make sure you have Java dowloaded or updated. The following command will take a few minutes to complete.
+Make sure you have Java downloaded or updated. The following command will take a few minutes to complete.
 
 ```bash
  $ sudo apt-get install openjdk-7-jre 
@@ -27,14 +27,6 @@ To make sure you have the most updated version of Java, run the following comman
 $ sudo update-alternatives --config java 
 ```
 
-Optional (for development):
-This adds the respository for sublime text 3. If you are using a different
-Text editor, then you don't need this repo. Likewize, you don't need to 
-
-```
-$ sudo add-apt-repository ppa:webupd8team/sublime-text-3
-```
-
 This updates and upgrades your current system.
 
 ```
@@ -50,31 +42,8 @@ $ sudo apt-get install git -y
 Download the master branch from our prject. Currently it is located at the URI mentioned below.
 
 ```
-$ git clone -b mod_wsgi https://github.com/superphy/semantic.git ~/superphy
+$ git clone https://github.com/superphy/semantic.git ~/superphy
 ```
-
-
-***
-
-
-#### Sublime Text
-
-If you want to use sublime-text as your word processor, now is the time to Download it.
-
-```$ sudo apt-get install sublime-text-installer -y```
-
-**If you get an error after running the previous command, try running the following commands in order.**
-
-```
-$ sudo apt-get install software-properties-common python-software-properties 
-$ sudo add-apt-repository ppa:webupd8team/sublime-text-3
-$ sudo apt-get update
-$ sudo apt-get install sublime-text-installer
-$ sudo apt-get install sublime-text
-```
-
-If any errors persist, consult Google!
-
 
 
 #### Install the other sudo packages we need to run SuperPhy on the machine
@@ -99,6 +68,45 @@ $ sudo a2enmod wsgi
 $ sudo cp ~/superphy/development_virtualhost.conf /etc/apache2/sites-available/000-default.conf
 $ sudo service apache2 reload
 ```
+
+
+
+
+
+
+
+
+
+
+
+#### Sublime Text
+
+If you want to use sublime-text as your word processor, now is the time to Download it.
+
+```$ sudo apt-get install sublime-text-installer -y```
+
+**If you get an error after running the previous command, try running the following commands in order.**
+
+```
+$ sudo apt-get install software-properties-common python-software-properties 
+$ sudo add-apt-repository ppa:webupd8team/sublime-text-3
+$ sudo apt-get update
+$ sudo apt-get install sublime-text-installer
+$ sudo apt-get install sublime-text
+```
+
+
+
+If any errors persist, consult Google!
+
+
+
+
+
+
+
+
+
 
 ***
 ####Assume you have set up the system,

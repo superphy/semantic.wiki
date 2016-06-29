@@ -39,13 +39,6 @@ Adds the git repository to your files. This is version controll for our project.
 $ sudo apt-get install git -y
 ```
 
-Download the master branch from our prject. Currently it is located at the URI mentioned below.
-
-```
-$ git clone https://github.com/superphy/semantic.git ~/superphy
-```
-
-
 #### Install the other sudo packages we need to run SuperPhy on the machine
 
 These libraries need to be installed. Use the following command.
@@ -54,13 +47,33 @@ These libraries need to be installed. Use the following command.
 $ sudo apt-get install apache2 curl git libapache2-mod-wsgi libyajl2 MUMmer muscle python-dev python-virtualenv wget xvfb -y
 ```
 
-- To enable mod_wsgi, run the following command:
+
+Download the master branch from our project. Currently it is located at the URI mentioned below.
 
 ```
+$ git clone https://github.com/superphy/semantic.git ~/superphy
+```
+
+Then:
+```
+$ cd ~/superphy
+$ python run.py install --sys
+
+```
+
+
+Navigate to localhost:5000, and verify the page loads, go back to the terminal and hit ctrl-c, then navigate to localhost, and verify the apache-mod_wsgi server is running.
+
+
+```
+Optional:
+
+# To enable mod_wsgi, run the following command:
+
 $ sudo a2enmod wsgi
 ``` 
 
-- Configure and Enable your virtual host: (deploying to apache)
+Configure and Enable your virtual host: (deploying to apache)
 
 - copy 000-default.conf to /etc/apache2/sites-available
 
@@ -68,6 +81,10 @@ $ sudo a2enmod wsgi
 $ sudo cp ~/superphy/development_virtualhost.conf /etc/apache2/sites-available/000-default.conf
 $ sudo service apache2 reload
 ```
+
+
+
+
 
 
 
@@ -94,8 +111,6 @@ $ sudo apt-get update
 $ sudo apt-get install sublime-text-installer
 $ sudo apt-get install sublime-text
 ```
-
-
 
 If any errors persist, consult Google!
 

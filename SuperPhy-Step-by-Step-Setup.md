@@ -1,6 +1,6 @@
 #####This tutorial is using [linuxmint-17.3-cinnamon-64bit.iso]()
 
-These steps are contained in the program [run.py](https://github.com/superphy/semantic/blob/mod_wsgi/run.py).
+These steps are contained in the program [setup.py](https://github.com/superphy/semantic/blob/master/setup.py).
 
 ##### "mod_wsgi" 
 

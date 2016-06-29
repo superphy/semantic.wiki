@@ -57,7 +57,7 @@ $ git clone https://github.com/superphy/semantic.git ~/superphy
 Then:
 ```
 $ cd ~/superphy
-$ python run.py install --sys
+$ python setup.py install --sys
 
 ```
 

@@ -27,7 +27,7 @@ RDF is a data model, and it can be represented using different formats. One of t
 This RDF model for displaying data is used to represent data in a way that the computer can easily read and process. 
 
 
-#### SPARQL
+### SPARQL
 
 The query language we use to retrieve data is **SPARQL**, which stands for "SPARQL Protocol and RDF Query Language". It is an RDF query language able to retrieve and manipulate data stored in RDF (Resource Description Framework) format. SPARQL is used to formulate semantic queries in a syntax similar to SQL which are able to answer open-ended questions through pattern matching and digital reasoning. SPARQL endpoints are web services that accept SPARQL queries on the web, process them, and send results back, e.g dbpedia.org, Blazegraph.
 
@@ -71,22 +71,44 @@ WHERE
 
 ```
 
-#### SPARQL FUNCTIONS
+### SPARQL FUNCTIONS
  
 Some useful functions to know include SPARQL's filter, optional "WHERE" clause, exclusions, unions, sorting/ordering, COUNT, SUM/AVG, e.t.c.
 
-- `UNION` combines the results of two separate WHERE conditions, these two query results remain separate
-- `OFFSET x` begins displaying the resulting data after x number of rows.
-- `LIMIT x` limits the number of results returned to x.
-- `COUNT(?x)` counts the number of times the x property occurs.
-- `SUM(?x)` sums all the values of x in the results returned from query (similar to AVG).
-- Subqueries - allow you to write select statements within a global select statements, has a unique syntax. It differs from the UNION function.
-- Blank nodes - a way to group related triples in .ttl. Also used to search 
+- **OPTIONAL** Returns a property if it has a value, blank if it does not have a value.
+
+```
+PREFIX ab:  <http://examplewebsite.com/addressbook#>
+
+SELECT ?first ?last ?workTel
+WHERE
+{
+  ?s ab:firstName ?first ;
+     ab:lastName ?last .
+  OPTIONAL 
+  { ?s ab:workTel ?workTel . }
+}
+
+```
+
+- **UNION** combines the results of two separate WHERE conditions, these two query results remain separate
+
+- **OFFSET x** begins displaying the resulting data after x number of rows.
+
+- **LIMIT x** limits the number of results returned to x.
+
+- **COUNT(?x)** counts the number of times the x property occurs.
+
+- **SUM(?x)** sums all the values of x in the results returned from query (similar to AVG).
+
+- **Subqueries** - allow you to write select statements within a global select statements, has a unique syntax. It differs from the UNION function.
+
+- **Blank nodes** - a way to group related triples in .ttl. Also used to search 
 
 See [this](https://www.youtube.com/playlist?list=PLea0WJq13cnA6k4B6Tr1ljj2nleUl9dZt) link for some detailed video explanations.
 
 
-#### Overview: Superphy Ontologies
+### Overview: Superphy Ontologies
 
 Ontologies are used to describe concepts and terms used in the Blazegraph database. The ontologies can be viewed and examined in detail using Protégé.
 

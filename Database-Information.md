@@ -36,8 +36,8 @@ The query language we use to retrieve data is **SPARQL**, which stands for "SPAR
 Look at the data stored in turtle format below:
 
 ```SPARQL
-@prefix pr: <http://github.com/superphy/addressbook#>
-@prefix d: <http://github.com/superphy/data#>
+@prefix pr: <http://examplewebsite.com/addressbook#>
+@prefix d:  <http://examplewebsite.com/data#>
 
 d:i2001 pr:firstname "Pierre" ;
         pr:lastname "Nom" .
@@ -45,20 +45,27 @@ d:i2001 pr:firstname "Pierre" ;
 d:i1555 pr:firstname "Rosa" ;
         pr:telephone "111-111-111" .
 
+d:i8301 ab:firstName "Anil" ;
+        ab:lastName  "Darg" ; 
+        ab:email     "anildarg@yahoo.com" 
 ```
 
 The subject for the first line of data is `d:i2001`, the predicate is `firstname`, and the object is the value `Pierre`. In order to obtain the firstname of the person/people with last name "Nom", the result of the query below will be the URI of record for "Pierre" which look like this `<http://github.com/superphy/data#i2001>`. (Variable names start with '?', and a WHERE clause is a condition to be met by a query).
 
 ```SPARQL
-PREFIX pr: <http://github.com/superphy/addressbook#>
+PREFIX ab:  <http://examplewebsite.com/addressbook#>
 
-SELECT ?person
+SELECT ?first ?last
 WHERE
-{ ?p   pr:lastname     "Nom"}
+{
+  ?person ab:homeTel    "(229) 276-5135" . 
+  ?person ab:firstName  ?first . 
+  ?person ab:lastName   ?last . 
+} 
 
-# ?person is what we want returned
-# ?p is a temporary variable to store the triple that will be returned
-# pr.lastnaem is the property of the triple we are interested in
+# ?first and ?last are the properties we want to get back
+# ?person is the temporary variable to store the returned triple that match the conditions
+
 
 ```
 

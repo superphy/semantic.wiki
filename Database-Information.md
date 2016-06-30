@@ -52,7 +52,7 @@ d:i8301 ab:firstName "Anil" ;
         ab:email     "anildarg@yahoo.com" 
 ```
 
-The subject for the first triple is `d:i2001`, a predicate is `firstname`, and an object is the value `Pierre`. The que In order to obtain the firstname of the person/people with last name "Nom", the result of the query below will be the URI of record for "Pierre" which look like this `<http://github.com/superphy/data#i2001>`. (Variable names start with '?', and a WHERE clause is a condition to be met by a query).
+The subject for the first triple is `d:i2001`, a predicate is `firstname`, and an object is the value `Pierre`. The query below returns "Rosa Nom", because that is the only person/triple with the phone number specified in the query, and those are the two variables that were chosen to be displayed.
 
 ```SPARQL
 PREFIX ab:  <http://examplewebsite.com/addressbook#>

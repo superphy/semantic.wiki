@@ -41,8 +41,10 @@ Look at the data stored in turtle format below:
 
 d:i2001 pr:firstname "Pierre" ;
         pr:lastname "Nom" .
+        pr:telephone "222-111-111" .
 
 d:i1555 pr:firstname "Rosa" ;
+        pr:lastname "Nom" .
         pr:telephone "111-111-111" .
 
 d:i8301 ab:firstName "Anil" ;
@@ -50,20 +52,20 @@ d:i8301 ab:firstName "Anil" ;
         ab:email     "anildarg@yahoo.com" 
 ```
 
-The subject for the first line of data is `d:i2001`, the predicate is `firstname`, and the object is the value `Pierre`. In order to obtain the firstname of the person/people with last name "Nom", the result of the query below will be the URI of record for "Pierre" which look like this `<http://github.com/superphy/data#i2001>`. (Variable names start with '?', and a WHERE clause is a condition to be met by a query).
+The subject for the first triple is `d:i2001`, a predicate is `firstname`, and an object is the value `Pierre`. The que In order to obtain the firstname of the person/people with last name "Nom", the result of the query below will be the URI of record for "Pierre" which look like this `<http://github.com/superphy/data#i2001>`. (Variable names start with '?', and a WHERE clause is a condition to be met by a query).
 
 ```SPARQL
 PREFIX ab:  <http://examplewebsite.com/addressbook#>
 
-SELECT ?first ?last
+SELECT ?first ?last #these will be column names of returned data
 WHERE
 {
-  ?person ab:homeTel    "(229) 276-5135" . 
+  ?person ab:homeTel    "111-111-111" .    #stores the person triple with this phone number in this variable
   ?person ab:firstName  ?first . 
   ?person ab:lastName   ?last . 
 } 
 
-# ?first and ?last are the properties we want to get back
+# ?first and ?last are variables to hold the properties we want to get back, and are also the displayed predicates.
 # ?person is the temporary variable to store the returned triple that match the conditions
 
 

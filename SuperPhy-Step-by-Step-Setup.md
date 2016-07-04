@@ -58,6 +58,7 @@ Then:
 ```
 $ cd ~/superphy
 $ python setup.py install --sys
+$ python setup.py run --pyserver
 
 ```
 

@@ -8,7 +8,16 @@ Route: `/start`
 
 [[images/genome_explorer.png]]
 
-## User Stories
+## Functions
+
+### View
+
+* Select individual user genome by name - route to group page with genome highlighted
+* Select user genome group by name - route to group page with group genomes highlighted
+* Click on AMR Determinates / Virulence Factors / Meta-data etc - route to page with precomputed groups based on these properties. Selecting group from these pages will route to group page with group genomes highlighted
+
+### Build
+* Click on AMR Determinates / Virulence Factors / Meta-data / Phylogenetic 
 
 ## Data models
 

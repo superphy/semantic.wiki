@@ -119,6 +119,14 @@ Below you will find more information about the development of the front-end, the
 
 # MODELS
 
+### Group
+
+Group Data Model
+
+### GroupList
+
+GroupList Data Model
+
 # COMPONENTS
 
 Each component class should at least have a `view` method (controllers are optional).

@@ -17,7 +17,7 @@ Route: `/start`
 * Click on AMR Determinates / Virulence Factors / Meta-data etc - route to page with precomputed groups based on these properties. Selecting group from these pages will route to group page with group genomes highlighted
 
 ### Build
-* Click on AMR Determinates / Virulence Factors / Meta-data / Phylogenetic tree / Map / Genome Properties - route to page with selectable components where users can create new groups
+* Click on AMR Determinates / Virulence Factors / Meta-data / Phylogenetic tree / Map / Genome Properties - route to page with selectable components displaying the property or view (e.g. tree), where users can create new groups from the view.
 
 ## Data models
 

@@ -115,17 +115,26 @@ Below you will find more information about the development of the front-end, the
 
 # PAGES
 
-
+1. [[Genome Explorer|genome-explorer-page-design]]
 
 # MODELS
 
 ### Group
 
-Group Data Model
+Group model is used in pages:
+1. [[Genome Explorer|genome-explorer-page-design]]
 
 ### GroupList
 
-GroupList Data Model
+Group model is used in pages:
+1. [[Genome Explorer|genome-explorer-page-design]]
+
+### GenomeNamesList
+
+GenomeNamesList is used in pages:
+1. [[Genome Explorer|genome-explorer-page-design]]
+
+
 
 # COMPONENTS
 

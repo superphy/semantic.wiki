@@ -122,18 +122,20 @@ Below you will find more information about the development of the front-end, the
 ### Group
 
 Group model is used in pages:
+
 1. [[Genome Explorer|genome-explorer-page-design]]
 
 ### GroupList
 
-Group model is used in pages:
+GroupList model is used in pages:
+
 1. [[Genome Explorer|genome-explorer-page-design]]
 
 ### GenomeNamesList
 
 GenomeNamesList is used in pages:
-1. [[Genome Explorer|genome-explorer-page-design]]
 
+1. [[Genome Explorer|genome-explorer-page-design]]
 
 
 # COMPONENTS
@@ -145,6 +147,18 @@ Each component class should at least have a `view` method (controllers are optio
 
 The front-end pages are mostly based on the [component system of Mithril.js](https://lhorie.github.io/mithril/components.html). 
 Each component class should at least have a `view` method (controllers are optional). In `coffeescript`, if the component is a class and it has a controller object with other variables/methods in it, it can be passed to the view if you `return @` (equivalent to `this` in javascript).
+
+### BuildMenu
+
+BuildMenu is used in pages:
+
+1. [[Genome Explorer|genome-explorer-page-design]]
+
+### GroupMenu
+
+GroupMenu is used in pages:
+
+1. [[Genome Explorer|genome-explorer-page-design]]
 
 
 ###### Example

@@ -113,25 +113,11 @@ And the equivalent HTML...
 
 Below you will find more information about the development of the front-end, the file structures on GitHub, and a description and reasoning behind the separation of `Model`, `Component`, and `Pages`.
 
-
-# MODELS
-
-##### GeneSearchModel
-- global object for storing information when performing the gene search.
-- Currently, the genome data or search structure has not been developed yet, so for testing, genomes are manually entered for the `selectedGenomes` field.
-
-
-
- The front-end pages are mostly based on the [component system of Mithril.js](https://lhorie.github.io/mithril/components.html). 
-Each component class should at least have a `view` method (controllers are optional). In `coffeescript`, if the component is a class and it has a controller object with other variables/methods in it, it can be passed to the view if you `return @` (equivalent to `this` in javascript).
-
 # PAGES
 
-Each page should be an extension of the `Page` component, as it has the `Navbar` component in it.
 
-```coffeescript
-class GroupBrowse extends Page
-```
+
+# MODELS
 
 # COMPONENTS
 
@@ -139,6 +125,10 @@ Each component class should at least have a `view` method (controllers are optio
 
 ##### Class components
 - When creating a class component, make sure the controller does `return @`, otherwise the arguments will not be accessible in the view.
+
+The front-end pages are mostly based on the [component system of Mithril.js](https://lhorie.github.io/mithril/components.html). 
+Each component class should at least have a `view` method (controllers are optional). In `coffeescript`, if the component is a class and it has a controller object with other variables/methods in it, it can be passed to the view if you `return @` (equivalent to `this` in javascript).
+
 
 ###### Example
 

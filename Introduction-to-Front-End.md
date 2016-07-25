@@ -193,6 +193,7 @@ Describe organization here
 ## Pages
 
 1. [[Genome Explorer|genome-explorer-page-design]]
+1. [[Group Builder - Map|group-builder-map-page-design]]
 
 ## Models
 
@@ -214,6 +215,12 @@ Describe organization here
 
 1. [[Genome Explorer|genome-explorer-page-design]]
 
+### GenomesLocations
+
+Contains a summary of visible genomes locations. `GenomesLocations` model is used in pages:
+
+1. [[Group Builder - Map|group-builder-map-page-design]]
+
 ## Components
 
 ### BuildMenu
@@ -227,3 +234,33 @@ Describe organization here
 `GroupMenu` component is used in pages:
 
 1. [[Genome Explorer|genome-explorer-page-design]]
+
+### GenomeWidget
+
+`GenomeWidget` coordinates genome visualisation components (e.g. Map, Tree) with state components (e.g. GenomeList) and controls (e.g. MetadataDisplayControl). `SelectionGenomeWidget` and `DisplayGenomeWidget` extend the parent `GenomeWidget`. It is used in pages:
+
+1. [[Group Builder - Map|group-builder-map-page-design]]
+
+### Map
+
+Shows distribution of genomes on a geospatial world map. `SelectionMap` and `DisplayMap` extend the main parent `Map` component. It is used in pages:
+
+1. [[Group Builder - Map|group-builder-map-page-design]]
+
+### GenomesList
+
+`GenomesList` shows an active subset of genomes and their metadata properties. Unlike table, `GenomesList` does only shows a subset of genomes and should not require paging and should fit into memory. `SelectionGenomesList` and `DisplayGenomes` extend the main parent `Map` component. It is used in pages:
+
+1. [[Group Builder - Map|group-builder-map-page-design]]
+
+### MetadataDisplayControl
+
+`MetadataDisplayControl` controls what metadata properties are shown in the genome visualisations.  It is used in pages: 
+
+1. [[Group Builder - Map|group-builder-map-page-design]]
+
+### MetadataFilterControl
+
+`MetadataFilterControl` controls what genomes are shown in the genome visualisations, by removing genomes that do not match the specified search criteria.  It is used in pages: 
+
+1. [[Group Builder - Map|group-builder-map-page-design]]

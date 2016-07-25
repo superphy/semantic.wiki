@@ -27,6 +27,6 @@ Route: `/start`
 
 ## Components
 
-1. GroupMenu
-2. BuildMenu
+1. [[GroupMenu|introduction-to-front-end#groupmenu]]
+2. [[BuildMenu|introduction-to-front-end#buildmenu]]
 

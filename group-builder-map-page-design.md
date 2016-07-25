@@ -32,9 +32,9 @@ Route: `/map`
 
 ## Components
 
-1. [[SelectGenomeWidget|introduction-to-front-end#selectgenomewidget]]
-1. [[Map|introduction-to-front-end#map]]
-1. [[GenomesList|introduction-to-front-end#genomeslist]]
+1. [[GenomeWidget > SelectionGenomeWidget|introduction-to-front-end#genomewidget]]
+1. [[Map > SelectionMap|introduction-to-front-end#map]]
+1. [[GenomesList > SelectionGenomesList|introduction-to-front-end#genomeslist]]
 1. [[MetadataDisplayControl|introduction-to-front-end#metadatadisplaycontrol]]
 1. [[MetadataFilterControl|introduction-to-front-end#metadatafiltercontrol]]
 

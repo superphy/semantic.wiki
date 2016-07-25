@@ -108,37 +108,10 @@ And the equivalent HTML...
 ```
 
 
-
-
-
 Below you will find more information about the development of the front-end, the file structures on GitHub, and a description and reasoning behind the separation of `Model`, `Component`, and `Pages`.
 
-# PAGES
 
-1. [[Genome Explorer|genome-explorer-page-design]]
-
-# MODELS
-
-### Group
-
-Group model is used in pages:
-
-1. [[Genome Explorer|genome-explorer-page-design]]
-
-### GroupList
-
-GroupList model is used in pages:
-
-1. [[Genome Explorer|genome-explorer-page-design]]
-
-### GenomeNamesList
-
-GenomeNamesList is used in pages:
-
-1. [[Genome Explorer|genome-explorer-page-design]]
-
-
-# COMPONENTS
+# MAKING COMPONENTS
 
 Each component class should at least have a `view` method (controllers are optional).
 
@@ -147,19 +120,6 @@ Each component class should at least have a `view` method (controllers are optio
 
 The front-end pages are mostly based on the [component system of Mithril.js](https://lhorie.github.io/mithril/components.html). 
 Each component class should at least have a `view` method (controllers are optional). In `coffeescript`, if the component is a class and it has a controller object with other variables/methods in it, it can be passed to the view if you `return @` (equivalent to `this` in javascript).
-
-### BuildMenu
-
-BuildMenu is used in pages:
-
-1. [[Genome Explorer|genome-explorer-page-design]]
-
-### GroupMenu
-
-GroupMenu is used in pages:
-
-1. [[Genome Explorer|genome-explorer-page-design]]
-
 
 ###### Example
 
@@ -183,7 +143,6 @@ In the example above, the object `{arg1: "hello", arg2: "world"}` is passed in a
 
 
 _**WARNING**: Do not put request methods in a view, as views are redrawn for most user actions like scrolling. Use a config method instead (see Matrix component for example)._
-
 
 # FRONT-END STRUCTURE
 ```
@@ -225,3 +184,46 @@ Compiled CSS from the less files, in addition to CSS libraries (i.e. Font Awesom
 
 ###### "less" files
 All Less styling files.
+
+
+# DESIGN
+
+Describe organization here
+
+## Pages
+
+1. [[Genome Explorer|genome-explorer-page-design]]
+
+## Models
+
+### Group
+
+`Group` model is used in pages:
+
+1. [[Genome Explorer|genome-explorer-page-design]]
+
+### GroupList
+
+`GroupList` model is used in pages:
+
+1. [[Genome Explorer|genome-explorer-page-design]]
+
+### GenomeNamesList
+
+`GenomeNamesList` model is used in pages:
+
+1. [[Genome Explorer|genome-explorer-page-design]]
+
+## Components
+
+### BuildMenu
+
+`BuildMenu` component is used in pages:
+
+1. [[Genome Explorer|genome-explorer-page-design]]
+
+### GroupMenu
+
+`GroupMenu` component is used in pages:
+
+1. [[Genome Explorer|genome-explorer-page-design]]

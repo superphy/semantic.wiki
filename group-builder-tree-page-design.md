@@ -18,13 +18,16 @@ Route: `/tree`
 ### Secondary functions
 
 * Subtrees containing currently selected genomes are highlighted.  Unselecting these can be achieved by clicking same node in (i.e. toggle with possible notification/pop-up)
-* Clicking on subtree node generates pop-up with following options
+* Clicking on subtree node generates pop-up with following options:
+
 1. Select/Unselect all genome descendants in the tree
 1. Launch detailed view of subtree (subtree fills view window)
+
 * Search for genome names in tree
 * Zoom, pan and return to starting layout
 * Genomes matching selected locations listed in table along with metadata. Individual genomes can be removed by clicking `delete` on table entry
-* Metadata in current genome selection table and in tree can be changed. Metadata summaries are shown graphically for each subtree with hover/click function that shows specific counts for a datatype
+* Metadata summaries are shown graphically for each subtree with hover/click function that shows specific counts for a datatype
+* Metadata in current genome selection table and in tree can be changed
 * Genomes available in tree and in current genome selection can be filtered based on metadata
 
 

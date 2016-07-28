@@ -1,4 +1,4 @@
-# Design - Group Builder
+# Design - Group Builder for Map
 
 Create new group by selecting locations on map
 

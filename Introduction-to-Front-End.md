@@ -195,6 +195,7 @@ Describe organization here
 1. [[Genome Explorer|genome-explorer-page-design]]
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
+1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 
 ## Models
 
@@ -228,6 +229,12 @@ Contains a summary of genome phylogeny for different tree resolutions. `GenomePh
 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 
+### GenomeMetaPage
+
+A subset of genome metadata. `GenomeMetaPage` model is used in pages:
+
+1. [[Group Builder - Metadata Table|group-builder-metapage-page-design]]
+
 ## Components
 
 ### BuildMenu
@@ -248,6 +255,7 @@ Contains a summary of genome phylogeny for different tree resolutions. `GenomePh
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
+1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 
 ### Map
 
@@ -257,9 +265,15 @@ Shows distribution of genomes on a geospatial world map. `SelectionMap` and `Dis
 
 ### Tree
 
-Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and `DisplayTree` extend the main parent `Map` component. It is used in pages:
+Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and `DisplayTree` extend the main parent `Tree` component. It is used in pages:
 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
+
+### MetaTable
+
+Shows genome metadata in table format. Using async request to pull down subsets of genome data. `SelectionMetaTable` and `DisplayMetaTable` extend the main parent `MetaTable` component. It is used in pages:
+
+1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 
 ### GenomesList
 
@@ -267,6 +281,7 @@ Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
+1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 
 ### MetadataDisplayControl
 
@@ -274,6 +289,7 @@ Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
+1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 
 ### MetadataFilterControl
 
@@ -281,3 +297,4 @@ Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
+1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]

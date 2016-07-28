@@ -194,6 +194,7 @@ Describe organization here
 
 1. [[Genome Explorer|genome-explorer-page-design]]
 1. [[Group Builder - Map|group-builder-map-page-design]]
+1. [[Group Builder - Tree|group-builder-tree-page-design]]
 
 ## Models
 
@@ -215,11 +216,17 @@ Describe organization here
 
 1. [[Genome Explorer|genome-explorer-page-design]]
 
-### GenomesLocations
+### GenomeLocations
 
-Contains a summary of visible genomes locations. `GenomesLocations` model is used in pages:
+Contains a summary of visible genomes locations. `GenomeLocations` model is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
+
+### GenomePhylo
+
+Contains a summary of genome phylogeny for different tree resolutions. `GenomePhylo` model is used in pages:
+
+1. [[Group Builder - Tree|group-builder-tree-page-design]]
 
 ## Components
 
@@ -246,6 +253,12 @@ Contains a summary of visible genomes locations. `GenomesLocations` model is use
 Shows distribution of genomes on a geospatial world map. `SelectionMap` and `DisplayMap` extend the main parent `Map` component. It is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
+
+### Tree
+
+Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and `DisplayTree` extend the main parent `Map` component. It is used in pages:
+
+1. [[Group Builder - Tree|group-builder-tree-page-design]]
 
 ### GenomesList
 

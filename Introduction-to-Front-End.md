@@ -247,6 +247,7 @@ Contains a summary of genome phylogeny for different tree resolutions. `GenomePh
 `GenomeWidget` coordinates genome visualisation components (e.g. Map, Tree) with state components (e.g. GenomeList) and controls (e.g. MetadataDisplayControl). `SelectionGenomeWidget` and `DisplayGenomeWidget` extend the parent `GenomeWidget`. It is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
+1. [[Group Builder - Tree|group-builder-tree-page-design]]
 
 ### Map
 
@@ -265,15 +266,18 @@ Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and
 `GenomesList` shows an active subset of genomes and their metadata properties. Unlike table, `GenomesList` does only shows a subset of genomes and should not require paging and should fit into memory. `SelectionGenomesList` and `DisplayGenomes` extend the main parent `Map` component. It is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
+1. [[Group Builder - Tree|group-builder-tree-page-design]]
 
 ### MetadataDisplayControl
 
 `MetadataDisplayControl` controls what metadata properties are shown in the genome visualisations.  It is used in pages: 
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
+1. [[Group Builder - Tree|group-builder-tree-page-design]]
 
 ### MetadataFilterControl
 
 `MetadataFilterControl` controls what genomes are shown in the genome visualisations, by removing genomes that do not match the specified search criteria.  It is used in pages: 
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
+1. [[Group Builder - Tree|group-builder-tree-page-design]]

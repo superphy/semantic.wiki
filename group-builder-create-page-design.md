@@ -17,6 +17,7 @@ Route: `/create`
 ### Secondary functions
 
 * Add genomes to existing group
+* List genome names in current selection
 
 ## Data models
 

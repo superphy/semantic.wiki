@@ -10,7 +10,7 @@ Route: `/analyze`
 
 ## Functions
 
-* Click on analysis, user is redirected to analysis page with group loaded
+* Click on analysis, user is forwarded to analysis page with group loaded
 * Currently selected group is sent from fowarding page
 
 ## Data models

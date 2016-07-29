@@ -277,7 +277,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 
 ### GenomesList
 
-`GenomesList` shows an active subset of genomes and their metadata properties. Unlike table, `GenomesList` does only shows a subset of genomes and should not require paging and should fit into memory. `SelectionGenomesList` and `DisplayGenomes` extend the main parent `Map` component. It is used in pages:
+`GenomesList` shows an active subset of genomes and their metadata properties. Unlike table, `GenomesList` does only shows a subset of genomes and should not require paging and should fit into memory. `SelectionGenomesList` and `DisplayGenomes` extend the main parent `GenomesList` component. It is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]

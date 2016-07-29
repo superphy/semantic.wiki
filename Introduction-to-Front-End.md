@@ -24,6 +24,8 @@ Table of Contents
       * [GenomesList](#genomeslist)
       * [MetadataDisplayControl](#metadatadisplaycontrol)
       * [MetadataFilterControl](#metadatafiltercontrol)
+      * [GroupForm](#groupform)
+      * [MergeForm](#mergeform)
 
 
 # INTRODUCTION

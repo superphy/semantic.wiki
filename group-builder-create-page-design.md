@@ -12,7 +12,7 @@ Route: `/create`
 
 ### Main functions
 
-* Add group for user to the database
+* Add custom genome group for a user to the database
 
 ### Secondary functions
 

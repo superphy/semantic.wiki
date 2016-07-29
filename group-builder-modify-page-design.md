@@ -1,0 +1,32 @@
+# Design - Group Builder Modify/Merge Group Page
+
+Form for modifying, merging or deleting existing genome groups
+
+Route: `/update`
+
+## Wireframe
+
+[[images/group_builder_modify.png]]
+
+## Functions
+
+### Main functions
+
+* Remove genomes from existing group
+* Delete existing group
+* Perform set operations on existing groups to create new selection. Selection is sent to create group form.
+
+### Secondary functions
+
+* List genome names in current selection
+
+## Data models
+
+1. [[Group|introduction-to-front-end#Group]]
+1. [[GroupList|introduction-to-front-end#GroupList]]
+
+## Components
+
+1. [[GroupForm > NewGroupForm|introduction-to-front-end#groupform]]
+1. [[GenomesList > DisplayGenomesList|introduction-to-front-end#genomeslist]]
+1. [[MergeForm|introduction-to-front-end#mergeform]]

@@ -20,14 +20,10 @@ Route: `/create`
 
 ## Data models
 
-1. [[GenomeList|introduction-to-front-end#genomemetapage]]
-1. [[GenomeMetaPage|introduction-to-front-end#genomemetapage]]
+1. [[Group|introduction-to-front-end#Group]]
+1. [[GroupList|introduction-to-front-end#GroupList]]
 
 ## Components
 
-1. [[GenomeWidget > SelectionGenomeWidget|introduction-to-front-end#genomewidget]]
-1. [[Metatable > SelectionMetatable|introduction-to-front-end#metatable]]
-1. [[GenomesList > SelectionGenomesList|introduction-to-front-end#genomeslist]]
-1. [[MetadataDisplayControl|introduction-to-front-end#metadatadisplaycontrol]]
-1. [[MetadataFilterControl|introduction-to-front-end#metadatafiltercontrol]]
-
+1. [[GroupForm > NewGroupForm|introduction-to-front-end#groupform]]
+1. [[GenomesList > DisplayGenomesList|introduction-to-front-end#genomeslist]]

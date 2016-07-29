@@ -230,6 +230,7 @@ TODO: Describe organisation here...
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
+1. [[Group Analysis - Select|group-analysis-page-design]]
 
 ## Models
 
@@ -240,6 +241,7 @@ TODO: Describe organisation here...
 1. [[Genome Explorer|genome-explorer-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
+1. [[Group Analysis - Select|group-analysis-page-design]]
 
 ### GroupList
 
@@ -351,3 +353,9 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 `MergeForm` is for combining existing groups using set operations into new groups.  It is used in pages: 
 
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
+
+### AnalysisForm
+
+`AnalysisForm` is for launching an analysis with a given genome group.  It is used in pages: 
+
+1. [[Group Analysis - Select|group-analysis-page-design]]

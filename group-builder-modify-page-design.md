@@ -27,6 +27,7 @@ Route: `/update`
 
 ## Components
 
-1. [[GroupForm > NewGroupForm|introduction-to-front-end#groupform]]
-1. [[GenomesList > DisplayGenomesList|introduction-to-front-end#genomeslist]]
+1. [[GroupForm > UpdateGroupForm|introduction-to-front-end#groupform]]
+1. [[GroupForm > DeleteGroupForm|introduction-to-front-end#groupform]]
+1. [[GenomesList > SelectionGenomesList|introduction-to-front-end#genomeslist]]
 1. [[MergeForm|introduction-to-front-end#mergeform]]

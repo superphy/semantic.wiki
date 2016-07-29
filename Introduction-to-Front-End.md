@@ -196,6 +196,7 @@ Describe organization here
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
+1. [[Group Builder - Create|group-builder-create-page-design]]
 
 ## Models
 
@@ -282,6 +283,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
+1. [[Group Builder - Create|group-builder-create-page-design]]
 
 ### MetadataDisplayControl
 
@@ -298,3 +300,10 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
+
+### GroupForm
+
+`GroupForm` is used to add or update new genome groups for a user. `NewGenomeForm`, `UpdateGenomeForm` `DeleteGenomeForm` extend the main parent `GroupForm` component.  It is used in pages: 
+
+1. [[Group Builder - Create|group-builder-create-page-design]]
+1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]

@@ -218,7 +218,7 @@ All Less styling files.
 
 # DESIGN
 
-Describe organization here
+TODO: Describe organisation here...
 
 ## Pages
 
@@ -227,6 +227,7 @@ Describe organization here
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
+1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 
 ## Models
 
@@ -235,12 +236,16 @@ Describe organization here
 `Group` model is used in pages:
 
 1. [[Genome Explorer|genome-explorer-page-design]]
+1. [[Group Builder - Create|group-builder-create-page-design]]
+1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 
 ### GroupList
 
 `GroupList` model is used in pages:
 
 1. [[Genome Explorer|genome-explorer-page-design]]
+1. [[Group Builder - Create|group-builder-create-page-design]]
+1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 
 ### GenomeNamesList
 
@@ -314,6 +319,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
+1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 
 ### MetadataDisplayControl
 
@@ -336,4 +342,10 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 `GroupForm` is used to add or update new genome groups for a user. `NewGenomeForm`, `UpdateGenomeForm` `DeleteGenomeForm` extend the main parent `GroupForm` component.  It is used in pages: 
 
 1. [[Group Builder - Create|group-builder-create-page-design]]
+1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
+
+### MergeForm
+
+`MergeForm` is for combining existing groups using set operations into new groups.  It is used in pages: 
+
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]

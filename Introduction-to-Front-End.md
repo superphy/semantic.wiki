@@ -1,3 +1,45 @@
+Table of Contents
+=================
+  * [INTRODUCTION](#introduction)
+  * [COFFEESCRIPT](#coffeescript)
+        * [What is CoffeeScript (CS)? How is it different from JavaScript (JS)?](#what-is-coffeescript-cs-how-is-it-different-from-javascript-js)
+        * [How do I learn CoffeeScript?](#how-do-i-learn-coffeescript)
+        * [Structuring classes](#structuring-classes)
+        * [What front-end features are currently being developed?](#what-front-end-features-are-currently-being-developed)
+  * [MITHRIL](#mithril)
+        * [What is Mithril and why do we use it?](#what-is-mithril-and-why-do-we-use-it)
+  * [MAKING COMPONENTS](#making-components)
+          * [Class components](#class-components)
+            * [Example](#example)
+  * [FRONT-END STRUCTURE](#front-end-structure)
+            * ["bower-components"](#bower-components)
+            * ["coffee" folder](#coffee-folder)
+            * ["coffee_old" files](#coffee_old-files)
+            * ["css" files](#css-files)
+            * ["less" files](#less-files)
+  * [DESIGN](#design)
+    * [Pages](#pages)
+    * [Models](#models)
+      * [Group](#group)
+      * [GroupList](#grouplist)
+      * [GenomeNamesList](#genomenameslist)
+      * [GenomeLocations](#genomelocations)
+      * [GenomePhylo](#genomephylo)
+      * [GenomeMetaPage](#genomemetapage)
+    * [Components](#components)
+      * [BuildMenu](#buildmenu)
+      * [GroupMenu](#groupmenu)
+      * [GenomeWidget](#genomewidget)
+      * [Map](#map)
+      * [Tree](#tree)
+      * [MetaTable](#metatable)
+      * [GenomesList](#genomeslist)
+      * [MetadataDisplayControl](#metadatadisplaycontrol)
+      * [MetadataFilterControl](#metadatafiltercontrol)
+
+
+# INTRODUCTION
+
 This is an introduction to the front-end of the SuperPhy application. It will cover the combination of software products and programming languages that are currently being used to create the application. Applications typically have two software components: client-side and server-side (also known as front-end and back-end). The front-end tech stack consists of:
 
 - Coffeescript

@@ -234,7 +234,7 @@ Contains a summary of genome phylogeny for different tree resolutions. `GenomePh
 
 A subset of genome metadata. `GenomeMetaPage` model is used in pages:
 
-1. [[Group Builder - Metadata Table|group-builder-metapage-page-design]]
+1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 
 ## Components
 

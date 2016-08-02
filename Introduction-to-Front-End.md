@@ -5,7 +5,7 @@ Table of Contents
   * [MITHRIL](#mithril)
   * [MAKING COMPONENTS](#making-components)
   * [FRONT-END STRUCTURE](#front-end-structure)
-  * [DESIGN](#design)
+* [DESIGN](#design)
     * [Pages](#pages)
     * [Models](#models)
       * [Group](#group)
@@ -14,6 +14,7 @@ Table of Contents
       * [GenomeLocations](#genomelocations)
       * [GenomePhylo](#genomephylo)
       * [GenomeMetaPage](#genomemetapage)
+      * [Genes](#genes)
     * [Components](#components)
       * [BuildMenu](#buildmenu)
       * [GroupMenu](#groupmenu)
@@ -26,6 +27,9 @@ Table of Contents
       * [MetadataFilterControl](#metadatafiltercontrol)
       * [GroupForm](#groupform)
       * [MergeForm](#mergeform)
+      * [AnalysisForm](#analysisform)
+      * [GeneList](#genelist)
+      * [GeneCategoryFilter](#genecategoryfilter)
 
 
 # INTRODUCTION

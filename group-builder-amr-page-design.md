@@ -33,7 +33,7 @@ Route: `/amr`
 
 1. [[GenomeWidget > SelectionGenomeWidget|introduction-to-front-end#genomewidget]]
 1. [[GeneList > SelectionGeneList|introduction-to-front-end#genelist]]
-1. [[GeneCategoryFilter|introduction-to-front-end#genecategoryfilter
+1. [[GeneCategoryFilter|introduction-to-front-end#genecategoryfilter]]
 1. [[GenomesList > SelectionGenomesList|introduction-to-front-end#genomeslist]]
 1. [[MetadataDisplayControl|introduction-to-front-end#metadatadisplaycontrol]]
 1. [[MetadataFilterControl|introduction-to-front-end#metadatafiltercontrol]]

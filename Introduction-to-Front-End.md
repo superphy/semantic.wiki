@@ -276,6 +276,12 @@ A subset of genome metadata. `GenomeMetaPage` model is used in pages:
 
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 
+### Genes
+
+One or more gene features can be linked to each genome. Async requests may be needed if the number of genomes linked is too large. `Genes` model is used in pages:
+
+1. [[Group Builder - AMR|group-builder-amr-page-design]]
+
 ## Components
 
 ### BuildMenu
@@ -297,6 +303,7 @@ A subset of genome metadata. `GenomeMetaPage` model is used in pages:
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
+1. [[Group Builder - AMR|group-builder-amr-page-design]]
 
 ### Map
 
@@ -325,6 +332,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
+1. [[Group Builder - AMR|group-builder-amr-page-design]]
 
 ### MetadataDisplayControl
 
@@ -333,6 +341,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
+1. [[Group Builder - AMR|group-builder-amr-page-design]]
 
 ### MetadataFilterControl
 
@@ -341,6 +350,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Map|group-builder-map-page-design]]
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
+1. [[Group Builder - AMR|group-builder-amr-page-design]]
 
 ### GroupForm
 
@@ -360,3 +370,15 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 `AnalysisForm` is for launching an analysis with a given genome group.  It is used in pages: 
 
 1. [[Group Analysis - Select|genome-analysis-page-design]]
+
+### GeneList
+
+`GeneList` displays genes linked to one or more genomes. It has child components `GeneCategoryFilter`. It is used in pages:
+
+1. [[Group Builder - AMR|group-builder-amr-page-design]]
+
+### GeneCategoryFilter
+
+`GeneCategoryFilter` can refine a `GeneList` only displaying certain genes in the model. It is used in pages:
+
+1. [[Group Builder - AMR|group-builder-amr-page-design]]

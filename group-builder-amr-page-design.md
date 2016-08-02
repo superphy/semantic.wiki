@@ -12,18 +12,17 @@ Route: `/amr`
 
 ### Main functions
 
-* Selecting country/region/city on map by clicking on it, adds genomes annotated to that location to the current selection
+* Selecting amr gene from list and possibly combining genes using set operations, adds genomes matching those criteria to the current selection
 * Clicking create group button, opens group creation dialog with current selection
 
 ### Secondary functions
 
 * Currently selected countries/regions/cities listed.  Unselecting these can be achieved by clicking same location in map (i.e. toggle with possible notification/pop-up), or by clicking `remove` from selected list
-* Change from country-level to state/province-level to city-level resolution
-* Search for individual locations or genome names
-* Zoom, pan and return to starting layout
-* Genomes matching selected locations listed in table along with metadata. Individual genomes can be removed by clicking `delete` on table entry
+* Genes displayed in gene list can be 
+* Search for individual gene names
+* Genomes matching selected gene criteria listed in table along with metadata. Individual genomes can be removed by clicking `delete` on table entry
 * Metadata in current genome selection table can be changed
-* Genomes available in map and in current genome selection can be filtered based on metadata
+* Genomes available in current genome selection can be filtered based on metadata
 
 
 ## Data models

@@ -5,7 +5,7 @@ Table of Contents
   * [MITHRIL](#mithril)
   * [MAKING COMPONENTS](#making-components)
   * [FRONT-END STRUCTURE](#front-end-structure)
-* [DESIGN](#design)
+  * [DESIGN](#design)
     * [Pages](#pages)
     * [Models](#models)
       * [Group](#group)

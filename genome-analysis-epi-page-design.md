@@ -44,20 +44,18 @@ Route: `/vis`
 
 * A graphical summary of each metadata property is shown for the group and for non-group genomes.  Users can select which property to look at
 
-
-
-
-
-
 ## Data models
 
 1. [[GenomeLocations|introduction-to-front-end#genomelocations]]
+1. [[GenomePhylo|introduction-to-front-end#genomephylo]]
+1. [[Group|introduction-to-front-end#group]]
 
 ## Components
 
-1. [[GenomeWidget > SelectionGenomeWidget|introduction-to-front-end#genomewidget]]
-1. [[Map > SelectionMap|introduction-to-front-end#map]]
-1. [[GenomesList > SelectionGenomesList|introduction-to-front-end#genomeslist]]
+1. [[GenomeWidget > DisplayGenomeWidget|introduction-to-front-end#genomewidget]]
+1. [[Map > DisplayMap|introduction-to-front-end#map]]
+1. [[Tree > DisplayTree|introduction-to-front-end#tree]]
+1. [[GenomesList > DisplayGenomesList|introduction-to-front-end#genomeslist]]
 1. [[MetadataDisplayControl|introduction-to-front-end#metadatadisplaycontrol]]
 1. [[MetadataFilterControl|introduction-to-front-end#metadatafiltercontrol]]
 

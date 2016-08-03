@@ -237,7 +237,7 @@ TODO: Describe organisation here...
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 1. [[Group Analysis - Select|genome-analysis-page-design]]
-1. Group Analysis - Epidemiological Visualisation
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 1. Group Analysis - AMR
 1. Group Analysis - VF
 1. Group Analysis - Gene Distribution
@@ -255,6 +255,7 @@ TODO: Describe organisation here...
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 1. [[Group Analysis - Select|genome-analysis-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### GroupList
 
@@ -275,12 +276,14 @@ TODO: Describe organisation here...
 Contains a summary of visible genomes locations. `GenomeLocations` model is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### GenomePhylo
 
 Contains a summary of genome phylogeny for different tree resolutions. `GenomePhylo` model is used in pages:
 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### GenomeMetaPage
 
@@ -316,18 +319,21 @@ One or more gene features can be linked to each genome. Async requests may be ne
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### Map
 
 Shows distribution of genomes on a geospatial world map. `SelectionMap` and `DisplayMap` extend the main parent `Map` component. It is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### Tree
 
 Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and `DisplayTree` extend the main parent `Tree` component. It is used in pages:
 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### MetaTable
 
@@ -345,6 +351,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### MetadataDisplayControl
 
@@ -354,6 +361,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### MetadataFilterControl
 
@@ -363,6 +371,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
+1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### GroupForm
 

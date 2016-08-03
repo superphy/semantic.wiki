@@ -12,7 +12,7 @@ Route: `/visualise`
 
 ### Main functions
 
-* View list and summary of metadata properties of group
+* View list and summary of metadata properties for group
 * View distribution of group on geographical map
 * View distribution of group on phylogenetic tree
 
@@ -20,6 +20,7 @@ Route: `/visualise`
 
 * Metadata displayed in table, in tree node and for given region in map can be changed
 * Genomes displayed in map, in tree and in the table can be filtered based on metadata
+* Only genomes in the group are displayed
 
 ### Secondary functions - Map
 
@@ -40,6 +41,8 @@ Route: `/visualise`
 * Genomes matching selected locations listed in table along with metadata. Individual genomes can be removed by clicking `delete` on table entry
 
 ### Secondary functions - Table
+
+* A graphical summary of each metadata property is shown for the group and for non-group genomes.  Users can select which property to look at
 
 
 

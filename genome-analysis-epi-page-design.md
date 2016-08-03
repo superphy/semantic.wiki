@@ -2,7 +2,7 @@
 
 View genome group context in map, tree and metadata summary
 
-Route: `/visualise`
+Route: `/vis`
 
 ## Wireframe
 

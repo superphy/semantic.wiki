@@ -12,17 +12,38 @@ Route: `/visualise`
 
 ### Main functions
 
-* 
+* View list and summary of metadata properties of group
+* View distribution of group on geographical map
+* View distribution of group on phylogenetic tree
 
-### Secondary functions
+### Secondary functions - Common to all Visualisations
 
-* Currently selected countries/regions/cities listed.  Unselecting these can be achieved by clicking same location in map (i.e. toggle with possible notification/pop-up), or by clicking `remove` from selected list
+* Metadata displayed in table, in tree node and for given region in map can be changed
+* Genomes displayed in map, in tree and in the table can be filtered based on metadata
+
+### Secondary functions - Map
+
 * Change from country-level to state/province-level to city-level resolution
 * Search for individual locations or genome names
 * Zoom, pan and return to starting layout
+* Metadata summaries are shown graphically for each region with hover/click function
+
+### Secondary functions - Tree
+
+* Clicking on subtree node generates pop-up with following options:
+
+1. If leaf node, forward to detailed view of genome or in screen pop-up
+1. Launch detailed view of subtree (subtree fills view window)
+
+* Search for genome names in tree
+* Zoom, pan and return to starting layout
 * Genomes matching selected locations listed in table along with metadata. Individual genomes can be removed by clicking `delete` on table entry
-* Metadata in current genome selection table can be changed
-* Genomes available in map and in current genome selection can be filtered based on metadata
+
+### Secondary functions - Table
+
+
+
+
 
 
 ## Data models

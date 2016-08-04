@@ -265,6 +265,7 @@ TODO: Describe organisation here...
 1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
 1. Genome Analysis - Select VF
+1. [[Genome Analysis - Gene Info|genome-analysis-gene-info-page-design]]
 
 ### GenomeGroups
 
@@ -293,7 +294,6 @@ Contains a summary of genome phylogeny for different tree resolutions. `GenomePh
 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
-
 
 ### GenomeMetaPage
 
@@ -333,6 +333,7 @@ One or more gene features can be linked to each genome. Async requests may be ne
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
 1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Gene Info|genome-analysis-gene-info-page-design]]
 
 ### Map
 
@@ -375,6 +376,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
 1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Gene Info|genome-analysis-gene-info-page-design]]
 
 ### MetadataFilterControl
 
@@ -385,6 +387,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
 1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Gene Info|genome-analysis-gene-info-page-design]]
 
 ### GroupForm
 

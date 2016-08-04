@@ -28,6 +28,7 @@ Route: `/genes/vis`
 
 ## Components
 
-1. [[GeneList > SelectionGenomesList|introduction-to-front-end#genelist]]
+1. [[GeneMatrix|introduction-to-front-end#genematrix]]
+1. [[MetadataFilterControl|introduction-to-front-end#metadatafiltercontrol]]
 1. [[GeneCategoryFilter|introduction-to-front-end#genecategoryfilter]]
 

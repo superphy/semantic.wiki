@@ -1,20 +1,18 @@
-# Design - Genome Analysis: Epidemiological Visualisation
+# Design - Genome Analysis: Select Genes
 
-View genome group context in map, tree and metadata summary
+Select genes for visualisation with group
 
-Route: `/vis`
+Route: `/genes/select`
 
 ## Wireframe
 
-[[images/genome_analysis_epi.png]]
+[[images/genome_analysis_select_genes.png]]
 
 ## Functions
 
 ### Main functions
 
-* View list and summary of metadata properties for group
-* View distribution of group on geographical map
-* View distribution of group on phylogenetic tree
+* Select a set of genes from available list for further analysis
 
 ### Secondary functions - Common to all Visualisations
 

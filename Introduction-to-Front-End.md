@@ -242,8 +242,8 @@ TODO: Describe organisation here...
 1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
 1. Genome Analysis - Select VF. See [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
-1. Genome Analysis - Gene Distribution
-1. Genome Analysis - Gene Page
+1. [[Genome Analysis - Gene Distribution|genome-analysis-gene-dist-page-design]]
+1. [[Genome Analysis - Gene Info|genome-analysis-gene-info-page-design]]
 1. Genome Analysis - Predictive Genomics
 1. Genome Analysis - Predictive Genomics Results
 

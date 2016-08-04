@@ -12,15 +12,15 @@ Route: `/genes/info`
 
 ### Main functions
 
-* View copy number of multiple genes across genome group in matrix/heatmap format
+* View copy number of single genes across genome group in table and histogram format
+* View background info on gene
 
 ### Secondary functions
 
-* Refine columns in matrix based on gene ontology category membership
-* Refine rows in matrix based on metadata
-* Sort columns & rows by frequency or name
-* Search for individual columns or rows by name
-* Launch gene info page showing distribution of single gene combined with genome metadata
+* Change the metadata columns displayed in the table
+* Filter/search for rows in table based on metadata
+* Sort metadata rows in table
+* Launch epidemiological visualisation for genome group
 
 ## Data models
 
@@ -28,7 +28,8 @@ Route: `/genes/info`
 
 ## Components
 
-1. [[GeneMatrix|introduction-to-front-end#genematrix]]
+1. [[GeneHistogram|introduction-to-front-end#genematrix]]
+1. [[GenomeWidget > DisplayGenomeWidget|introduction-to-front-end#genomewidget]]
 1. [[MetadataFilterControl|introduction-to-front-end#metadatafiltercontrol]]
-1. [[GeneCategoryFilter|introduction-to-front-end#genecategoryfilter]]
+1. [[MetadataDisplayControl|introduction-to-front-end#metadatadisplaycontrol]]
 

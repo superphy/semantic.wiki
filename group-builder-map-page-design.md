@@ -29,6 +29,7 @@ Route: `/map`
 ## Data models
 
 1. [[GenomeLocations|introduction-to-front-end#genomelocations]]
+1. [[Group|introduction-to-front-end#group]]
 
 ## Components
 

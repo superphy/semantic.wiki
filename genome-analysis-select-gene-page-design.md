@@ -13,47 +13,24 @@ Route: `/genes/select`
 ### Main functions
 
 * Select a set of genes from available list for further analysis
+* Clicking launch analysis button, opens gene distribution page with current group and gene selection
 
-### Secondary functions - Common to all Visualisations
+### Secondary functions
 
-* Metadata displayed in table, in tree node and for given region in map can be changed
-* Genomes displayed in map, in tree and in the table can be filtered based on metadata
-* Only genomes in the group are displayed
+* Refine rows in gene table based on gene ontology category membership
+* Sort columns
+* Page through large gene sets
+* Select individual gene in row or selecting all genes in table 
+* All selected genes llisted in separate table (current selection). Individual genomes in this table can be removed by clicking delete on table entry
 
-### Secondary functions - Map
-
-* Change from country-level to state/province-level to city-level resolution
-* Search for individual locations or genome names
-* Zoom, pan and return to starting layout
-* Metadata summaries are shown graphically for each region with hover/click function
-
-### Secondary functions - Tree
-
-* Clicking on subtree node generates pop-up with following options:
-
-1. If leaf node, forward to detailed view of genome or in screen pop-up
-1. Launch detailed view of subtree (subtree fills view window)
-
-* Search for genome names in tree
-* Zoom, pan and return to starting layout
-* Genomes matching selected locations listed in table along with metadata. Individual genomes can be removed by clicking `delete` on table entry
-
-### Secondary functions - Table
-
-* A graphical summary of each metadata property is shown for the group and for non-group genomes.  Users can select which property to look at
 
 ## Data models
 
-1. [[GenomeLocations|introduction-to-front-end#genomelocations]]
-1. [[GenomePhylo|introduction-to-front-end#genomephylo]]
+1. [[Genes|introduction-to-front-end#genes]]
 1. [[Group|introduction-to-front-end#group]]
 
 ## Components
 
-1. [[GenomeWidget > DisplayGenomeWidget|introduction-to-front-end#genomewidget]]
-1. [[Map > DisplayMap|introduction-to-front-end#map]]
-1. [[Tree > DisplayTree|introduction-to-front-end#tree]]
-1. [[GenomesList > DisplayGenomesList|introduction-to-front-end#genomeslist]]
-1. [[MetadataDisplayControl|introduction-to-front-end#metadatadisplaycontrol]]
-1. [[MetadataFilterControl|introduction-to-front-end#metadatafiltercontrol]]
+1. [[GeneList > SelectionGenomesList|introduction-to-front-end#genelist]]
+1. [[GeneCategoryFilter|introduction-to-front-end#genecategoryfilter]]
 

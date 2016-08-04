@@ -23,7 +23,7 @@ Route: `/start`
 
 1. [[Group|introduction-to-front-end#group]]
 1. [[GenomeGroups|introduction-to-front-end#genomegroups]]
-1. [[GenomeNamesList|introduction-to-front-end#genomenameslist]]
+1. [[GenomeNames|introduction-to-front-end#genomenames]]
 
 ## Components
 

@@ -22,7 +22,7 @@ Route: `/create`
 ## Data models
 
 1. [[Group|introduction-to-front-end#Group]]
-1. [[GroupList|introduction-to-front-end#GroupList]]
+1. [[GenomeGroups|introduction-to-front-end#genomegroups]]
 
 ## Components
 

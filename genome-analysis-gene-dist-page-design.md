@@ -24,7 +24,7 @@ Route: `/genes/vis`
 
 ## Data models
 
-1. [[Group > |introduction-to-front-end#group]]
+1. [[Group > GroupPlus|introduction-to-front-end#group]]
 
 ## Components
 

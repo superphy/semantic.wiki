@@ -249,7 +249,7 @@ TODO: Describe organisation here...
 
 ### Group
 
-`Group` model is used in pages:
+`Group` contains a subset of genomes and associated metadata.  There may need to be a cap on the size of a group. `GroupPlus` extends the parent `Group`; it also contains gene linkages for group members. `Group` model is used in pages:
 
 1. [[Genome Explorer|genome-explorer-page-design]]
 1. [[Group Builder - Map|group-builder-map-page-design]]

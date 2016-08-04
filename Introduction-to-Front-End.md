@@ -236,14 +236,14 @@ TODO: Describe organisation here...
 1. Group Builder - VF. See [[Group Builder - AMR|group-builder-amr-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
-1. [[Group Analysis - Select|genome-analysis-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
-1. [[Group Analysis - Select AMR|genome-analysis-select-gene-page-design]]
-1. Group Analysis - Select VF. See [[Group Analysis - Select AMR|genome-analysis-select-gene-page-design]]
-1. Group Analysis - Gene Distribution
-1. Group Analysis - Gene Page
-1. Group Analysis - Predictive Genomics
-1. Group Analysis - Predictive Genomics Results
+1. [[Genome Analysis - Select|genome-analysis-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
+1. Genome Analysis - Select VF. See [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
+1. Genome Analysis - Gene Distribution
+1. Genome Analysis - Gene Page
+1. Genome Analysis - Predictive Genomics
+1. Genome Analysis - Predictive Genomics Results
 
 ## Models
 
@@ -254,10 +254,10 @@ TODO: Describe organisation here...
 1. [[Genome Explorer|genome-explorer-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
-1. [[Group Analysis - Select|genome-analysis-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
-1. [[Group Analysis - Select AMR|genome-analysis-select-gene-page-design]]
-1. Group Analysis - Select VF
+1. [[Genome Analysis - Select|genome-analysis-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
+1. Genome Analysis - Select VF
 
 ### GroupList
 
@@ -278,14 +278,14 @@ TODO: Describe organisation here...
 Contains a summary of visible genomes locations. `GenomeLocations` model is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### GenomePhylo
 
 Contains a summary of genome phylogeny for different tree resolutions. `GenomePhylo` model is used in pages:
 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 
 ### GenomeMetaPage
@@ -299,8 +299,8 @@ A subset of genome metadata. `GenomeMetaPage` model is used in pages:
 One or more gene features can be linked to each genome. Async requests may be needed if the number of genomes linked is too large. `Genes` model is used in pages:
 
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
-1. [[Group Analysis - Select AMR|genome-analysis-select-gene-page-design]]
-1. Group Analysis - Select VF
+1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
+1. Genome Analysis - Select VF
 
 ## Components
 
@@ -324,21 +324,21 @@ One or more gene features can be linked to each genome. Async requests may be ne
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### Map
 
 Shows distribution of genomes on a geospatial world map. `SelectionMap` and `DisplayMap` extend the main parent `Map` component. It is used in pages:
 
 1. [[Group Builder - Map|group-builder-map-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### Tree
 
 Shows phylogeny of genomes for different levels/resolutions. `SelectionTree` and `DisplayTree` extend the main parent `Tree` component. It is used in pages:
 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### MetaTable
 
@@ -356,7 +356,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### MetadataDisplayControl
 
@@ -366,7 +366,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### MetadataFilterControl
 
@@ -376,7 +376,7 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
-1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
+1. [[Genome Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
 
 ### GroupForm
 
@@ -395,20 +395,20 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 
 `AnalysisForm` is for launching an analysis with a given genome group.  It is used in pages: 
 
-1. [[Group Analysis - Select|genome-analysis-page-design]]
+1. [[Genome Analysis - Select|genome-analysis-page-design]]
 
 ### GeneList
 
 `GeneList` displays genes linked to one or more genomes. It has child components `GeneCategoryFilter`. It is used in pages:
 
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
-1. [[Group Analysis - Select AMR|genome-analysis-select-gene-page-design]]
-1. Group Analysis - Select VF
+1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
+1. Genome Analysis - Select VF
 
 ### GeneCategoryFilter
 
 `GeneCategoryFilter` can refine a `GeneList` only displaying certain genes in the model. It is used in pages:
 
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
-1. [[Group Analysis - Select AMR|genome-analysis-select-gene-page-design]]
-1. Group Analysis - Select VF
+1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
+1. Genome Analysis - Select VF

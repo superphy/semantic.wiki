@@ -233,13 +233,13 @@ TODO: Describe organisation here...
 1. [[Group Builder - Tree|group-builder-tree-page-design]]
 1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
-1. Group Builder - VF
+1. Group Builder - VF. See [[Group Builder - AMR|group-builder-amr-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 1. [[Group Analysis - Select|genome-analysis-page-design]]
 1. [[Group Analysis - Epidemiological Visualisation|genome-analysis-epi-page-design]]
-1. Group Analysis - AMR
-1. Group Analysis - VF
+1. [[Group Analysis - Select AMR|genome-analysis-select-gene-page-design]]
+1. Group Analysis - Select VF. See [[Group Analysis - Select AMR|genome-analysis-select-gene-page-design]]
 1. Group Analysis - Gene Distribution
 1. Group Analysis - Gene Page
 1. Group Analysis - Predictive Genomics

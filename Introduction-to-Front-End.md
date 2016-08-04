@@ -10,7 +10,7 @@ Table of Contents
     * [Models](#models)
       * [Group](#group)
       * [GenomeGroups](#genomegroups)
-      * [GenomeNamesList](#genomenameslist)
+      * [GenomeNames](#genomenames)
       * [GenomeLocations](#genomelocations)
       * [GenomePhylo](#genomephylo)
       * [GenomeMetaPage](#genomemetapage)
@@ -272,9 +272,9 @@ TODO: Describe organisation here...
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 
-### GenomeNamesList
+### GenomeNames
 
-`GenomeNamesList` model is used in pages:
+`GenomeNames` model is used in pages:
 
 1. [[Genome Explorer|genome-explorer-page-design]]
 

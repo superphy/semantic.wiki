@@ -34,6 +34,7 @@ Route: `/tree`
 ## Data models
 
 1. [[GenomePhylo|introduction-to-front-end#genomephylo]]
+1. [[Group|introduction-to-front-end#group]]
 
 ## Components
 

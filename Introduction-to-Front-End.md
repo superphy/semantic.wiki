@@ -420,3 +420,17 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
 1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
 1. Genome Analysis - Select VF
+
+### GeneMatrix
+
+`GeneMatrix` displays gene copy number for multiple genes and one or more genomes in matrix format. It has child components `GeneCategoryFilter` and `MetadataFilterControl`. It is used in pages:
+
+1. [[Genome Analysis - Gene Distribution|genome-analysis-gene-dist-page-design]]
+
+### GeneHistogram
+
+`GeneHistogram` displays gene copy number for one gene and one or more genomes in histogram format. It has child components `GeneCategoryFilter` and `MetadataFilterControl`. It is used in pages:
+
+1. [[Genome Analysis - Gene Info|genome-analysis-gene-info-page-design]]
+
+

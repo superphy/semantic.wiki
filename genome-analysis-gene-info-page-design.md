@@ -1,12 +1,12 @@
-# Design - Genome Analysis: Gene Distribution
+# Design - Genome Analysis: Gene Information
 
-High-level visualization of presence / absence of multiple genes across group
+Detailed information about the presence / absence of single genes across group
 
-Route: `/genes/vis`
+Route: `/genes/info`
 
 ## Wireframe
 
-[[images/genome_analysis_gene_dist.png]]
+[[images/genome_analysis_gene_info.png]]
 
 ## Functions
 

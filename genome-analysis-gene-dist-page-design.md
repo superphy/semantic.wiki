@@ -19,11 +19,12 @@ Route: `/genes/vis`
 * Refine columns in matrix based on gene ontology category membership
 * Refine rows in matrix based on metadata
 * Sort columns & rows by frequency or name
+* Search for individual columns or rows by name
+* Launch gene info page showing distribution of single gene combined with genome metadata
 
 ## Data models
 
-1. [[Genes|introduction-to-front-end#genes]]
-1. [[Group|introduction-to-front-end#group]]
+1. [[Group > |introduction-to-front-end#group]]
 
 ## Components
 

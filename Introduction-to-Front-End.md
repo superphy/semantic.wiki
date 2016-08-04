@@ -304,6 +304,7 @@ A subset of genome metadata. `GenomeMetaPage` model is used in pages:
 One or more gene features can be linked to each genome. Async requests may be needed if the number of genomes linked is too large. `Genes` model is used in pages:
 
 1. [[Group Builder - AMR|group-builder-amr-page-design]]
+1. Group Builder - VF
 1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
 1. Genome Analysis - Select VF
 

@@ -12,17 +12,13 @@ Route: `/genes/vis`
 
 ### Main functions
 
-* Select a set of genes from available list for further analysis
-* Clicking launch analysis button, opens gene distribution page with current group and gene selection
+* View copy number of multiple genes across genome group in matrix/heatmap format
 
 ### Secondary functions
 
-* Refine rows in gene table based on gene ontology category membership
-* Sort columns
-* Page through large gene sets
-* Select individual gene in row or selecting all genes in table 
-* All selected genes llisted in separate table (current selection). Individual genomes in this table can be removed by clicking delete on table entry
-
+* Refine columns in matrix based on gene ontology category membership
+* Refine rows in matrix based on metadata
+* Sort columns & rows by frequency or name
 
 ## Data models
 

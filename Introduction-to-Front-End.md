@@ -264,7 +264,7 @@ TODO: Describe organisation here...
 1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
 1. Genome Analysis - Select VF
 
-### UserGroups
+### GenomeGroups
 
 `GenomeGroups` model is used in pages:
 

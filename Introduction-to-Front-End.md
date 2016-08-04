@@ -252,6 +252,11 @@ TODO: Describe organisation here...
 `Group` model is used in pages:
 
 1. [[Genome Explorer|genome-explorer-page-design]]
+1. [[Group Builder - Map|group-builder-map-page-design]]
+1. [[Group Builder - Tree|group-builder-tree-page-design]]
+1. [[Group Builder - Metadata Table|group-builder-metatable-page-design]]
+1. [[Group Builder - AMR|group-builder-amr-page-design]]
+1. Group Builder - VF. See [[Group Builder - AMR|group-builder-amr-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]
 1. [[Group Builder - Modify/Merge|group-builder-modify-page-design]]
 1. [[Genome Analysis - Select|genome-analysis-page-design]]

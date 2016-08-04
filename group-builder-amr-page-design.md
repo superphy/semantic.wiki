@@ -28,6 +28,7 @@ Route: `/amr`
 ## Data models
 
 1. [[Genes|introduction-to-front-end#genes]]
+1. [[Group|introduction-to-front-end#group]]
 
 ## Components
 

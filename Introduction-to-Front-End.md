@@ -30,6 +30,8 @@ Table of Contents
       * [AnalysisForm](#analysisform)
       * [GeneList](#genelist)
       * [GeneCategoryFilter](#genecategoryfilter)
+      * [GeneMatrix](#genematrix)
+      * [GeneHistogram](#genehistogram)
 
 
 # INTRODUCTION

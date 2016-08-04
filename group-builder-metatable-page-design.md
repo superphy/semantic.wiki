@@ -27,6 +27,7 @@ Route: `/meta`
 ## Data models
 
 1. [[GenomeMetaPage|introduction-to-front-end#genomemetapage]]
+1. [[Group|introduction-to-front-end#group]]
 
 ## Components
 

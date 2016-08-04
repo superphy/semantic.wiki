@@ -264,9 +264,9 @@ TODO: Describe organisation here...
 1. [[Genome Analysis - Select AMR|genome-analysis-select-gene-page-design]]
 1. Genome Analysis - Select VF
 
-### GroupList
+### UserGroups
 
-`GroupList` model is used in pages:
+`GenomeGroups` model is used in pages:
 
 1. [[Genome Explorer|genome-explorer-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]

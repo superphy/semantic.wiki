@@ -9,7 +9,7 @@ Table of Contents
     * [Pages](#pages)
     * [Models](#models)
       * [Group](#group)
-      * [GroupList](#grouplist)
+      * [GenomeGroups](#genomegroups)
       * [GenomeNamesList](#genomenameslist)
       * [GenomeLocations](#genomelocations)
       * [GenomePhylo](#genomephylo)

@@ -1,0 +1,36 @@
+# Design - Genome Analysis: Gene Distribution
+
+High-level visualization of presence / absence of multiple genes across group
+
+Route: `/genes/vis`
+
+## Wireframe
+
+[[images/genome_analysis_gene_dist.png]]
+
+## Functions
+
+### Main functions
+
+* Select a set of genes from available list for further analysis
+* Clicking launch analysis button, opens gene distribution page with current group and gene selection
+
+### Secondary functions
+
+* Refine rows in gene table based on gene ontology category membership
+* Sort columns
+* Page through large gene sets
+* Select individual gene in row or selecting all genes in table 
+* All selected genes llisted in separate table (current selection). Individual genomes in this table can be removed by clicking delete on table entry
+
+
+## Data models
+
+1. [[Genes|introduction-to-front-end#genes]]
+1. [[Group|introduction-to-front-end#group]]
+
+## Components
+
+1. [[GeneList > SelectionGenomesList|introduction-to-front-end#genelist]]
+1. [[GeneCategoryFilter|introduction-to-front-end#genecategoryfilter]]
+

@@ -443,6 +443,12 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 
 ## Sequence UML
 
+### Filtering
+
+### Changing Metadata display
+
+### Adding or removing genome from selection
+
 
 
 

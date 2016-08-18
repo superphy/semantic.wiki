@@ -22,8 +22,9 @@ Route: `/update`
 
 ## Data models
 
-1. [[Group|introduction-to-front-end#Group]]
-1. [[GenomeGroups|introduction-to-front-end#genomegroups]]
+1. [[GroupModel|introduction-to-front-end#groupmodel]]
+1. [[GroupModels|introduction-to-front-end#groupmodels]]
+1. [[GroupList|introduction-to-front-end#grouplist]]
 
 ## Components
 

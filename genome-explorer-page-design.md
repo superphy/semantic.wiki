@@ -21,8 +21,8 @@ Route: `/start`
 
 ## Data models
 
-1. [[Group|introduction-to-front-end#group]]
-1. [[GenomeGroups|introduction-to-front-end#genomegroups]]
+1. [[GroupModel|introduction-to-front-end#groupmodel]]
+1. [[GroupModels|introduction-to-front-end#GroupModels]]
 1. [[GenomeNames|introduction-to-front-end#genomenames]]
 
 ## Components

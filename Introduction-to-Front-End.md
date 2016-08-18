@@ -250,7 +250,7 @@ TODO: Describe organisation here...
 
 ## Models
 
-### GroupModel
+### GroupModel and GroupModels
 
 `GroupModel` contains a subset of genomes and associated metadata.  There may need to be a cap on the size of a group. `GroupModels` contains a collection of groups that are active on a page. This class is an interface to the groups and triggers actions for all groups in collection as well as individual group actions. `GroupModelPlus` extends the parent `GroupModel`; it also contains gene linkages for group members. `GroupModel` and `GroupModel` models are used in pages:
 

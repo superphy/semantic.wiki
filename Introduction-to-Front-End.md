@@ -8,8 +8,9 @@ Table of Contents
   * [DESIGN](#design)
     * [Pages](#pages)
     * [Models](#models)
-      * [Group](#group)
-      * [GenomeGroups](#genomegroups)
+      * [GroupModel](#groupmodel)
+      * [GroupModels](#groupmodel)
+      * [GroupList](#grouplist)
       * [GenomeNames](#genomenames)
       * [GenomeLocations](#genomelocations)
       * [GenomePhylo](#genomephylo)
@@ -249,9 +250,9 @@ TODO: Describe organisation here...
 
 ## Models
 
-### Group
+### GroupModel
 
-`Group` contains a subset of genomes and associated metadata.  There may need to be a cap on the size of a group. `GroupPlus` extends the parent `Group`; it also contains gene linkages for group members. `Group` model is used in pages:
+`GroupModel` contains a subset of genomes and associated metadata.  There may need to be a cap on the size of a group. `GroupModels` contains a collection of groups that are active on a page. This class is an interface to the groups and triggers actions for all groups in collection as well as individual group actions. `GroupModelPlus` extends the parent `GroupModel`; it also contains gene linkages for group members. `GroupModel` and `GroupModel` models are used in pages:
 
 1. [[Genome Explorer|genome-explorer-page-design]]
 1. [[Group Builder - Map|group-builder-map-page-design]]
@@ -267,9 +268,9 @@ TODO: Describe organisation here...
 1. Genome Analysis - Select VF
 1. [[Genome Analysis - Gene Info|genome-analysis-gene-info-page-design]]
 
-### GenomeGroups
+### GroupList
 
-`GenomeGroups` model is used in pages:
+`GroupList` lists several selectable groups
 
 1. [[Genome Explorer|genome-explorer-page-design]]
 1. [[Group Builder - Create|group-builder-create-page-design]]

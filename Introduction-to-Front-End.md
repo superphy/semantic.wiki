@@ -437,4 +437,14 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 
 1. [[Genome Analysis - Gene Info|genome-analysis-gene-info-page-design]]
 
+## Class UML
+
+### Model-Component Interface
+
+## Sequence UML
+
+
+
+
+
 

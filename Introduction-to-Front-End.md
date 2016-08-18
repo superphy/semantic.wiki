@@ -1,15 +1,28 @@
 Table of Contents
 =================
+
+  * [Table of Contents](#table-of-contents)
   * [INTRODUCTION](#introduction)
   * [COFFEESCRIPT](#coffeescript)
+        * [What is CoffeeScript (CS)? How is it different from JavaScript (JS)?](#what-is-coffeescript-cs-how-is-it-different-from-javascript-js)
+        * [How do I learn CoffeeScript?](#how-do-i-learn-coffeescript)
+        * [Structuring classes](#structuring-classes)
+        * [What front-end features are currently being developed?](#what-front-end-features-are-currently-being-developed)
   * [MITHRIL](#mithril)
+        * [What is Mithril and why do we use it?](#what-is-mithril-and-why-do-we-use-it)
   * [MAKING COMPONENTS](#making-components)
+          * [Class components](#class-components)
+            * [Example](#example)
   * [FRONT-END STRUCTURE](#front-end-structure)
+            * ["bower-components"](#bower-components)
+            * ["coffee" folder](#coffee-folder)
+            * ["coffee_old" files](#coffee_old-files)
+            * ["css" files](#css-files)
+            * ["less" files](#less-files)
   * [DESIGN](#design)
     * [Pages](#pages)
     * [Models](#models)
       * [GroupModel](#groupmodel)
-      * [GroupModels](#groupmodel)
       * [GroupList](#grouplist)
       * [GenomeNames](#genomenames)
       * [GenomeLocations](#genomelocations)
@@ -33,6 +46,13 @@ Table of Contents
       * [GeneCategoryFilter](#genecategoryfilter)
       * [GeneMatrix](#genematrix)
       * [GeneHistogram](#genehistogram)
+    * [Class UML](#class-uml)
+      * [Model-Component Interface](#model-component-interface)
+    * [Sequence UML](#sequence-uml)
+      * [Filtering](#filtering)
+      * [Changing Metadata display](#changing-metadata-display)
+      * [Adding or removing genome from selection](#adding-or-removing-genome-from-selection)
+
 
 
 # INTRODUCTION

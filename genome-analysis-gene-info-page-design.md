@@ -24,7 +24,8 @@ Route: `/genes/info`
 
 ## Data models
 
-1. [[Group > GroupPlus|introduction-to-front-end#group]]
+1. [[GroupModel > GroupModelPlus|introduction-to-front-end#groupmodel]]
+1. [[GroupModels|introduction-to-front-end#groupmodels]]
 
 ## Components
 

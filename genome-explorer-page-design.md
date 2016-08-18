@@ -23,6 +23,7 @@ Route: `/start`
 
 1. [[GroupModel|introduction-to-front-end#groupmodel]]
 1. [[GroupModels|introduction-to-front-end#GroupModels]]
+1. [[GroupList|introduction-to-front-end#GroupList]]
 1. [[GenomeNames|introduction-to-front-end#genomenames]]
 
 ## Components

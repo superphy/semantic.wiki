@@ -156,7 +156,7 @@ And the equivalent HTML...
 
 # Mithril's Flow of Control
 
-
+[[images/mithril_state.png]]
 
 Below you will find more information about the development of the front-end, the file structures on GitHub, and a description and reasoning behind the separation of `Model`, `Component`, and `Pages`.
 
@@ -452,13 +452,21 @@ Shows genome metadata in table format. Using async request to pull down subsets 
 
 ### Model-Component Interface
 
+[[images/genomewidget.png]]
+
 ## Sequence UML
 
 ### Filtering
 
+[[images/filter_sequence.png]]
+
 ### Changing Metadata display
 
+[[images/display_sequence.png]]
+
 ### Adding or removing genome from selection
+
+[[images/selection_sequence.png]]
 
 
 

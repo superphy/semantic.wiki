@@ -27,7 +27,8 @@ Route: `/genes/select`
 ## Data models
 
 1. [[Genes|introduction-to-front-end#genes]]
-1. [[Group|introduction-to-front-end#group]]
+1. [[GroupModel|introduction-to-front-end#groupmodel]]
+1. [[GroupModels|introduction-to-front-end#groupmodels]]
 
 ## Components
 

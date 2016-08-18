@@ -48,7 +48,8 @@ Route: `/vis`
 
 1. [[GenomeLocations|introduction-to-front-end#genomelocations]]
 1. [[GenomePhylo|introduction-to-front-end#genomephylo]]
-1. [[Group|introduction-to-front-end#group]]
+1. [[GroupModel|introduction-to-front-end#groupmodel]]
+1. [[GroupModels|introduction-to-front-end#groupmodels]]
 
 ## Components
 

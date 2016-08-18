@@ -154,6 +154,9 @@ And the equivalent HTML...
     
 ```
 
+# Mithril's Flow of Control
+
+
 
 Below you will find more information about the development of the front-end, the file structures on GitHub, and a description and reasoning behind the separation of `Model`, `Component`, and `Pages`.
 
